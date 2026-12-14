@@ -1,0 +1,1971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Favicon placeholder - will be dynamically updated -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23ed1d24'/%3E%3Cpath d='M25 50 L45 70 L75 30' stroke='%23ffffff' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+<meta name="color-scheme" content="dark">
+<title>Action &amp; Sci-Fi Franchises — Master Watch Checklist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{ --bg:#0b0507; --bg-2:#140a0d; --bg-3:#1d0e13; --surface:#160b10; --line:#2c1620; --line-strong:#451f2c; --ink:#f4ecee; --muted:#b09aa1; --muted-dim:#8a737a; --accent:#ed1d24; --accent-ink:#ffffff; --blue:#3f8cff; --seen:#2f8f68; --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:64px; --s9:96px; --radius:8px; --radius-lg:12px; --font-display:'Anton','Arial Narrow',Impact,sans-serif; --font-body:'Barlow',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; --font-mono:ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace; --ease:cubic-bezier(.2,.7,.3,1); }
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; }
+body{ margin:0; background:var(--bg); color:var(--ink); font-family:var(--font-body); font-size:16px; line-height:1.55; -webkit-font-smoothing:antialiased; }
+.wrap{ width:100%; max-width:1120px; margin-inline:auto; padding-inline:var(--s5); }
+.hero{ position:relative; overflow:hidden; border-bottom:1px solid var(--line); padding-block:var(--s6) var(--s6); background:var(--bg); }
+.hero-glow{ position:absolute; top:-240px; right:-160px; width:680px; height:680px; border-radius:50%; background:radial-gradient(closest-side, var(--accent), transparent 72%); opacity:.15; filter:blur(30px); pointer-events:none; }
+.hero-mono{ position:absolute; right:-8px; top:-34px; font-family:var(--font-display); font-size:clamp(140px,26vw,340px); line-height:.8; letter-spacing:-.02em; color:var(--accent); opacity:.07; pointer-events:none; user-select:none; white-space:nowrap; }
+.topline{ position:relative; display:flex; align-items:center; justify-content:space-between; gap:var(--s3); margin-bottom:var(--s5); flex-wrap:wrap; }
+.back{ font-family:var(--font-mono); font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); text-decoration:none; border:1px solid var(--line-strong); padding:6px 10px; border-radius:6px; transition:border-color .18s var(--ease), background .18s var(--ease); cursor:pointer; background:transparent; appearance:none; display:inline-block; }
+.back:hover{ border-color:var(--accent); background:rgba(255,255,255,.03); }
+.filecode{ font-family:var(--font-mono); font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted-dim); }
+.kicker{ position:relative; font-family:var(--font-mono); font-size:.7rem; letter-spacing:.2em; text-transform:uppercase; color:var(--accent); margin:0 0 var(--s3); display:flex; align-items:center; gap:var(--s2); flex-wrap:wrap; }
+.kicker::before{ content:""; width:26px; height:2px; background:var(--accent); display:inline-block; flex:none; }
+.hero h1{ position:relative; font-family:var(--font-display); font-weight:400; font-size:clamp(2.6rem,9vw,5.6rem); line-height:.94; letter-spacing:.02em; margin:0; text-transform:uppercase; }
+.hero h1 span{ color:var(--accent); }
+.hero-sub{ position:relative; margin:var(--s4) 0 0; font-size:1.02rem; color:var(--muted); max-width:66ch; }
+.hero-stats{ position:relative; display:flex; gap:var(--s7); margin-top:var(--s6); flex-wrap:wrap; }
+.stat{ display:grid; gap:var(--s1); }
+.stat-num{ font-family:var(--font-display); font-size:clamp(1.7rem,4.6vw,2.4rem); line-height:1; color:var(--ink); letter-spacing:.01em; }
+.stat-num.accent{ color:var(--accent); }
+.stat-num .of{ color:var(--muted-dim); font-size:.6em; }
+.stat-label{ font-family:var(--font-mono); font-size:.62rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); }
+
+.overall-progress{position:relative;display:grid;gap:9px;max-width:620px;margin-top:26px;padding:16px 18px;background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius-lg)}
+.overall-progress-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;font-family:var(--font-mono);font-size:.7rem;letter-spacing:.06em;color:var(--muted)}
+.overall-progress-head strong{color:var(--accent);font-size:.9rem}
+.overall-track{height:12px;border-radius:99px;background:var(--bg-3);overflow:hidden;box-shadow:inset 0 0 0 1px var(--line)}
+.overall-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--accent),#e9b45a);transition:width .45s var(--ease)}
+.overall-progress-foot{font-family:var(--font-mono);font-size:.62rem;color:var(--muted-dim);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.toolbar{ position:sticky; top:0; z-index:20; background:var(--bg-2); border-bottom:1px solid var(--line); box-shadow:0 8px 24px rgba(0,0,0,.45); }
+.toolbar-inner{ display:flex; align-items:center; gap:var(--s5); padding-block:var(--s3); flex-wrap:wrap; }
+.progress{ flex:1 1 260px; min-width:220px; display:grid; gap:var(--s2); }
+.progress-head{ display:flex; align-items:baseline; justify-content:space-between; gap:var(--s3); font-family:var(--font-mono); font-size:.7rem; letter-spacing:.05em; color:var(--muted); }
+.progress-head .ppct{ color:var(--accent); font-weight:700; }
+.track{ height:8px; border-radius:99px; background:var(--bg-3); overflow:hidden; box-shadow:inset 0 0 0 1px var(--line); }
+.fill{ height:100%; width:0%; border-radius:99px; background:var(--accent); transition:width .35s var(--ease); }
+.controls{ display:flex; align-items:center; gap:var(--s2); flex-wrap:wrap; }
+.segmented{ display:inline-flex; align-items:center; gap:2px; padding:3px; background:var(--bg-3); border:1px solid var(--line); border-radius:var(--radius); flex-wrap:wrap; }
+.segmented button{ appearance:none; border:0; background:transparent; color:var(--muted); font-family:var(--font-body); font-weight:600; font-size:.78rem; letter-spacing:.02em; padding:7px 12px; border-radius:6px; cursor:pointer; white-space:nowrap; transition:background .18s var(--ease), color .18s var(--ease); }
+.segmented button:hover{ color:var(--ink); background:rgba(255,255,255,.06); }
+.segmented button[aria-pressed="true"]{ background:var(--accent); color:var(--accent-ink); }
+.reset{ appearance:none; border:1px solid var(--line-strong); background:transparent; color:var(--muted); font-family:var(--font-body); font-weight:600; font-size:.78rem; padding:8px 14px; border-radius:var(--radius); cursor:pointer; white-space:nowrap; transition:border-color .18s var(--ease), color .18s var(--ease); }
+.reset:hover{ border-color:var(--accent); color:var(--accent); }
+main{ padding-block:var(--s7) var(--s9); }
+.hub-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:var(--s4); }
+.card{ position:relative; display:flex; flex-direction:column; gap:6px; padding:18px 18px 16px; background:var(--bg-2); border:1px solid var(--line); border-radius:var(--radius-lg); text-decoration:none; color:var(--ink); overflow:hidden; transition:transform .2s var(--ease), border-color .2s var(--ease), background .2s var(--ease); }
+.card::before{ content:""; position:absolute; left:0; top:0; right:0; height:3px; background:var(--ca); }
+.card::after{ content:""; position:absolute; inset:0; pointer-events:none; background:radial-gradient(120% 100% at 85% 0%, var(--ca), transparent 55%); opacity:.07; transition:opacity .2s var(--ease); }
+.card:hover{ transform:translateY(-3px); border-color:var(--ca); background:var(--bg-3); }
+.card:hover::after{ opacity:.17; }
+.card-top{ display:flex; justify-content:space-between; align-items:baseline; gap:var(--s2); font-family:var(--font-mono); font-size:.6rem; letter-spacing:.14em; text-transform:uppercase; }
+.card-num{ color:var(--ca); }
+.card-films{ color:var(--muted-dim); }
+.card-name{ font-family:var(--font-display); font-size:1.45rem; letter-spacing:.02em; text-transform:uppercase; line-height:1.05; margin-top:2px; }
+.card-sub{ font-size:.76rem; color:var(--muted); }
+.card-meta{ font-family:var(--font-mono); font-size:.64rem; color:var(--muted-dim); }
+.mini{ display:flex; align-items:center; gap:10px; margin-top:8px; }
+.mini-track{ flex:1; height:4px; border-radius:99px; background:var(--bg-3); overflow:hidden; box-shadow:inset 0 0 0 1px var(--line); }
+.mini-fill{ display:block; height:100%; background:var(--ca); border-radius:99px; transition:width .35s var(--ease); }
+.mini-text{ font-family:var(--font-mono); font-size:.58rem; letter-spacing:.06em; color:var(--muted-dim); white-space:nowrap; }
+.era{ margin-bottom:var(--s7); }
+.era:last-child{ margin-bottom:0; }
+.era-head{ display:flex; align-items:baseline; gap:var(--s3); flex-wrap:wrap; padding-bottom:var(--s3); margin-bottom:var(--s3); border-bottom:1px solid var(--line); }
+.era-code{ font-family:var(--font-mono); font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); padding:3px 7px; border:1px solid var(--line-strong); border-radius:4px; white-space:nowrap; }
+.era-head h2{ font-family:var(--font-display); font-weight:400; font-size:1.25rem; letter-spacing:.03em; text-transform:uppercase; margin:0; line-height:1; flex:1 1 auto; }
+.era-span{ font-family:var(--font-mono); font-size:.68rem; color:var(--muted-dim); white-space:nowrap; }
+.era-count{ font-family:var(--font-mono); font-size:.68rem; color:var(--muted); background:var(--bg-3); padding:3px 8px; border-radius:99px; white-space:nowrap; }
+.row-head{ display:grid; grid-template-columns:26px 40px minmax(0,1fr) 64px 84px; gap:var(--s3); align-items:end; padding:0 var(--s4) var(--s2); font-family:var(--font-mono); font-size:.6rem; letter-spacing:.14em; text-transform:uppercase; color:var(--muted-dim); border-bottom:1px solid var(--line); margin-bottom:var(--s2); }
+.row-head span:nth-child(5){ text-align:right; }
+.era-items{ display:grid; gap:6px; }
+.group-head{ display:flex; align-items:baseline; gap:var(--s2); font-family:var(--font-mono); font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin-top:var(--s4); padding:0 0 5px; border-bottom:1px solid var(--line); grid-column:1 / -1; }
+.group-head:first-child{ margin-top:0; }
+.row{ display:grid; grid-template-columns:26px 40px minmax(0,1fr) 64px 84px; gap:var(--s3); align-items:center; padding:11px var(--s4); background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); cursor:pointer; transition:border-color .18s var(--ease), background .18s var(--ease), transform .18s var(--ease); }
+.row:hover{ border-color:var(--line-strong); background:var(--bg-3); }
+.row:active{ transform:translateY(1px); }
+.cb{ position:absolute; width:1px; height:1px; opacity:0; margin:0; pointer-events:none; }
+.box{ flex:none; width:22px; height:22px; display:grid; place-items:center; border:2px solid var(--line-strong); border-radius:5px; color:var(--accent-ink); background:transparent; transition:background .18s var(--ease), border-color .18s var(--ease); }
+.box svg{ width:14px; height:14px; opacity:0; transition:opacity .15s var(--ease); }
+.row:hover .box{ border-color:var(--accent); }
+.cb:checked + .box{ background:var(--accent); border-color:var(--accent); }
+.cb:checked + .box svg{ opacity:1; }
+.cb:focus-visible + .box{ outline:2px solid var(--blue); outline-offset:3px; }
+.cell-num{ font-family:var(--font-mono); font-size:.72rem; color:var(--muted-dim); text-align:right; }
+.item-body{ min-width:0; display:grid; gap:2px; }
+.item-title{ display:block; font-weight:600; font-size:.98rem; line-height:1.3; color:var(--ink); }
+.item-brief{ display:block; font-size:.8rem; line-height:1.45; color:var(--muted); }
+.item-meta{ display:none; font-family:var(--font-mono); font-size:.68rem; color:var(--muted-dim); }
+.cell-year, .cell-runtime{ font-family:var(--font-mono); font-size:.74rem; color:var(--muted); }
+.cell-runtime{ text-align:right; color:var(--ink); }
+.row.is-seen{ background:rgba(47,143,104,.08); border-color:rgba(47,143,104,.32); }
+.row.is-seen .item-title{ color:var(--muted); text-decoration:line-through; text-decoration-color:var(--muted-dim); }
+.row.is-seen .item-brief{ opacity:.55; }
+.row.is-seen .cell-runtime{ color:var(--muted); }
+.empty{ border:1px dashed var(--line-strong); border-radius:var(--radius-lg); padding:var(--s8) var(--s5); text-align:center; background:var(--bg-2); }
+.empty-mark{ font-family:var(--font-display); font-size:2.2rem; color:var(--accent); opacity:.55; line-height:1; margin-bottom:var(--s3); }
+.empty-title{ font-family:var(--font-display); font-size:1.3rem; text-transform:uppercase; letter-spacing:.03em; margin:0 0 var(--s2); }
+.empty-text{ margin:0; color:var(--muted); }
+.foot{ border-top:1px solid var(--line); padding-block:var(--s5); color:var(--muted-dim); font-size:.8rem; line-height:1.6; }
+.foot p{ margin:0 0 var(--s2); max-width:82ch; }
+.foot p:last-child{ margin-bottom:0; }
+.foot strong{ color:var(--muted); font-weight:600; }
+.foot-link{ color:var(--accent); text-decoration:none; }
+.foot-link:hover{ text-decoration:underline; }
+.dialog{ border:1px solid var(--line-strong); background:var(--bg-2); color:var(--ink); border-radius:var(--radius-lg); padding:var(--s5); width:calc(100% - 32px); max-width:420px; box-shadow:0 30px 80px rgba(0,0,0,.7); }
+.dialog::backdrop{ background:rgba(3,1,2,.78); }
+.dialog h2{ font-family:var(--font-display); font-weight:400; text-transform:uppercase; letter-spacing:.03em; font-size:1.2rem; margin:0 0 var(--s2); }
+.dialog p{ color:var(--muted); margin:0 0 var(--s5); font-size:.92rem; }
+.dialog-actions{ display:flex; justify-content:flex-end; gap:var(--s2); flex-wrap:wrap; }
+.btn{ appearance:none; font-family:var(--font-body); font-weight:600; font-size:.88rem; padding:10px 18px; border-radius:var(--radius); cursor:pointer; border:1px solid transparent; transition:background .18s var(--ease), border-color .18s var(--ease), color .18s var(--ease); }
+.btn-ghost{ background:transparent; border-color:var(--line-strong); color:var(--ink); }
+.btn-ghost:hover{ border-color:var(--muted); }
+.btn-danger{ background:var(--accent); color:var(--accent-ink); }
+.btn-danger:hover{ filter:brightness(1.12); }
+.btn:focus-visible{ outline:2px solid var(--blue); outline-offset:2px; }
+@media (max-width:900px){
+  .row-head{ display:none; }
+  .row{ grid-template-columns:26px 32px minmax(0,1fr); grid-template-areas:"box num title"; align-items:start; padding:var(--s3); }
+  .cell-box{ grid-area:box; }
+  .cell-num{ grid-area:num; text-align:left; padding-top:2px; }
+  .item-body{ grid-area:title; }
+  .cell-year, .cell-runtime{ display:none; }
+  .item-meta{ display:block; }
+}
+@media (max-width:720px){
+  .toolbar-inner{ flex-direction:column; align-items:stretch; gap:var(--s3); }
+  .progress{ flex-basis:auto; }
+  .controls{ justify-content:space-between; }
+  .controls .segmented{ flex:1 1 auto; }
+  .controls .segmented button{ flex:1 1 auto; }
+  .hero-stats{ gap:var(--s5); }
+}
+@media (max-width:480px){
+  .wrap{ padding-inline:var(--s4); }
+  .hero{ padding-block:var(--s5); }
+  .hero-stats{ gap:var(--s4) var(--s5); }
+  .era-count{ margin-left:auto; }
+  .hero-mono{ font-size:150px; top:-6px; opacity:.06; }
+}
+@media print{
+  body{ background:#fff; color:#000; }
+  .toolbar, .dialog, .hero-glow, .hero-mono, .back{ display:none !important; }
+  .row{ border-color:#ccc; background:#fff; }
+  .item-title, .cell-runtime{ color:#000; }
+  .item-brief{ color:#333; }
+  .era-head h2, .hero h1{ color:#000; }
+  .hero{ background:#fff; }
+  .card{ border-color:#ccc; background:#fff; }
+  .group-head{ color:#000; border-color:#ccc; }
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{ transition-duration:.001ms !important; animation-duration:.001ms !important; scroll-behavior:auto !important; }
+}
+
+/* Background Music Player (persists across Hub & all Franchises) */
+body{ padding-bottom:88px; }
+body.bgm-is-collapsed{ padding-bottom:58px; }
+.bgm-dock{ position:fixed; left:0; right:0; bottom:0; z-index:60; background:var(--bg-2); border-top:1px solid var(--line-strong); box-shadow:0 -12px 32px rgba(0,0,0,.65); font-family:var(--font-body); color:var(--ink); transition:background .25s var(--ease), border-color .25s var(--ease); }
+.bgm-drawer{ display:none; border-bottom:1px solid var(--line); background:var(--bg); max-height:min(52vh, 380px); flex-direction:column; }
+.bgm-dock.is-open .bgm-drawer{ display:flex; }
+.bgm-drawer-head{ display:flex; align-items:center; justify-content:space-between; gap:var(--s3); padding:10px var(--s4); border-bottom:1px solid var(--line); background:var(--bg-2); flex-wrap:wrap; }
+.bgm-drawer-title{ font-family:var(--font-mono); font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); }
+.bgm-search{ flex:1 1 200px; max-width:300px; background:var(--bg-3); color:var(--ink); border:1px solid var(--line-strong); border-radius:6px; padding:6px 10px; font-family:var(--font-body); font-size:.82rem; outline:none; }
+.bgm-search:focus{ border-color:var(--accent); }
+.bgm-portable-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;width:100%;padding-top:4px}
+.bgm-offline-status{font-family:var(--font-mono);font-size:.62rem;color:var(--muted-dim);flex:1 1 180px;min-width:150px}
+.bgm-offline-status.ok{color:var(--seen)}
+.bgm-file-input{display:none}
+.bgm-portable-help{width:100%;font-size:.68rem;line-height:1.4;color:var(--muted-dim)}
+.bgm-list{ overflow-y:auto; padding:6px var(--s3); display:grid; gap:4px; }
+.bgm-track-item{ appearance:none; border:1px solid transparent; background:transparent; color:var(--muted); text-align:left; padding:7px 10px; border-radius:6px; cursor:pointer; display:flex; align-items:center; gap:10px; font-family:var(--font-body); font-size:.84rem; transition:background .15s var(--ease), color .15s var(--ease), border-color .15s var(--ease); }
+.bgm-track-item:hover{ background:var(--bg-3); color:var(--ink); }
+.bgm-track-item.is-active{ background:var(--bg-3); border-color:var(--accent); color:var(--ink); font-weight:600; }
+.bgm-track-num{ font-family:var(--font-mono); font-size:.68rem; color:var(--muted-dim); min-width:24px; }
+.bgm-track-item.is-active .bgm-track-num{ color:var(--accent); }
+.bgm-track-name{ flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.bgm-track-badge{ font-family:var(--font-mono); font-size:.62rem; text-transform:uppercase; letter-spacing:.08em; color:var(--accent); }
+
+.bgm-bar{ max-width:1120px; margin-inline:auto; padding:10px var(--s4); display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:var(--s3); }
+.bgm-dock.is-collapsed .bgm-bar{ padding-block:7px; }
+.bgm-dock.is-collapsed .bgm-seek-wrap,
+.bgm-dock.is-collapsed .bgm-vol-slider,
+.bgm-dock.is-collapsed #bgmShuffleBtn,
+.bgm-dock.is-collapsed #bgmRepeatBtn{ display:none; }
+
+.bgm-transport{ display:flex; align-items:center; gap:6px; }
+.bgm-btn{ appearance:none; border:1px solid var(--line-strong); background:var(--bg-3); color:var(--ink); border-radius:6px; height:32px; min-width:32px; padding:0 8px; display:inline-flex; align-items:center; justify-content:center; gap:5px; font-family:var(--font-mono); font-size:.72rem; cursor:pointer; transition:border-color .15s var(--ease), background .15s var(--ease), color .15s var(--ease); white-space:nowrap; }
+.bgm-btn:hover{ border-color:var(--accent); color:var(--accent); }
+.bgm-btn.is-primary{ background:var(--accent); border-color:var(--accent); color:var(--accent-ink); font-weight:700; min-width:36px; }
+.bgm-btn.is-primary:hover{ filter:brightness(1.1); color:var(--accent-ink); }
+.bgm-btn[aria-pressed="true"]{ border-color:var(--accent); color:var(--accent); background:rgba(255,255,255,.04); }
+.bgm-btn:focus-visible{ outline:2px solid var(--blue); outline-offset:2px; }
+
+.bgm-info{ min-width:0; display:grid; gap:4px; }
+.bgm-title-row{ display:flex; align-items:baseline; justify-content:space-between; gap:10px; min-width:0; }
+.bgm-title-btn{ appearance:none; border:0; background:transparent; color:var(--ink); padding:0; text-align:left; font-family:var(--font-body); font-size:.86rem; font-weight:600; cursor:pointer; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; min-width:0; flex:1; }
+.bgm-title-btn:hover{ color:var(--accent); }
+.bgm-status{ font-family:var(--font-mono); font-size:.66rem; color:var(--muted-dim); white-space:nowrap; flex:none; }
+.bgm-status.is-warn{ color:var(--accent); }
+.bgm-seek-wrap{ display:flex; align-items:center; gap:8px; }
+.bgm-time{ font-family:var(--font-mono); font-size:.64rem; color:var(--muted-dim); min-width:36px; }
+.bgm-time.is-end{ text-align:right; }
+.bgm-range{ -webkit-appearance:none; appearance:none; flex:1; height:5px; border-radius:99px; background:var(--bg-3); border:1px solid var(--line); outline:none; cursor:pointer; min-width:50px; }
+.bgm-range::-webkit-slider-thumb{ -webkit-appearance:none; appearance:none; width:12px; height:12px; border-radius:50%; background:var(--accent); cursor:pointer; border:0; }
+.bgm-range::-moz-range-thumb{ width:12px; height:12px; border-radius:50%; background:var(--accent); cursor:pointer; border:0; }
+
+.bgm-right{ display:flex; align-items:center; gap:6px; flex-wrap:wrap; justify-content:flex-end; }
+.bgm-vol-group{ display:inline-flex; align-items:center; gap:4px; background:var(--bg-3); border:1px solid var(--line); border-radius:7px; padding:2px 4px; }
+.bgm-vol-group .bgm-btn{ height:26px; min-width:26px; padding:0 6px; border:0; background:transparent; font-size:.82rem; font-weight:700; }
+.bgm-vol-slider{ width:64px; flex:none; }
+.bgm-vol-pct{ font-family:var(--font-mono); font-size:.66rem; color:var(--muted); min-width:32px; text-align:center; }
+
+@media (max-width:860px){
+  .bgm-bar{ grid-template-columns:auto minmax(0,1fr); gap:8px 10px; }
+  .bgm-right{ grid-column:1 / -1; justify-content:space-between; }
+}
+@media (max-width:480px){
+  body{ padding-bottom:124px; }
+  .bgm-bar{ padding:8px var(--s3); }
+  .bgm-vol-slider{ display:none; }
+  .bgm-btn{ height:30px; min-width:28px; padding:0 6px; font-size:.68rem; }
+}
+@media print{
+  body{ padding-bottom:0 !important; }
+  .bgm-dock{ display:none !important; }
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="bgmDock" class="bgm-dock" role="region" aria-label="Background music player">
+  <audio id="bgmAudio" autoplay preload="auto"></audio>
+  <div class="bgm-drawer" id="bgmDrawer">
+    <div class="bgm-drawer-head">
+      <span class="bgm-drawer-title" id="bgmDrawerTitle">Playlist &middot; 40 Tracks (Repeat All)</span>
+      <input type="search" class="bgm-search" id="bgmSearch" placeholder="Search tracks..." aria-label="Search playlist tracks">
+      <button type="button" class="bgm-btn" id="bgmCloseDrawer" aria-label="Close playlist">Close &times;</button>
+      <div class="bgm-portable-tools">
+        <span class="bgm-offline-status" id="bgmOfflineStatus">Offline music: checking saved tracks…</span>
+        <button type="button" class="bgm-btn" id="bgmImportBtn" title="Import audio files and save them in this browser">&#8681; Import Music</button>
+        <button type="button" class="bgm-btn" id="bgmExportBtn" title="Export this checklist and imported music as a portable ZIP">&#8680; Export Pack</button>
+        <input class="bgm-file-input" id="bgmFileInput" type="file" accept="audio/*,.aac,.mp3,.m4a,.wav,.ogg,.flac" multiple>
+        <span class="bgm-portable-help">Import the playlist songs once. After they are saved, use Export Pack to move this checklist and its Music folder to another device.</span>
+      </div>
+    </div>
+    <div class="bgm-list" id="bgmList" role="listbox" aria-label="Playlist tracks"></div>
+  </div>
+  <div class="bgm-bar">
+    <div class="bgm-transport">
+      <button type="button" class="bgm-btn" id="bgmPrevBtn" title="Previous track" aria-label="Previous track">&#9198;</button>
+      <button type="button" class="bgm-btn is-primary" id="bgmPlayBtn" title="Play / Pause" aria-label="Play">&#9654;</button>
+      <button type="button" class="bgm-btn" id="bgmStopBtn" title="Stop music" aria-label="Stop">&#9209;</button>
+      <button type="button" class="bgm-btn" id="bgmNextBtn" title="Next track" aria-label="Next track">&#9197;</button>
+    </div>
+    <div class="bgm-info">
+      <div class="bgm-title-row">
+        <button type="button" class="bgm-title-btn" id="bgmTitleBtn" title="Click to open playlist">Loading playlist...</button>
+        <span class="bgm-status" id="bgmStatus">01 / 40</span>
+      </div>
+      <div class="bgm-seek-wrap">
+        <span class="bgm-time" id="bgmCurTime">0:00</span>
+        <input type="range" class="bgm-range" id="bgmSeek" min="0" max="1000" value="0" aria-label="Track seek">
+        <span class="bgm-time is-end" id="bgmDurTime">0:00</span>
+      </div>
+    </div>
+    <div class="bgm-right">
+      <button type="button" class="bgm-btn" id="bgmRepeatBtn" aria-pressed="true" title="Repeat mode (All / One)">&#128257; All</button>
+      <button type="button" class="bgm-btn" id="bgmShuffleBtn" aria-pressed="false" title="Toggle shuffle">&#128256;</button>
+      <div class="bgm-vol-group" role="group" aria-label="Volume controls">
+        <button type="button" class="bgm-btn" id="bgmMuteBtn" title="Mute / Unmute" aria-label="Mute">&#128266;</button>
+        <button type="button" class="bgm-btn" id="bgmVolDown" title="Volume down (-5%)" aria-label="Decrease volume">&minus;</button>
+        <input type="range" class="bgm-range bgm-vol-slider" id="bgmVolSlider" min="0" max="100" value="70" aria-label="Volume slider">
+        <button type="button" class="bgm-btn" id="bgmVolUp" title="Volume up (+5%)" aria-label="Increase volume">+</button>
+        <span class="bgm-vol-pct" id="bgmVolPct">70%</span>
+      </div>
+      <button type="button" class="bgm-btn" id="bgmListBtn" aria-expanded="false" title="Show playlist">&#9835; List</button>
+      <button type="button" class="bgm-btn" id="bgmMinBtn" title="Collapse / Expand player" aria-label="Minimize player">&#9662;</button>
+    </div>
+  </div>
+</div>
+<noscript><p style="padding:24px;font-family:sans-serif;color:#fff">This checklist needs JavaScript enabled.</p></noscript>
+
+<script>
+(function(){
+  "use strict";
+
+  var HUB_THEME = { accent:"#ed1d24", accentInk:"#ffffff", bg:"#0b0507", bg2:"#140a0d", bg3:"#1d0e13", surface:"#160b10", line:"#2c1620", line2:"#451f2c", ink:"#f4ecee", muted:"#b09aa1", dim:"#8a737a" };
+
+  var FRANCHISES = [
+    { id:"mad-max", tab:1, name:"Mad Max", mono:"MM", tagline:"Post-Apocalyptic Wasteland Action", years:"1979 – 2024", note:"Release order is recommended; Furiosa (2024) is a prequel set directly before Fury Road (2015).", theme:{ accent:"#ff7a1a", accentInk:"#190a02", bg:"#0d0705", bg2:"#170c07", bg3:"#23120a", surface:"#180d08", line:"#301a0f", line2:"#4c2915", ink:"#fff3e8", muted:"#c9a58d", dim:"#97765f" }, films:[
+      { t:"Mad Max", y:"1979", m:93, b:"Cop Max Rockatansky wages war on a violent motorcycle gang in a collapsing society." },
+      { t:"Mad Max 2: The Road Warrior", y:"1981", m:96, b:"Max defends a desert settler community's fuel refinery from marauders." },
+      { t:"Mad Max Beyond Thunderdome", y:"1985", m:107, b:"Exiled into the desert, Max clashes with Bartertown ruler Aunty Entity." },
+      { t:"Mad Max: Fury Road", y:"2015", m:120, b:"Max teams up with Imperator Furiosa in a relentless high-speed desert war rig chase." },
+      { t:"Furiosa: A Mad Max Saga", y:"2024", m:148, b:"Origin story following young Furiosa's abduction and rise across the Wasteland." }
+    ]},
+    { id:"planet-of-the-apes", tab:2, name:"Planet of the Apes", mono:"PA", tagline:"Complete Sci-Fi Saga — Original, Remake & Reboot", years:"1968 – 2024", note:"Modern viewers can start directly with the acclaimed Caesar reboot tetralogy (Films 7–10).", theme:{ accent:"#9dc45a", accentInk:"#0c1305", bg:"#070b06", bg2:"#0c120a", bg3:"#131c0f", surface:"#0d130b", line:"#1d2a16", line2:"#2f4423", ink:"#f0f5e6", muted:"#a9b894", dim:"#7e8f6c" }, films:[
+      { t:"Planet of the Apes", y:"1968", m:112, b:"Astronaut George Taylor crash-lands on a world ruled by intelligent apes." },
+      { t:"Beneath the Planet of the Apes", y:"1970", m:95, b:"A rescue mission uncovers mutated telepathic humans worshipping a doomsday bomb." },
+      { t:"Escape from the Planet of the Apes", y:"1971", m:98, b:"Three intelligent apes travel back in time to 1970s Los Angeles." },
+      { t:"Conquest of the Planet of the Apes", y:"1972", m:88, b:"Caesar leads an ape rebellion against human enslavement." },
+      { t:"Battle for the Planet of the Apes", y:"1973", m:86, b:"Caesar struggles to maintain peace between apes and human survivors." },
+      { t:"Planet of the Apes (Tim Burton Remake)", y:"2001", m:120, b:"Standalone reimagining starring Mark Wahlberg as astronaut Leo Davidson." },
+      { t:"Rise of the Planet of the Apes", y:"2011", m:105, b:"An experimental Alzheimer's drug grants chimpanzee Caesar human-level intelligence." },
+      { t:"Dawn of the Planet of the Apes", y:"2014", m:130, b:"Caesar's growing ape nation faces fragile peace with human pandemic survivors." },
+      { t:"War for the Planet of the Apes", y:"2017", m:140, b:"Caesar leads his apes in a desperate conflict against a ruthless human Colonel." },
+      { t:"Kingdom of the Planet of the Apes", y:"2024", m:145, b:"Generations after Caesar, a young ape named Noa challenges a tyrannical ape king." }
+    ]},
+    { id:"terminator", tab:3, name:"Terminator", mono:"T", tagline:"Cybernetic Time-Travel Action Saga", years:"1984 – 2019", note:"Terminator: Dark Fate (2019) acts as an alternate direct sequel to Terminator 2, ignoring films 3–5.", theme:{ accent:"#ff4a3d", accentInk:"#1a0503", bg:"#08070a", bg2:"#100d12", bg3:"#17131b", surface:"#100e13", line:"#251f2a", line2:"#3a3142", ink:"#f2eef5", muted:"#a9a0b3", dim:"#7f7689" }, films:[
+      { t:"The Terminator", y:"1984", m:107, b:"A relentless cyborg assassin is sent back to 1984 to kill Sarah Connor." },
+      { t:"Terminator 2: Judgment Day", y:"1991", m:137, b:"A reprogrammed T-800 protects young John Connor from an advanced liquid-metal T-1000." },
+      { t:"Terminator 3: Rise of the Machines", y:"2003", m:109, b:"An adult John Connor faces the T-X as Skynet's Judgment Day begins." },
+      { t:"Terminator Salvation", y:"2009", m:115, b:"Set in 2018, John Connor leads the human resistance against Skynet's machine army." },
+      { t:"Terminator Genisys", y:"2015", m:126, b:"Timeline alterations reshape Sarah Connor's past when Kyle Reese arrives in 1984." },
+      { t:"Terminator: Dark Fate", y:"2019", m:128, b:"Sarah Connor and an augmented soldier defend a new target from the deadly Rev-9." }
+    ]},
+    { id:"pirates-of-the-caribbean", tab:4, name:"Pirates of the Caribbean", mono:"PC", tagline:"Swashbuckling High-Seas Adventure", years:"2003 – 2017", note:"Release order matches exact chronological story order across all five voyages.", theme:{ accent:"#e0b34d", accentInk:"#1a1203", bg:"#050a10", bg2:"#08101a", bg3:"#0c1622", surface:"#09111b", line:"#16283a", line2:"#244056", ink:"#f3eeda", muted:"#a8b3bd", dim:"#7c8892" }, films:[
+      { t:"Pirates of the Caribbean: The Curse of the Black Pearl", y:"2003", m:143, b:"Jack Sparrow and Will Turner battle cursed undead pirates to rescue Elizabeth Swann." },
+      { t:"Pirates of the Caribbean: Dead Man's Chest", y:"2006", m:151, b:"Jack races to find Davy Jones' heart to escape a blood debt and the Kraken." },
+      { t:"Pirates of the Caribbean: At World's End", y:"2007", m:169, b:"The Pirate Lords unite against Lord Cutler Beckett and the East India Trading Company." },
+      { t:"Pirates of the Caribbean: On Stranger Tides", y:"2011", m:136, b:"Jack crosses paths with Blackbeard in a race to reach the Fountain of Youth." },
+      { t:"Pirates of the Caribbean: Dead Men Tell No Tales", y:"2017", m:129, b:"Jack teams with Henry Turner and Carina Smyth to outrun ghost captain Armando Salazar." }
+    ]},
+    { id:"oceans", tab:5, name:"Ocean's", mono:"O", tagline:"Stylish Ensemble Heist Saga", years:"2001 – 2018", note:"Includes Steven Soderbergh's Danny Ocean trilogy plus the 2018 Debbie Ocean spin-off.", theme:{ accent:"#e5cf8f", accentInk:"#171204", bg:"#060608", bg2:"#0b0b0f", bg3:"#121216", surface:"#0b0b10", line:"#1d1d24", line2:"#2f2f3a", ink:"#f4f2ec", muted:"#a6a4ab", dim:"#7a787f" }, films:[
+      { t:"Ocean's Eleven", y:"2001", m:116, b:"Danny Ocean recruits ten specialists to rob three Las Vegas casinos simultaneously." },
+      { t:"Ocean's Twelve", y:"2004", m:125, b:"The crew pulls off intricate European heists to pay back casino boss Terry Benedict." },
+      { t:"Ocean's Thirteen", y:"2007", m:122, b:"Danny's team rigs a new Las Vegas casino opening to avenge double-crossed mentor Reuben." },
+      { t:"Ocean's 8", y:"2018", m:110, b:"Debbie assembles an all-female crew to steal a Cartier necklace at the Met Gala." }
+    ]},
+    { id:"ip-man", tab:6, name:"Ip Man", mono:"IM", tagline:"Wing Chun Martial Arts Saga", years:"2008 – 2019", note:"Follows the core 4 Donnie Yen films plus the theatrical spin-off Master Z: Ip Man Legacy.", theme:{ accent:"#4fbf7a", accentInk:"#04150b", bg:"#060b08", bg2:"#0a120d", bg3:"#0f1a13", surface:"#0a120e", line:"#172a1e", line2:"#244232", ink:"#eef7f0", muted:"#a2b8a8", dim:"#78907e" }, films:[
+      { t:"Ip Man", y:"2008", m:106, b:"Grandmaster Ip Man defends Chinese martial arts honor during the Japanese occupation of Foshan." },
+      { t:"Ip Man 2", y:"2010", m:108, b:"Ip Man opens a Wing Chun school in 1950s Hong Kong and faces a brutal British boxing champion." },
+      { t:"Ip Man 3", y:"2015", m:105, b:"Ip Man protects his son's school from ruthless property developers and a rival Wing Chun master." },
+      { t:"Master Z: Ip Man Legacy", y:"2018", m:107, b:"Spin-off following Cheung Tin-chi as he battles Triad drug syndicates in Hong Kong." },
+      { t:"Ip Man 4: The Finale", y:"2019", m:107, b:"Ip Man travels to San Francisco to help Bruce Lee's school and confront military discrimination." }
+    ]},
+    { id:"the-matrix", tab:7, name:"The Matrix", mono:"M", tagline:"Cyberpunk Sci-Fi Action Saga", years:"1999 – 2021", note:"Release order follows Neo's complete journey across all four theatrical installments.", theme:{ accent:"#3dff8f", accentInk:"#02170a", bg:"#020604", bg2:"#04100a", bg3:"#06180e", surface:"#04100b", line:"#0d2a1a", line2:"#14402a", ink:"#dcffe9", muted:"#8fc9a8", dim:"#67997c" }, films:[
+      { t:"The Matrix", y:"1999", m:136, b:"Hacker Neo discovers reality is a machine simulation and joins Morpheus's rebellion." },
+      { t:"The Matrix Reloaded", y:"2003", m:138, b:"Neo races to reach the Source as a massive Sentinel army tunnels toward Zion." },
+      { t:"The Matrix Revolutions", y:"2003", m:129, b:"Humanity makes its final stand at Zion while Neo confronts Agent Smith in Machine City." },
+      { t:"The Matrix Resurrections", y:"2021", m:148, b:"Thomas Anderson must unplug once again to rescue Trinity from a rebooted Matrix." }
+    ]},
+    { id:"star-trek-kelvin", tab:8, name:"Star Trek (Kelvin Timeline)", mono:"ST", tagline:"Modern Action-Adventure Sci-Fi Trilogy", years:"2009 – 2016", note:"Covers the modern J.J. Abrams / Justin Lin reboot trilogy (10 classic TOS/TNG films preceded it).", theme:{ accent:"#ffc72c", accentInk:"#1a1200", bg:"#05080f", bg2:"#08101c", bg3:"#0b1626", surface:"#08111d", line:"#152740", line2:"#234060", ink:"#eaf1ff", muted:"#9db0c9", dim:"#74869c" }, films:[
+      { t:"Star Trek", y:"2009", m:127, b:"Young James T. Kirk and Spock unite aboard the USS Enterprise to stop Romulan villain Nero." },
+      { t:"Star Trek Into Darkness", y:"2013", m:132, b:"The Enterprise crew hunts down rogue Starfleet operative Khan across Federation space." },
+      { t:"Star Trek Beyond", y:"2016", m:122, b:"Stranded on a hostile uncharted planet, Kirk's crew battles warlord Krall." }
+    ]},
+    { id:"men-in-black", tab:9, name:"Men in Black", mono:"MB", tagline:"Sci-Fi Buddy-Cop Action Comedy", years:"1997 – 2019", note:"Follows Agent J and Agent K's original trilogy plus the London-based International spin-off.", theme:{ accent:"#cfd8e3", accentInk:"#0a0d11", bg:"#040507", bg2:"#090b0e", bg3:"#101318", surface:"#090b0e", line:"#1a1e24", line2:"#2b313a", ink:"#f1f4f8", muted:"#a3abb6", dim:"#79818c" }, films:[
+      { t:"Men in Black", y:"1997", m:98, b:"NYPD detective James Edwards joins a secret agency policing extraterrestrials on Earth." },
+      { t:"Men in Black II", y:"2002", m:88, b:"Agent J restores Agent K's memories to stop alien menace Serleena from seizing the Light of Zartha." },
+      { t:"Men in Black 3", y:"2012", m:106, b:"Agent J travels back to 1969 to save young Agent K from Boris the Animal." },
+      { t:"Men in Black: International", y:"2019", m:115, b:"London agents H and M investigate a mole inside the global MiB organization." }
+    ]},
+    { id:"underworld", tab:10, name:"Underworld", mono:"U", tagline:"Gothic Vampire vs. Lycan Action Saga", years:"2003 – 2016", note:"Release order is best; Rise of the Lycans (2009) is a prequel set centuries before the first film.", theme:{ accent:"#9a86ff", accentInk:"#0d0620", bg:"#06050c", bg2:"#0a0814", bg3:"#100d1e", surface:"#0a0814", line:"#1c1730", line2:"#2e2650", ink:"#efeafc", muted:"#a79fc4", dim:"#7c7599" }, films:[
+      { t:"Underworld", y:"2003", m:121, b:"Vampire Death Dealer Selene uncovers a conspiracy linking Lycans to human hybrid Michael." },
+      { t:"Underworld: Evolution", y:"2006", m:106, b:"Selene and Michael battle ancient Vampire Elder Marcus to stop his brother William." },
+      { t:"Underworld: Rise of the Lycans", y:"2009", m:92, b:"Prequel chronicling Lucian's slave rebellion against ruthless Vampire King Viktor." },
+      { t:"Underworld: Awakening", y:"2012", m:88, b:"Selene awakens from cryogenic imprisonment into a world where humans hunt both species." },
+      { t:"Underworld: Blood Wars", y:"2016", m:91, b:"Selene fends off relentless attacks from both the Lycan clan and betraying Vampires." }
+    ]},
+    { id:"the-expendables", tab:11, name:"The Expendables", mono:"E", tagline:"All-Star Mercenary Action Saga", years:"2010 – 2023", note:"Release order matches exact chronological story order across all four missions.", theme:{ accent:"#b6cc4a", accentInk:"#0e1204", bg:"#080a05", bg2:"#0d1008", bg3:"#13180c", surface:"#0d1009", line:"#202714", line2:"#333d22", ink:"#f2f5e6", muted:"#adb694", dim:"#828b6c" }, films:[
+      { t:"The Expendables", y:"2010", m:103, b:"Barney Ross leads an elite mercenary team to overthrow a ruthless South American dictator." },
+      { t:"The Expendables 2", y:"2012", m:103, b:"The team seeks revenge against arms dealer Jean Vilain over five tons of weapons-grade plutonium." },
+      { t:"The Expendables 3", y:"2014", m:126, b:"Barney recruits younger specialists to take down Conrad Stonebanks." },
+      { t:"Expend4bles", y:"2023", m:103, b:"Lee Christmas steps up to stop a terrorist plot to spark nuclear conflict." }
+    ]},
+    { id:"rush-hour", tab:12, name:"Rush Hour", mono:"RH", tagline:"Martial Arts Buddy-Cop Action Comedy", years:"1998 – 2007", note:"Jackie Chan and Chris Tucker reunite across Hong Kong, Los Angeles, and Paris.", theme:{ accent:"#ffcc3d", accentInk:"#1a1200", bg:"#0b0709", bg2:"#140b0f", bg3:"#1d1016", surface:"#140c11", line:"#2b1a22", line2:"#44283a", ink:"#fdf0f4", muted:"#c3a3ae", dim:"#977a85" }, films:[
+      { t:"Rush Hour", y:"1998", m:98, b:"Hong Kong Inspector Lee and LAPD Detective Carter team up to rescue a kidnapped diplomat's daughter." },
+      { t:"Rush Hour 2", y:"2001", m:90, b:"Vacationing in Hong Kong, Lee and Carter uncover a Triad counterfeiting ring." },
+      { t:"Rush Hour 3", y:"2007", m:91, b:"Lee and Carter head to Paris to protect a witness holding secrets to Triad leadership." }
+    ]},
+    { id:"the-transporter", tab:13, name:"The Transporter", mono:"T", tagline:"High-Speed Driving & Martial Arts Action", years:"2002 – 2015", note:"Includes Jason Statham's original trilogy plus the 2015 prequel reboot The Transporter Refueled.", theme:{ accent:"#3fbcff", accentInk:"#03121c", bg:"#04080c", bg2:"#070e15", bg3:"#0a1420", surface:"#07101a", line:"#142431", line2:"#204057", ink:"#e9f6ff", muted:"#9db6c7", dim:"#748d9e" }, films:[
+      { t:"The Transporter", y:"2002", m:92, b:"Mercenary driver Frank Martin breaks his own rules when he discovers his cargo is alive." },
+      { t:"Transporter 2", y:"2005", m:87, b:"Working as a chauffeur in Miami, Frank rescues a kidnapped boy injected with a deadly virus." },
+      { t:"Transporter 3", y:"2008", m:104, b:"Fitted with an explosive bracelet, Frank must deliver a Ukrainian official's daughter across Europe." },
+      { t:"The Transporter Refueled", y:"2015", m:96, b:"Younger Frank Martin (Ed Skrein) is forced into a bank heist plot on the French Riviera." }
+    ]},
+    { id:"police-story", tab:14, name:"Police Story", mono:"PS", tagline:"Jackie Chan's Iconic Stunt-Action Saga", years:"1985 – 2013", note:"Covers the 6 core Jackie Chan theatrical films (excluding the 1993 Michelle Yeoh spin-off Supercop 2).", theme:{ accent:"#ffd23f", accentInk:"#1a1400", bg:"#0b0708", bg2:"#140c0d", bg3:"#1d1113", surface:"#140c0d", line:"#2b1a1d", line2:"#44282d", ink:"#fdf6e8", muted:"#c3b09d", dim:"#978672" }, films:[
+      { t:"Police Story", y:"1985", m:100, b:"Hong Kong detective Chan Ka-Kui clears his name after being framed for murder by a crime lord." },
+      { t:"Police Story 2", y:"1988", m:101, b:"Demoted to traffic duty, Ka-Kui battles a gang of extortionist bombers targeting shopping malls." },
+      { t:"Police Story 3: Supercop", y:"1992", m:96, b:"Ka-Kui goes undercover in mainland China alongside Interpol director Jessica Yang." },
+      { t:"Police Story 4: First Strike", y:"1996", m:88, b:"Ka-Kui tracks a stolen nuclear warhead from Ukraine to Australia in a CIA-linked mission." },
+      { t:"New Police Story", y:"2004", m:123, b:"A haunted inspector rebuilds his confidence to stop a thrill-seeking gang targeting Hong Kong police." },
+      { t:"Police Story: Lockdown", y:"2013", m:110, b:"Mainland detective Zhong Wen is taken hostage inside a nightclub to expose a past injustice." }
+    ]},
+    { id:"drunken-master", tab:15, name:"Drunken Master", mono:"DM", tagline:"Classic Kung-Fu Martial Arts Comedy", years:"1978 – 1994", note:"The 1994 sequel (released in the US as The Legend of Drunken Master) features Jackie Chan's finest fights.", theme:{ accent:"#f0a13a", accentInk:"#1c0e02", bg:"#0b0805", bg2:"#140f09", bg3:"#1d160c", surface:"#140f09", line:"#2b2114", line2:"#443520", ink:"#fdf4e4", muted:"#c6ad8c", dim:"#998163" }, films:[
+      { t:"Drunken Master", y:"1978", m:111, b:"Rebellious Wong Fei-hung learns the unpredictable Drunken Eight Immortals style to defeat an assassin." },
+      { t:"Drunken Master II (The Legend of Drunken Master)", y:"1994", m:102, b:"Wong Fei-hung battles foreign smugglers looting priceless Chinese artifacts." }
+    ]},
+    { id:"escape-plan", tab:16, name:"Escape Plan", mono:"EP", tagline:"Maximum-Security Prison-Break Action", years:"2013 – 2019", note:"Release order matches exact chronological story order across all three installments.", theme:{ accent:"#6fb3ff", accentInk:"#041020", bg:"#07090c", bg2:"#0b0f15", bg3:"#10161f", surface:"#0b1016", line:"#1a2431", line2:"#2a3d52", ink:"#ecf3fb", muted:"#a0aebb", dim:"#76828e" }, films:[
+      { t:"Escape Plan", y:"2013", m:115, b:"Prison security expert Ray Breslin teams with inmate Emil Rottmayer to break out of an offshore black site." },
+      { t:"Escape Plan 2: Hades", y:"2018", m:96, b:"Breslin infiltrates a computerized, shape-shifting underground prison to rescue a kidnapped operative." },
+      { t:"Escape Plan: The Extractors", y:"2019", m:97, b:"Breslin storms a Latvian fortress known as Devil's Station to save a tech mogul's daughter." }
+    ]},
+    { id:"the-roundup", tab:17, name:"The Roundup (Crime City)", mono:"R", tagline:"South Korean Heavy-Hitting Detective Saga", years:"2017 – 2024", note:"Starring Ma Dong-seok (Don Lee) as Detective Ma Seok-do; watch in release order.", theme:{ accent:"#ff6b4a", accentInk:"#1a0703", bg:"#0a0709", bg2:"#120b0e", bg3:"#1a1014", surface:"#120c0f", line:"#281720", line2:"#3f2634", ink:"#fdf0ec", muted:"#c3a39c", dim:"#977b74" }, films:[
+      { t:"The Outlaws", y:"2017", m:121, b:"Detective Ma Seok-do keeps the peace in Seoul's Chinatown until a brutal gang war erupts." },
+      { t:"The Roundup", y:"2022", m:106, b:"Ma Seok-do travels to Vietnam to extradite a suspect and hunts down a ruthless tourist killer." },
+      { t:"The Roundup: No Way Out", y:"2023", m:105, b:"Transferred to Seoul's Metro Unit, Ma investigates a synthetic drug ring tied to corrupt cops and Yakuza." },
+      { t:"The Roundup: Punishment", y:"2024", m:109, b:"Ma teams with cyber-crime investigators to dismantle an illegal online gambling empire." }
+    ]},
+    { id:"taxi", tab:18, name:"Taxi", mono:"T", tagline:"French High-Speed Action Comedy", years:"1998 – 2018", note:"Luc Besson's French action-comedy series; Taxi 5 reboots the cast but keeps the souped-up Peugeot spirit.", theme:{ accent:"#3f8fff", accentInk:"#03101f", bg:"#04070d", bg2:"#070d16", bg3:"#0a121f", surface:"#07101a", line:"#142031", line2:"#203450", ink:"#eef4ff", muted:"#a0aec9", dim:"#76869c" }, films:[
+      { t:"Taxi", y:"1998", m:86, b:"Marseille delivery driver Daniel Morales soups up his Peugeot 406 to help a bumbling cop catch bank robbers." },
+      { t:"Taxi 2", y:"2000", m:88, b:"Daniel and Émilien head to Paris to protect a Japanese defence minister and foil a Yakuza plot." },
+      { t:"Taxi 3", y:"2003", m:84, b:"A gang of Santa-suited thieves hits Marseille, and Daniel's taxi is the only vehicle fast enough to stop them." },
+      { t:"Taxi 4", y:"2007", m:91, b:"A notorious criminal is held at the Marseille police station, and Daniel is dragged into the chaos of guarding him." },
+      { t:"Taxi 5", y:"2018", m:102, b:"A Parisian cop teams with Daniel's nephew to stop Italian supercar thieves tearing through Marseille." }
+    ]},
+    { id:"death-race", tab:19, name:"Death Race", mono:"DR", tagline:"Lethal Prison-Racing Action", years:"2008 – 2018", note:"The modern four-film series (2008–2018); the original Death Race 2000 (1975) is a separate cult classic.", theme:{ accent:"#ff2f2f", accentInk:"#1a0303", bg:"#060505", bg2:"#0d0a0a", bg3:"#150e0e", surface:"#0d0a0a", line:"#241717", line2:"#3a2424", ink:"#fbf0f0", muted:"#bfa3a3", dim:"#937878" }, films:[
+      { t:"Death Race", y:"2008", m:105, b:"Framed convict Jensen Ames is forced to compete in a lethal prison race where winning means freedom." },
+      { t:"Death Race 2", y:"2010", m:100, b:"Prequel following Carl 'Luke' Lucas as he rises through the deadly Terminal Island racing circuit." },
+      { t:"Death Race 3: Inferno", y:"2013", m:105, b:"Driver Frankenstein is sent to a brutal South African prison to compete in the deadly Inferno race." },
+      { t:"Death Race: Beyond Anarchy", y:"2018", m:111, b:"A special agent infiltrates a lawless prison city to take down its kingpin, only to be forced into the race." }
+    ]},
+    { id:"fast-furious", tab:20, name:"Fast & Furious", mono:"FF", tagline:"Street-Racing Action Saga", years:"2001 – 2028", note:"Watch Fast 6 before its mid-credits scene, then Tokyo Drift (#8), then resume the post-credits scene as part of Furious 7's opening.", theme:{ accent:"#ff6b1a", accentInk:"#1a0800", bg:"#080604", bg2:"#110d09", bg3:"#1a130b", surface:"#110d09", line:"#241c12", line2:"#38291a", ink:"#fff2e6", muted:"#c9b39d", dim:"#977f6a" }, films:[
+      { t:"The Fast and the Furious", y:"2001", m:106, b:"Original street-racing entry introducing Dom & Brian." },
+      { t:"The Turbo Charged Prelude for 2 Fast 2 Furious", y:"2003", m:6, b:"Bridges Brian's escape from L.A. to Miami." },
+      { t:"2 Fast 2 Furious", y:"2003", m:107, b:"Introduces Roman Pearce & Tej Parker." },
+      { t:"Los Bandoleros", y:"2009", m:20, b:"Dominican Republic prequel setting up Fast & Furious (2009)." },
+      { t:"Fast & Furious", y:"2009", m:107, b:"Reunites Dom, Brian, Letty & Mia." },
+      { t:"Fast Five", y:"2011", m:130, b:"Rio heist; introduces Luke Hobbs & the full team." },
+      { t:"Fast & Furious 6", y:"2013", m:130, b:"London mission vs. Owen Shaw (skip mid-credits until #8)." },
+      { t:"The Fast and the Furious: Tokyo Drift", y:"2006", m:104, b:"Set chronologically between Fast 6 and Furious 7." },
+      { t:"Furious 7", y:"2015", m:137, b:"Deckard Shaw revenge arc; Brian O'Conner's farewell." },
+      { t:"The Fate of the Furious", y:"2017", m:136, b:"Cipher hijacks Dom; Shaw joins the crew." },
+      { t:"Fast & Furious Presents: Hobbs & Shaw", y:"2019", m:137, b:"Spin-off teaming Luke Hobbs & Deckard Shaw." },
+      { t:"F9: The Fast Saga", y:"2021", m:143, b:"Introduces Jakob Toretto & reveals Han's survival." },
+      { t:"Fast X", y:"2023", m:141, b:"Dante Reyes' revenge; cliffhanger ending." },
+      { t:"Fast & Furious Spy Racers: Seasons 1–6", y:"2019–2021", m:1196, b:"Netflix spin-off starring Dom's cousin Tony Toretto." },
+      { t:"Fast Forever", y:"2028", m:0, b:"Eleventh & final mainline Fast Saga finale." }
+    ]},
+    { id:"harry-potter", tab:21, name:"Harry Potter", mono:"HP", tagline:"Wizarding World Saga & Fantastic Beasts Prequels", years:"2001 – 2022", note:"Watching all 11 Wizarding World films takes 26h 28m. Start with Fantastic Beasts for chronological order, or end with them for release order.", theme:{ accent:"#d4af37", accentInk:"#1a1400", bg:"#0a0705", bg2:"#140f0a", bg3:"#1d160e", surface:"#140f0a", line:"#2a2014", line2:"#40301e", ink:"#fdf6e8", muted:"#c9b896", dim:"#978a6c" }, films:[
+      { t:"Harry Potter and the Philosopher's Stone", y:"2001", m:152, b:"Year 1 (1991–92) — Harry enters Hogwarts and protects the Stone.", g:"Harry Potter — Main Saga" },
+      { t:"Harry Potter and the Chamber of Secrets", y:"2002", m:161, b:"Year 2 (1992–93) — Slytherin's monster petrifies students at Hogwarts.", g:"Harry Potter — Main Saga" },
+      { t:"Harry Potter and the Prisoner of Azkaban", y:"2004", m:142, b:"Year 3 (1993–94) — Sirius Black escapes Azkaban; Dementors guard the school.", g:"Harry Potter — Main Saga" },
+      { t:"Harry Potter and the Goblet of Fire", y:"2005", m:157, b:"Year 4 (1994–95) — Triwizard Tournament and Lord Voldemort's return.", g:"Harry Potter — Main Saga" },
+      { t:"Harry Potter and the Order of the Phoenix", y:"2007", m:138, b:"Year 5 (1995–96) — Dumbledore's Army forms against Umbridge & Death Eaters.", g:"Harry Potter — Main Saga" },
+      { t:"Harry Potter and the Half-Blood Prince", y:"2009", m:153, b:"Year 6 (1996–97) — Harry & Dumbledore uncover Voldemort's Horcrux past.", g:"Harry Potter — Main Saga" },
+      { t:"Harry Potter and the Deathly Hallows – Part 1", y:"2010", m:146, b:"Year 7 (1997–98) — Harry, Ron, and Hermione hunt Horcruxes on the run.", g:"Harry Potter — Main Saga" },
+      { t:"Harry Potter and the Deathly Hallows – Part 2", y:"2011", m:130, b:"Year 7 (May 1998) — Final Battle of Hogwarts against Voldemort.", g:"Harry Potter — Main Saga" },
+      { t:"Fantastic Beasts and Where to Find Them", y:"2016", m:133, b:"Set in 1926 — Newt Scamander visits New York; Gellert Grindelwald exposed.", g:"Fantastic Beasts — Prequel Trilogy" },
+      { t:"Fantastic Beasts: The Crimes of Grindelwald", y:"2018", m:134, b:"Set in 1927 — Grindelwald escapes custody and rallies followers in Paris.", g:"Fantastic Beasts — Prequel Trilogy" },
+      { t:"Fantastic Beasts: The Secrets of Dumbledore", y:"2022", m:142, b:"Set in 1932 — Dumbledore's team thwarts Grindelwald's election plot.", g:"Fantastic Beasts — Prequel Trilogy" }
+    ]},
+    { id:"james-bond", tab:22, name:"James Bond (007)", mono:"007", tagline:"Official Eon Film Series — 25 Films", years:"1962 – 2021", note:"Excludes non-Eon films (Casino Royale 1967 and Never Say Never Again 1983). The Daniel Craig era forms a standalone reboot storyline.", theme:{ accent:"#c9a45c", accentInk:"#1a1206", bg:"#06070a", bg2:"#0b0d12", bg3:"#11141b", surface:"#0b0d12", line:"#1d212b", line2:"#2e3442", ink:"#f2ede2", muted:"#b0ab9e", dim:"#807b70" }, films:[
+      { t:"Dr. No", y:"1962", m:110, b:"Bond investigates a missing agent in Jamaica and confronts Dr. No.", g:"Sean Connery Era (1962–1967)" },
+      { t:"From Russia with Love", y:"1963", m:115, b:"Bond is lured to Istanbul by SPECTRE in a Cold War trap.", g:"Sean Connery Era (1962–1967)" },
+      { t:"Goldfinger", y:"1964", m:110, b:"Bond uncovers a plot to irradiate Fort Knox's gold reserves.", g:"Sean Connery Era (1962–1967)" },
+      { t:"Thunderball", y:"1965", m:130, b:"Bond races to recover stolen nuclear warheads held by SPECTRE.", g:"Sean Connery Era (1962–1967)" },
+      { t:"You Only Live Twice", y:"1967", m:117, b:"Bond fakes his death to investigate a hijacked spacecraft in Japan.", g:"Sean Connery Era (1962–1967)" },
+      { t:"On Her Majesty's Secret Service", y:"1969", m:142, b:"Bond infiltrates Blofeld's Alpine clinic and falls in love.", g:"George Lazenby & Connery Return (1969–1971)" },
+      { t:"Diamonds Are Forever", y:"1971", m:120, b:"Bond poses as a diamond smuggler to stop Blofeld's satellite plot.", g:"George Lazenby & Connery Return (1969–1971)" },
+      { t:"Live and Let Die", y:"1973", m:121, b:"Bond investigates a Harlem drug lord's global narcotics scheme.", g:"Roger Moore Era (1973–1985)" },
+      { t:"The Man with the Golden Gun", y:"1974", m:125, b:"Bond faces assassin Scaramanga and a solar-energy weapon.", g:"Roger Moore Era (1973–1985)" },
+      { t:"The Spy Who Loved Me", y:"1977", m:125, b:"Bond teams with a Soviet agent against shipping magnate Stromberg.", g:"Roger Moore Era (1973–1985)" },
+      { t:"Moonraker", y:"1979", m:126, b:"Bond investigates a stolen space shuttle and a plot from orbit.", g:"Roger Moore Era (1973–1985)" },
+      { t:"For Your Eyes Only", y:"1981", m:127, b:"Bond retrieves a sunken encryption device before the Soviets do.", g:"Roger Moore Era (1973–1985)" },
+      { t:"Octopussy", y:"1983", m:131, b:"Bond trails a jewel smuggling ring to a rogue Soviet general.", g:"Roger Moore Era (1973–1985)" },
+      { t:"A View to a Kill", y:"1985", m:131, b:"Bond stops an industrialist's plot to destroy Silicon Valley.", g:"Roger Moore Era (1973–1985)" },
+      { t:"The Living Daylights", y:"1987", m:130, b:"Bond uncovers a Soviet-Afghan arms and opium conspiracy.", g:"Timothy Dalton Era (1987–1989)" },
+      { t:"Licence to Kill", y:"1989", m:133, b:"Bond goes rogue to avenge his friend Felix Leiter.", g:"Timothy Dalton Era (1987–1989)" },
+      { t:"GoldenEye", y:"1995", m:130, b:"Bond stops a rogue 006 from using a satellite EMP weapon.", g:"Pierce Brosnan Era (1995–2002)" },
+      { t:"Tomorrow Never Dies", y:"1997", m:119, b:"Bond prevents a media mogul from starting World War III.", g:"Pierce Brosnan Era (1995–2002)" },
+      { t:"The World Is Not Enough", y:"1999", m:128, b:"Bond protects an oil heiress from a nuclear blackmail plot.", g:"Pierce Brosnan Era (1995–2002)" },
+      { t:"Die Another Day", y:"2002", m:133, b:"Bond tracks a North Korean villain and a diamond laser.", g:"Pierce Brosnan Era (1995–2002)" },
+      { t:"Casino Royale", y:"2006", m:144, b:"Bond earns his 00 status and faces Le Chiffre at poker.", g:"Daniel Craig Era (2006–2021)" },
+      { t:"Quantum of Solace", y:"2008", m:106, b:"Bond seeks revenge for Vesper and uncovers a water cartel.", g:"Daniel Craig Era (2006–2021)" },
+      { t:"Skyfall", y:"2012", m:143, b:"Bond defends M from a cyberterrorist with a personal grudge.", g:"Daniel Craig Era (2006–2021)" },
+      { t:"Spectre", y:"2015", m:148, b:"Bond uncovers the truth about SPECTRE and his past.", g:"Daniel Craig Era (2006–2021)" },
+      { t:"No Time to Die", y:"2021", m:163, b:"Bond returns to face a bioweapon plot and a final sacrifice.", g:"Daniel Craig Era (2006–2021)" }
+    ]},
+    { id:"xmen", tab:23, name:"X-Men", mono:"X", tagline:"Mutant Saga — Films, Animation & Live-Action Series", years:"1989 – 2024", note:"Skipping the animated catalogue cuts ~61 hours. Skipping Legion and The Gifted saves another ~40 hours, leaving a lean ~36-hour film-only run.", theme:{ accent:"#ffce1f", accentInk:"#171000", bg:"#0a0d14", bg2:"#111723", bg3:"#171e2c", surface:"#141b28", line:"#242e40", line2:"#33415a", ink:"#eef1f8", muted:"#9aa6bd", dim:"#7c88a1" }, films:[
+      { t:"X-Men: First Class", y:"2011", m:131, b:"Young Xavier & Magneto form the first X-Men.", g:"Prequel Era" },
+      { t:"X-Men: Days of Future Past", y:"2014", m:131, b:"Wolverine is sent back in time to prevent the Sentinel future.", g:"Prequel Era" },
+      { t:"X-Men Origins: Wolverine", y:"2009", m:107, b:"Wolverine's origin story from 1845 to Weapon X.", g:"Prequel Era" },
+      { t:"X-Men: Apocalypse", y:"2016", m:143, b:"The first mutant Apocalypse rises in 1983.", g:"Prequel Era" },
+      { t:"Dark Phoenix", y:"2019", m:114, b:"Jean Grey's transformation into the Dark Phoenix.", g:"Prequel Era" },
+      { t:"X-Men", y:"2000", m:104, b:"Wolverine joins Xavier's team against Magneto.", g:"Original Timeline" },
+      { t:"X2: X-Men United", y:"2003", m:134, b:"Stryker's assault on Xavier's school unites mutants.", g:"Original Timeline" },
+      { t:"X-Men: The Last Stand", y:"2006", m:104, b:"The Dark Phoenix saga and the mutant cure conflict.", g:"Original Timeline" },
+      { t:"The Wolverine", y:"2013", m:126, b:"Wolverine in Japan, dealing with mortality and Yashida.", g:"Wolverine Saga" },
+      { t:"Deadpool", y:"2016", m:108, b:"Wade Wilson's revenge-fuelled origin story.", g:"Deadpool Files" },
+      { t:"Deadpool 2", y:"2018", m:119, b:"Deadpool forms X-Force to protect a young mutant.", g:"Deadpool Files" },
+      { t:"The New Mutants", y:"2020", m:94, b:"Young mutants trapped in a secret facility face their fears.", g:"Spin-Offs" },
+      { t:"Logan", y:"2017", m:137, b:"An aging Wolverine protects a young mutant in 2029.", g:"Late Timeline" },
+      { t:"Deadpool & Wolverine", y:"2024", m:127, b:"Deadpool drags Wolverine into a multiverse adventure.", g:"Late Timeline" },
+      { t:"Pryde of the X-Men", y:"1989", m:22, b:"Pilot for an unmade animated X-Men series.", g:"Television & Animation" },
+      { t:"X-Men: The Animated Series", y:"1992", m:1672, b:"The classic 5-season animated series.", g:"Television & Animation" },
+      { t:"X-Men: Evolution", y:"2000", m:1144, b:"Teen X-Men learn their powers across 4 seasons.", g:"Television & Animation" },
+      { t:"Wolverine and the X-Men", y:"2009", m:572, b:"Wolverine leads the X-Men after Xavier's disappearance.", g:"Television & Animation" },
+      { t:"Marvel Anime: Wolverine", y:"2011", m:264, b:"Anime series following Wolverine in Japan.", g:"Television & Animation" },
+      { t:"Marvel Anime: X-Men", y:"2011", m:264, b:"Anime X-Men series set in Japan.", g:"Television & Animation" },
+      { t:"X-Men '97", y:"2024", m:220, b:"Revival sequel to the 1992 animated series.", g:"Television & Animation" },
+      { t:"Legion", y:"2017", m:1215, b:"David Haller's psychic journey across 3 seasons.", g:"Television & Animation" },
+      { t:"The Gifted", y:"2017", m:1218, b:"A family on the run with mutant children across 2 seasons.", g:"Television & Animation" }
+    ]},
+    { id:"bourne", tab:24, name:"The Bourne Franchise", mono:"B", tagline:"Amnesiac Assassin Action Thriller", years:"2002 – 2016", note:"All 5 films follow release order, which directly aligns with the overarching timeline. Total marathon runtime: 10h 0m (600 minutes).", theme:{ accent:"#7ba8d4", accentInk:"#04101c", bg:"#05090e", bg2:"#0a1019", bg3:"#0f1824", surface:"#0a1019", line:"#1a2b3c", line2:"#2a4257", ink:"#e8f1f9", muted:"#9cb0c4", dim:"#75899c" }, films:[
+      { t:"The Bourne Identity", y:"2002", m:119, b:"Amnesiac assassin Jason Bourne uncovers his ties to Operation Treadstone while evading hits across Europe." },
+      { t:"The Bourne Supremacy", y:"2004", m:108, b:"Framed for a botched CIA operation, Bourne returns to track down who set him up." },
+      { t:"The Bourne Ultimatum", y:"2007", m:115, b:"Bourne races to expose Operation Blackbriar and learn his true origins." },
+      { t:"The Bourne Legacy", y:"2012", m:135, b:"Sidequel following genetically enhanced operative Aaron Cross (Jeremy Renner)." },
+      { t:"Jason Bourne", y:"2016", m:123, b:"Matt Damon returns as Bourne uncovers secrets linking his father to covert CIA surveillance." }
+    ]},
+    { id:"marvel-master", tab:25, name:"Marvel Multiverse Master", mono:"MV", tagline:"Complete MCU, SSU & Legacy Multiverse Checklist", years:"1998 – 2027", note:"Grand master total: 118 entries across 3 tabs (~397h 07m combined). Tab 1: 77 movies & specials. Tab 2: 29 live-action series seasons. Tab 3: 12 one-shots & animation titles.", theme:{ accent:"#ed1d24", accentInk:"#ffffff", bg:"#0b0507", bg2:"#140a0d", bg3:"#1d0e13", surface:"#160b10", line:"#2c1620", line2:"#451f2c", ink:"#f4ecee", muted:"#b09aa1", dim:"#8a737a" }, films:[
+      { t:"Captain America: The First Avenger", y:"2011", m:124, b:"Steve Rogers becomes Captain America during WWII.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Captain Marvel", y:"2019", m:123, b:"Carol Danvers becomes Captain Marvel in the 1990s.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Iron Man", y:"2008", m:126, b:"Tony Stark builds the first Iron Man suit.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Iron Man 2", y:"2010", m:124, b:"Stark faces Ivan Vanko and his own legacy.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"The Incredible Hulk", y:"2008", m:112, b:"Bruce Banner hunts for a cure while on the run.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Thor", y:"2011", m:115, b:"Thor is banished to Earth and learns humility.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"The Avengers", y:"2012", m:143, b:"Earth's mightiest heroes unite against Loki.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Thor: The Dark World", y:"2013", m:112, b:"Thor battles Malekith and the Dark Elves.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Iron Man 3", y:"2013", m:130, b:"Stark faces the Mandarin after the Battle of New York.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Captain America: The Winter Soldier", y:"2014", m:136, b:"Cap uncovers HYDRA within S.H.I.E.L.D.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Guardians of the Galaxy", y:"2014", m:121, b:"Peter Quill and his crew save the galaxy.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Guardians of the Galaxy Vol. 2", y:"2017", m:136, b:"The Guardians meet Ego and face family drama.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Avengers: Age of Ultron", y:"2015", m:141, b:"Stark's AI Ultron threatens humanity.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Ant-Man", y:"2015", m:117, b:"Scott Lang becomes Ant-Man under Hank Pym.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Captain America: Civil War", y:"2016", m:147, b:"The Avengers split over the Sokovia Accords.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Black Widow", y:"2021", m:134, b:"Natasha confronts her past and the Red Room.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Black Panther", y:"2018", m:134, b:"T'Challa takes the throne of Wakanda.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Spider-Man: Homecoming", y:"2017", m:133, b:"Peter Parker balances high school and heroics.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Doctor Strange", y:"2016", m:115, b:"Stephen Strange learns the mystic arts.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Thor: Ragnarok", y:"2017", m:130, b:"Thor faces Hela and Asgard's destruction.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Ant-Man and the Wasp", y:"2018", m:118, b:"Scott and Hope rescue Janet from the Quantum Realm.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Avengers: Infinity War", y:"2018", m:149, b:"Thanos gathers the Infinity Stones.", g:"Tab 1 · MCU Infinity Saga Era" },
+      { t:"Blade", y:"1998", m:120, b:"Half-vampire Blade hunts the vampire underworld.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Blade II", y:"2002", m:117, b:"Blade battles the Reaper strain of vampires.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Blade: Trinity", y:"2004", m:113, b:"Blade faces Dracula and the vampire nation.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Daredevil", y:"2003", m:103, b:"Matt Murdock becomes the vigilante Daredevil.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Elektra", y:"2005", m:97, b:"Elektra protects a girl from assassins.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Fantastic Four", y:"2005", m:106, b:"The Four get their powers and face Doctor Doom.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Fantastic Four: Rise of the Silver Surfer", y:"2007", m:92, b:"The Four face the Silver Surfer and Galactus.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Spider-Man", y:"2002", m:121, b:"Peter Parker becomes Spider-Man.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Spider-Man 2", y:"2004", m:127, b:"Peter faces Doc Ock and doubts his calling.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Spider-Man 3", y:"2007", m:139, b:"Spider-Man faces Venom and the Sandman.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"The Amazing Spider-Man", y:"2012", m:136, b:"Andrew Garfield's Peter Parker origin.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"The Amazing Spider-Man 2", y:"2014", m:142, b:"Spidey faces Electro and the Green Goblin.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"X-Men", y:"2000", m:104, b:"Wolverine joins Xavier's X-Men against Magneto.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"X2: X-Men United", y:"2003", m:134, b:"Stryker attacks the X-Mansion.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"X-Men: The Last Stand", y:"2006", m:104, b:"The Dark Phoenix saga and mutant cure.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"X-Men Origins: Wolverine", y:"2009", m:107, b:"Wolverine's origin and Weapon X.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"X-Men: First Class", y:"2011", m:131, b:"Xavier and Magneto form the first X-Men.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"The Wolverine", y:"2013", m:126, b:"Wolverine in Japan dealing with mortality.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"X-Men: Days of Future Past", y:"2014", m:132, b:"Wolverine time-travels to prevent the Sentinel future.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Deadpool", y:"2016", m:108, b:"Wade Wilson's revenge origin.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"X-Men: Apocalypse", y:"2016", m:144, b:"Apocalypse rises in 1983.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Logan", y:"2017", m:137, b:"An aging Wolverine protects a young mutant.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Deadpool 2", y:"2018", m:119, b:"Deadpool forms X-Force.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Dark Phoenix", y:"2019", m:114, b:"Jean Grey becomes the Dark Phoenix.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"The New Mutants", y:"2020", m:94, b:"Young mutants trapped in a secret facility.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Spider-Man: Into the Spider-Verse", y:"2018", m:117, b:"Miles Morales meets Spider-People from other dimensions.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Spider-Man: Across the Spider-Verse", y:"2023", m:140, b:"Miles faces the Spider-Society and canon events.", g:"Tab 1 · Legacy Multiverse Worlds" },
+      { t:"Madame Web", y:"2024", m:116, b:"Cassie Webb gains clairvoyance and protects three spider-powered girls.", g:"Tab 1 · Sony's Spider-Man Universe" },
+      { t:"Venom", y:"2018", m:112, b:"Eddie Brock bonds with the Venom symbiote.", g:"Tab 1 · Sony's Spider-Man Universe" },
+      { t:"Venom: Let There Be Carnage", y:"2021", m:97, b:"Venom faces Cletus Kasady's Carnage.", g:"Tab 1 · Sony's Spider-Man Universe" },
+      { t:"Morbius", y:"2022", m:104, b:"Dr. Michael Morbius becomes a living vampire.", g:"Tab 1 · Sony's Spider-Man Universe" },
+      { t:"Venom: The Last Dance", y:"2024", m:110, b:"Eddie and Venom face their final hunt.", g:"Tab 1 · Sony's Spider-Man Universe" },
+      { t:"Kraven the Hunter", y:"2024", m:127, b:"Sergei Kravinoff becomes Kraven the Hunter.", g:"Tab 1 · Sony's Spider-Man Universe" },
+      { t:"Avengers: Endgame", y:"2019", m:181, b:"The Avengers undo the Snap.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Shang-Chi and the Legend of the Ten Rings", y:"2021", m:132, b:"Shang-Chi faces the Ten Rings and Wenwu.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Spider-Man: Far From Home", y:"2019", m:129, b:"Peter faces Mysterio on a European trip.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Eternals", y:"2021", m:156, b:"The Eternals reunite to stop the Emergence.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Spider-Man: No Way Home", y:"2021", m:148, b:"Peter opens the multiverse and teams with other Spider-Men.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Doctor Strange in the Multiverse of Madness", y:"2022", m:126, b:"Strange protects America Chavez across the multiverse.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Black Panther: Wakanda Forever", y:"2022", m:161, b:"Wakanda faces Namor and the loss of T'Challa.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Thor: Love and Thunder", y:"2022", m:118, b:"Thor faces Gorr and reunites with Jane.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Werewolf by Night", y:"2022", m:53, b:"Jack Russell competes in a monstrous hunt.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"The Guardians of the Galaxy Holiday Special", y:"2022", m:42, b:"The Guardians kidnap Kevin Bacon for Christmas.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Ant-Man and the Wasp: Quantumania", y:"2023", m:124, b:"Scott Lang faces Kang in the Quantum Realm.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Guardians of the Galaxy Vol. 3", y:"2023", m:150, b:"The Guardians face the High Evolutionary and save Rocket.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"The Marvels", y:"2023", m:105, b:"Carol, Kamala, and Monica swap places via entanglement.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Deadpool & Wolverine", y:"2024", m:128, b:"Deadpool drags Wolverine into a multiverse adventure.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Captain America: Brave New World", y:"2025", m:118, b:"Sam Wilson faces a new political crisis.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Thunderbolts*", y:"2025", m:126, b:"A team of anti-heroes assembles under government control.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"The Fantastic Four: First Steps", y:"2025", m:115, b:"The Fantastic Four debut in the MCU.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"The Punisher: One Last Kill", y:"2026", m:51, b:"Frank Castle returns for a final mission.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Spider-Man: Brand New Day", y:"2026", m:145, b:"Peter Parker starts a new chapter.", g:"Tab 1 · MCU Multiverse Saga Era" },
+      { t:"Avengers: Doomsday", y:"2026", m:0, b:"The next Avengers ensemble film. Runtime TBD.", g:"Tab 1 · Upcoming Finale Releases" },
+      { t:"Spider-Man: Beyond the Spider-Verse", y:"2027", m:0, b:"Miles Morales' Spider-Verse finale. Runtime TBD.", g:"Tab 1 · Upcoming Finale Releases" },
+      { t:"Avengers: Secret Wars", y:"2027", m:0, b:"The Multiverse Saga finale. Runtime TBD.", g:"Tab 1 · Upcoming Finale Releases" },
+      { t:"Daredevil: Season 1", y:"2015", m:695, b:"Matt Murdock takes on Wilson Fisk in Hell's Kitchen.", g:"Tab 2 · Netflix / Defenders Saga" },
+      { t:"Jessica Jones: Season 1", y:"2015", m:675, b:"Jessica faces Kilgrave and her own trauma.", g:"Tab 2 · Netflix / Defenders Saga" },
+      { t:"Daredevil: Season 2", y:"2016", m:705, b:"Matt faces the Punisher and Elektra.", g:"Tab 2 · Netflix / Defenders Saga" },
+      { t:"Luke Cage: Season 1", y:"2016", m:715, b:"Luke Cage cleans up Harlem.", g:"Tab 2 · Netflix / Defenders Saga" },
+      { t:"Iron Fist: Season 1", y:"2017", m:715, b:"Danny Rand returns to reclaim his company.", g:"Tab 2 · Netflix / Defenders Saga" },
+      { t:"The Defenders", y:"2017", m:415, b:"The four heroes unite against the Hand.", g:"Tab 2 · Netflix / Defenders Saga" },
+      { t:"The Punisher: Season 1", y:"2017", m:690, b:"Frank Castle uncovers a military conspiracy.", g:"Tab 2 · Netflix / Defenders Saga" },
+      { t:"Jessica Jones: Season 2", y:"2018", m:695, b:"Jessica digs into IGH and her own past.", g:"Tab 2 · Netflix / Defenders Saga" },
+      { t:"Luke Cage: Season 2", y:"2018", m:750, b:"Luke faces Bushmaster and his own rise to power.", g:"Tab 2 · Netflix / Defenders Saga" },
+      { t:"Iron Fist: Season 2", y:"2018", m:530, b:"Danny and Colleen face new threats.", g:"Tab 2 · Netflix / Defenders Saga" },
+      { t:"Daredevil: Season 3", y:"2018", m:685, b:"Matt returns to face Kingpin's rise from prison.", g:"Tab 2 · Netflix / Defenders Saga" },
+      { t:"The Punisher: Season 2", y:"2019", m:685, b:"Frank faces a new conspiracy and a deadly enemy.", g:"Tab 2 · Netflix / Defenders Saga" },
+      { t:"Jessica Jones: Season 3", y:"2019", m:675, b:"Jessica faces a new serial killer.", g:"Tab 2 · Netflix / Defenders Saga" },
+      { t:"Loki: Season 1", y:"2021", m:288, b:"Loki navigates the TVA and the multiverse.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"WandaVision", y:"2021", m:345, b:"Wanda processes grief through sitcom realities.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"The Falcon and the Winter Soldier", y:"2021", m:305, b:"Sam and Bucky face the Flag Smashers.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"Hawkeye", y:"2021", m:285, b:"Clint passes the torch to Kate Bishop.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"Moon Knight", y:"2022", m:288, b:"Marc Spector serves Khonshu.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"Echo", y:"2024", m:210, b:"Maya Lopez returns to her Choctaw roots.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"She-Hulk: Attorney at Law", y:"2022", m:300, b:"Jennifer Walters balances law and heroics.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"Ms. Marvel", y:"2022", m:275, b:"Kamala Khan discovers her powers and heritage.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"Ironheart", y:"2025", m:285, b:"Riri Williams builds her own suit.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"Secret Invasion", y:"2023", m:265, b:"Fury faces a Skrull invasion on Earth.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"Loki: Season 2", y:"2023", m:305, b:"Loki fights to save the multiverse and the TVA.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"Agatha All Along", y:"2024", m:360, b:"Agatha Harkness walks the Witches' Road.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"Daredevil: Born Again: Season 1", y:"2025", m:426, b:"Matt Murdock and Wilson Fisk clash again.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"Wonder Man", y:"2026", m:245, b:"Simon Williams' Hollywood story.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"Daredevil: Born Again: Season 2", y:"2026", m:390, b:"Matt and Fisk's conflict escalates.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"VisionQuest", y:"2026", m:428, b:"Vision's journey continues.", g:"Tab 2 · Disney+ Live-Action Series" },
+      { t:"Eyes of Wakanda", y:"2025", m:122, b:"Wakandan warriors across history.", g:"Tab 3 · Infinity Saga Era" },
+      { t:"Marvel Studios One-Shot: Agent Carter", y:"2013", m:15, b:"Peggy Carter's postwar mission.", g:"Tab 3 · Infinity Saga Era" },
+      { t:"Marvel Studios One-Shot: A Funny Thing Happened on the Way to Thor's Hammer", y:"2011", m:4, b:"Coulson's pit stop.", g:"Tab 3 · Infinity Saga Era" },
+      { t:"Marvel Studios One-Shot: The Consultant", y:"2011", m:4, b:"Coulson and Sitwell discuss the Abomination.", g:"Tab 3 · Infinity Saga Era" },
+      { t:"Marvel Studios One-Shot: Item 47", y:"2012", m:12, b:"A couple finds Chitauri tech.", g:"Tab 3 · Infinity Saga Era" },
+      { t:"Marvel Studios One-Shot: All Hail the King", y:"2014", m:14, b:"Trevor Slattery in prison.", g:"Tab 3 · Infinity Saga Era" },
+      { t:"I Am Groot: Season 1", y:"2022", m:22, b:"Baby Groot's animated shorts.", g:"Tab 3 · Infinity Saga Era" },
+      { t:"I Am Groot: Season 2", y:"2023", m:23, b:"More Baby Groot shorts.", g:"Tab 3 · Infinity Saga Era" },
+      { t:"What If...?: Season 1", y:"2021", m:295, b:"The Watcher explores alternate timelines.", g:"Tab 3 · Multiverse Saga Era" },
+      { t:"Marvel Zombies", y:"2025", m:134, b:"A zombie apocalypse in the MCU.", g:"Tab 3 · Multiverse Saga Era" },
+      { t:"What If...?: Season 2", y:"2023", m:285, b:"More alternate MCU stories.", g:"Tab 3 · Multiverse Saga Era" },
+      { t:"What If...?: Season 3", y:"2024", m:250, b:"The final season of alternate tales.", g:"Tab 3 · Multiverse Saga Era" }
+    ]},
+    { id:"dc-universe", tab:26, name:"DC Universe", mono:"DC", tagline:"DCEU Legacy & Rebooted DCU Checklist", years:"2013 – 2026", note:"Complete released timeline: 22 entries. The Flash resets the cinematic timeline; Blue Beetle carries forward into the rebooted DCU. Skipping the DCEU legacy era leaves the rebooted DCU at ~21h 16m.", theme:{ accent:"#1e88e5", accentInk:"#ffffff", bg:"#050709", bg2:"#0a0e14", bg3:"#0f151e", surface:"#0a0e14", line:"#1a2233", line2:"#2a3a55", ink:"#e8f0fa", muted:"#9badc5", dim:"#748699" }, films:[
+      { t:"Wonder Woman", y:"2017", m:141, b:"Diana leaves Themyscira to fight in WWI.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"Wonder Woman 1984", y:"2020", m:120, b:"Diana faces Maxwell Lord and Cheetah in 1984.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"Man of Steel", y:"2013", m:143, b:"Kal-El becomes Superman and faces Zod.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"Batman v Superman: Dawn of Justice", y:"2016", m:151, b:"Batman and Superman clash before Doomsday.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"Suicide Squad", y:"2016", m:123, b:"Task Force X is assembled by Amanda Waller.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"Justice League", y:"2017", m:120, b:"The League unites against Steppenwolf.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"Aquaman", y:"2018", m:143, b:"Arthur Curry claims the throne of Atlantis.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"Shazam!", y:"2019", m:132, b:"Billy Batson becomes Shazam.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"Birds of Prey", y:"2020", m:109, b:"Harley Quinn and the Birds take on Black Mask.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"The Suicide Squad", y:"2021", m:132, b:"Task Force X takes on Starro.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"Peacemaker: Season 1", y:"2022", m:320, b:"Peacemaker faces the Butterflies.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"Black Adam", y:"2022", m:125, b:"Teth-Adam awakens in modern Kahndaq.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"Shazam! Fury of the Gods", y:"2023", m:130, b:"Billy faces the Daughters of Atlas.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"The Flash", y:"2023", m:144, b:"Barry Allen resets the timeline.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"Blue Beetle", y:"2023", m:127, b:"Jaime Reyes bonds with the Scarab.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"Aquaman and the Lost Kingdom", y:"2023", m:124, b:"Arthur faces Black Manta and the Lost Kingdom.", g:"DCEU Legacy Era (2013–2023)" },
+      { t:"Clayface", y:"2026", m:108, b:"Chronological prequel set prior to Creature Commandos.", g:"Rebooted DCU — Chapter One (2024–2026)" },
+      { t:"Creature Commandos: Season 1", y:"2024", m:161, b:"Amanda Waller's monster squad.", g:"Rebooted DCU — Chapter One (2024–2026)" },
+      { t:"Superman", y:"2025", m:129, b:"James Gunn's Superman debut.", g:"Rebooted DCU — Chapter One (2024–2026)" },
+      { t:"Peacemaker: Season 2", y:"2025", m:320, b:"Peacemaker continues in the rebooted DCU.", g:"Rebooted DCU — Chapter One (2024–2026)" },
+      { t:"Supergirl", y:"2026", m:108, b:"Kara Zor-El takes the spotlight.", g:"Rebooted DCU — Chapter One (2024–2026)" },
+      { t:"Lanterns: Season 1", y:"2026", m:450, b:"Hal Jordan and John Stewart investigate on Earth.", g:"Rebooted DCU — Chapter One (2024–2026)" }
+    ]},
+    { id:"jurassic-park", tab:27, name:"Jurassic Park & World", mono:"JP", tagline:"Dinosaur Survival & Chaos Saga", years:"1993 – 2025", note:"The 7 core feature films total 14h 41m. Adding both Netflix animated series and two short films brings the complete canon marathon to roughly 50 hours.", theme:{ accent:"#d4a017", accentInk:"#1a1200", bg:"#060a05", bg2:"#0a120a", bg3:"#0f1a0e", surface:"#0a120a", line:"#1c2a18", line2:"#2e4426", ink:"#f2f5e4", muted:"#aab894", dim:"#7f8f6c" }, films:[
+      { t:"Jurassic Park", y:"1993", m:127, b:"Original Isla Nublar park preview goes wrong after sabotage.", g:"Complete Canon Chronological" },
+      { t:"The Lost World: Jurassic Park", y:"1997", m:129, b:"Set 4 years later on Isla Sorna (Site B) & San Diego.", g:"Complete Canon Chronological" },
+      { t:"Jurassic Park III", y:"2001", m:92, b:"Dr. Alan Grant returns to Isla Sorna on a rescue mission.", g:"Complete Canon Chronological" },
+      { t:"Jurassic World", y:"2015", m:124, b:"22 years after the first film; luxury park falls to Indominus rex.", g:"Complete Canon Chronological" },
+      { t:"Jurassic World: Camp Cretaceous", y:"2020–2022", m:1176, b:"Animated series (S1–S5, 49 eps). Bridges into Fallen Kingdom.", g:"Complete Canon Chronological" },
+      { t:"Jurassic World: Fallen Kingdom", y:"2018", m:128, b:"Isla Nublar volcano erupts; dinosaurs brought to mainland.", g:"Complete Canon Chronological" },
+      { t:"Battle at Big Rock", y:"2019", m:8, b:"Short film set 1 year after Fallen Kingdom.", g:"Complete Canon Chronological" },
+      { t:"Jurassic World Dominion: The Prologue", y:"2021", m:5, b:"Short film with Cretaceous flashback.", g:"Complete Canon Chronological" },
+      { t:"Jurassic World: Chaos Theory", y:"2024–2025", m:720, b:"Animated series (S1–S3). Follows the Nublar Six after Fallen Kingdom.", g:"Complete Canon Chronological" },
+      { t:"Jurassic World Dominion", y:"2022", m:147, b:"4 years after Fallen Kingdom; legacy & modern casts unite.", g:"Complete Canon Chronological" },
+      { t:"Jurassic World: Chaos Theory (Season 4)", y:"2025", m:216, b:"Animated series S4. Concludes around Dominion.", g:"Complete Canon Chronological" },
+      { t:"Jurassic World Rebirth", y:"2025", m:134, b:"5 years after Dominion; equatorial island DNA extraction mission.", g:"Complete Canon Chronological" }
+    ]},
+    { id:"lord-of-the-rings", tab:28, name:"Middle-earth (LOTR & Hobbit)", mono:"ME", tagline:"Tolkien's Epic Fantasy Saga", years:"2001 – 2024", note:"Watch LOTR → The Hobbit for release order (best for first-time viewers), or The Hobbit → LOTR for chronological order. Runtimes shown are theatrical.", theme:{ accent:"#c9a227", accentInk:"#1a1200", bg:"#08070a", bg2:"#0e0d12", bg3:"#15131b", surface:"#0e0d12", line:"#201d28", line2:"#332e40", ink:"#f0edf7", muted:"#a8a4b8", dim:"#7c788c" }, films:[
+      { t:"The Fellowship of the Ring", y:"2001", m:178, b:"Frodo & the Fellowship set out from Rivendell to destroy the One Ring.", g:"The Lord of the Rings Trilogy" },
+      { t:"The Two Towers", y:"2002", m:179, b:"Gollum guides Frodo & Sam; Rohan battles Saruman at Helm's Deep.", g:"The Lord of the Rings Trilogy" },
+      { t:"The Return of the King", y:"2003", m:201, b:"Battle of Pelennor Fields and final climb up Mount Doom.", g:"The Lord of the Rings Trilogy" },
+      { t:"The Hobbit: An Unexpected Journey", y:"2012", m:169, b:"Bilbo joins Thorin's company; finds the One Ring.", g:"The Hobbit Trilogy" },
+      { t:"The Hobbit: The Desolation of Smaug", y:"2013", m:161, b:"Company crosses Mirkwood & Lake-town to confront Smaug.", g:"The Hobbit Trilogy" },
+      { t:"The Hobbit: The Battle of the Five Armies", y:"2014", m:144, b:"Men, Elves, and Dwarves unite against Orc armies.", g:"The Hobbit Trilogy" },
+      { t:"The Lord of the Rings: The War of the Rohirrim", y:"2024", m:134, b:"Anime feature telling the legend of Helm Hammerhand.", g:"Animated Prequel" }
+    ]},
+    { id:"maze-runner", tab:29, name:"The Maze Runner", mono:"MR", tagline:"Dystopian Survival Trilogy", years:"2014 – 2018", note:"Release order and chronological story order are identical. Complete trilogy: 6h 27m (387 minutes).", theme:{ accent:"#e0a843", accentInk:"#1a1204", bg:"#080705", bg2:"#100e09", bg3:"#18150d", surface:"#100e09", line:"#221d14", line2:"#382f20", ink:"#faf5e8", muted:"#c0b394", dim:"#948a6c" }, films:[
+      { t:"The Maze Runner", y:"2014", m:113, b:"Chapter 1 · The Glade — Thomas wakes up with erased memories inside a walled Glade." },
+      { t:"Maze Runner: The Scorch Trials", y:"2015", m:132, b:"Chapter 2 · The Scorch — Survivors cross a sun-scorched wasteland evading WCKD." },
+      { t:"Maze Runner: The Death Cure", y:"2018", m:142, b:"Chapter 3 · The Last City — Thomas leads a final infiltration into WCKD's Last City." }
+    ]},
+    { id:"monsterverse", tab:30, name:"MonsterVerse (Godzilla & Kong)", mono:"MV", tagline:"Titan Kaiju Cinematic Universe", years:"2014 – 2027", note:"The 5 released feature films total 10h 1m. Including Skull Island and both Monarch seasons brings the full canon watch to roughly 29 hours.", theme:{ accent:"#3fb8d4", accentInk:"#02121a", bg:"#04080a", bg2:"#080f13", bg3:"#0c161c", surface:"#080f13", line:"#162831", line2:"#234050", ink:"#e6f5fa", muted:"#94b0bd", dim:"#6c8894" }, films:[
+      { t:"Kong: Skull Island", y:"2017", m:118, b:"1973 — First chronological entry introducing Monarch and young Kong.", g:"Complete Canon Chronological" },
+      { t:"Skull Island", y:"2023", m:179, b:"1990s — Netflix animated series (S1, 8 eps).", g:"Complete Canon Chronological" },
+      { t:"Godzilla", y:"2014", m:123, b:"2014 — G-Day in San Francisco reveals Titans to the public world.", g:"Complete Canon Chronological" },
+      { t:"Monarch: Legacy of Monsters (Season 1)", y:"2023–2024", m:470, b:"2015 (with 1950s flashbacks) — Bridges Godzilla and King of the Monsters.", g:"Complete Canon Chronological" },
+      { t:"Monarch: Legacy of Monsters (Season 2)", y:"2026", m:480, b:"2016–2017 — Action shifts to Skull Island and Titan X.", g:"Complete Canon Chronological" },
+      { t:"Godzilla: King of the Monsters", y:"2019", m:132, b:"2019 — Battle of Boston crowns Godzilla as King of the Monsters.", g:"Complete Canon Chronological" },
+      { t:"Godzilla vs. Kong", y:"2021", m:113, b:"2024 — Apex Cybernetics and Hong Kong battle.", g:"Complete Canon Chronological" },
+      { t:"Godzilla x Kong: The New Empire", y:"2024", m:115, b:"2027 — Kong rules Hollow Earth while Godzilla defends the surface.", g:"Complete Canon Chronological" },
+      { t:"Godzilla x Kong: Supernova", y:"2027", m:0, b:"Next chapter following The New Empire. Runtime TBA.", g:"Complete Canon Chronological" }
+    ]},
+    { id:"mission-impossible", tab:31, name:"Mission: Impossible", mono:"MI", tagline:"Ethan Hunt's Spy Action Saga", years:"1996 – 2025", note:"Official runtimes may vary by 1 minute depending on studio credits formatting. Total marathon runtime: 18h 21m (1,101 minutes).", theme:{ accent:"#c8102e", accentInk:"#ffffff", bg:"#0a0507", bg2:"#14080b", bg3:"#1d0c11", surface:"#14080b", line:"#2a1018", line2:"#421a28", ink:"#f5e9ec", muted:"#b0949c", dim:"#8a6f77" }, films:[
+      { t:"Mission: Impossible", y:"1996", m:110, b:"Ethan Hunt clears his name and exposes a double agent inside the IMF." },
+      { t:"Mission: Impossible 2", y:"2000", m:123, b:"Hunt races to stop a deadly engineered virus called Chimera." },
+      { t:"Mission: Impossible III", y:"2006", m:126, b:"Hunt returns to field duty to face arms dealer Owen Davian." },
+      { t:"Mission: Impossible – Ghost Protocol", y:"2011", m:132, b:"Disavowed after a Kremlin bombing, Hunt's team goes off the grid." },
+      { t:"Mission: Impossible – Rogue Nation", y:"2015", m:131, b:"Hunt and the IMF track down the Syndicate." },
+      { t:"Mission: Impossible – Fallout", y:"2018", m:147, b:"Hunt recovers stolen plutonium and stops nuclear weapons." },
+      { t:"Mission: Impossible – Dead Reckoning Part One", y:"2023", m:163, b:"Hunt races to recover a key tied to a rogue AI called the Entity." },
+      { t:"Mission: Impossible – The Final Reckoning", y:"2025", m:169, b:"The continuing battle to stop the Entity before a global catastrophe." }
+    ]},
+    { id:"star-wars", tab:32, name:"Star Wars", mono:"SW", tagline:"The Skywalker Saga & Beyond", years:"1999 – 2027", note:"Skipping animated shows cuts ~115 hours. Complete canon timeline: 30 entries (~207h 55m, ~8.66 days).", theme:{ accent:"#ffe81f", accentInk:"#0a0a00", bg:"#05060a", bg2:"#0a0c12", bg3:"#10131c", surface:"#0a0c12", line:"#1a1f2c", line2:"#2a3142", ink:"#eef1f8", muted:"#9aa6bd", dim:"#7c88a1" }, films:[
+      { t:"The Acolyte", y:"2024", m:340, b:"Set ~100 years before The Phantom Menace.", g:"The High Republic & Fall of the Jedi" },
+      { t:"Star Wars: Tales of the Jedi", y:"2022", m:90, b:"Spans pre-Episode I to post-Episode III.", g:"The High Republic & Fall of the Jedi" },
+      { t:"Star Wars: Episode I – The Phantom Menace", y:"1999", m:136, b:"Anakin Skywalker is discovered on Tatooine.", g:"The High Republic & Fall of the Jedi" },
+      { t:"Star Wars: Episode II – Attack of the Clones", y:"2002", m:120, b:"The Clone Wars begin; Anakin and Padmé fall in love.", g:"The High Republic & Fall of the Jedi" },
+      { t:"Star Wars: The Clone Wars (Film)", y:"2008", m:98, b:"Animated feature launching the Clone Wars series.", g:"The High Republic & Fall of the Jedi" },
+      { t:"Star Wars: The Clone Wars (Seasons 1–7)", y:"2008–2020", m:2970, b:"Final four episodes overlap with Revenge of the Sith.", g:"The High Republic & Fall of the Jedi" },
+      { t:"Star Wars: Tales of the Underworld", y:"2025", m:90, b:"Spans Clone Wars era to early Imperial rule.", g:"The High Republic & Fall of the Jedi" },
+      { t:"Star Wars: Episode III – Revenge of the Sith", y:"2005", m:140, b:"Anakin becomes Darth Vader; the Jedi are wiped out.", g:"The High Republic & Fall of the Jedi" },
+      { t:"Star Wars: Tales of the Empire", y:"2024", m:90, b:"Spans Order 66 through New Republic.", g:"Reign of the Empire & Age of Rebellion" },
+      { t:"Star Wars: The Bad Batch (Seasons 1–3)", y:"2021–2024", m:1170, b:"Clone Force 99 navigates the early Imperial era.", g:"Reign of the Empire & Age of Rebellion" },
+      { t:"Star Wars: Maul – Shadow Lord (Season 1)", y:"2026", m:250, b:"Maul's story in the Imperial era.", g:"Reign of the Empire & Age of Rebellion" },
+      { t:"Solo: A Star Wars Story", y:"2018", m:135, b:"Han Solo's origin as a smuggler.", g:"Reign of the Empire & Age of Rebellion" },
+      { t:"Obi-Wan Kenobi", y:"2022", m:275, b:"Obi-Wan's exile and rescue of Leia.", g:"Reign of the Empire & Age of Rebellion" },
+      { t:"Andor (Seasons 1–2)", y:"2022–2025", m:1170, b:"Season 2 leads directly into Rogue One.", g:"Reign of the Empire & Age of Rebellion" },
+      { t:"Star Wars Rebels (Seasons 1–4)", y:"2014–2018", m:1650, b:"The Ghost crew joins the Rebellion.", g:"Reign of the Empire & Age of Rebellion" },
+      { t:"Rogue One: A Star Wars Story", y:"2016", m:133, b:"The mission to steal the Death Star plans.", g:"Reign of the Empire & Age of Rebellion" },
+      { t:"Star Wars: Episode IV – A New Hope", y:"1977", m:121, b:"Luke Skywalker joins the Rebellion.", g:"Reign of the Empire & Age of Rebellion" },
+      { t:"Star Wars: Episode V – The Empire Strikes Back", y:"1980", m:124, b:"The Empire strikes back; Luke learns the truth.", g:"Reign of the Empire & Age of Rebellion" },
+      { t:"Star Wars: Episode VI – Return of the Jedi", y:"1983", m:131, b:"The Emperor falls; the Empire is defeated.", g:"Reign of the Empire & Age of Rebellion" },
+      { t:"The Mandalorian (Seasons 1 & 2)", y:"2019–2020", m:645, b:"Din Djarin protects Grogu across the Outer Rim.", g:"The New Republic & Rise of the First Order" },
+      { t:"The Book of Boba Fett", y:"2021–2022", m:315, b:"Essential bridge between Mandalorian S2 & S3.", g:"The New Republic & Rise of the First Order" },
+      { t:"The Mandalorian (Season 3)", y:"2023", m:330, b:"Din and Grogu reunite and retake Mandalore.", g:"The New Republic & Rise of the First Order" },
+      { t:"Star Wars: The Mandalorian and Grogu", y:"2026", m:132, b:"The Mandalorian's big-screen adventure.", g:"The New Republic & Rise of the First Order" },
+      { t:"Ahsoka (Season 1)", y:"2023", m:360, b:"Ahsoka Tano searches for Ezra Bridger.", g:"The New Republic & Rise of the First Order" },
+      { t:"Star Wars: Skeleton Crew", y:"2024–2025", m:320, b:"Kids lost in the galaxy find their way home.", g:"The New Republic & Rise of the First Order" },
+      { t:"Star Wars Resistance (Season 1)", y:"2018–2019", m:465, b:"Finale overlaps with The Force Awakens.", g:"The New Republic & Rise of the First Order" },
+      { t:"Star Wars: Episode VII – The Force Awakens", y:"2015", m:138, b:"Rey discovers the Force; the First Order rises.", g:"The New Republic & Rise of the First Order" },
+      { t:"Star Wars: Episode VIII – The Last Jedi", y:"2017", m:152, b:"Rey trains with Luke; the Resistance flees.", g:"The New Republic & Rise of the First Order" },
+      { t:"Star Wars Resistance (Season 2)", y:"2019–2020", m:420, b:"The Colossus crew joins the Resistance.", g:"The New Republic & Rise of the First Order" },
+      { t:"Star Wars: Episode IX – The Rise of Skywalker", y:"2019", m:142, b:"The final battle between the Resistance and the First Order.", g:"The New Republic & Rise of the First Order" },
+      { t:"Star Wars: Visions (Volumes 1–3)", y:"2021–2025", m:450, b:"Anime anthology of non-canon shorts.", g:"Bonus: Non-Canon Anime Anthologies" },
+      { t:"Star Wars: Visions Presents – The Ninth Jedi", y:"2026", m:195, b:"Anime series expanding the Visions universe.", g:"Bonus: Non-Canon Anime Anthologies" },
+      { t:"Ahsoka (Season 2)", y:"2027", m:0, b:"Upcoming season. Runtime TBD.", g:"Upcoming Releases" },
+      { t:"Star Wars: Starfighter", y:"2027", m:0, b:"Set 5 years after The Rise of Skywalker. Runtime TBD.", g:"Upcoming Releases" },
+      { t:"Star Wars: Maul – Shadow Lord (Season 2)", y:"2027", m:0, b:"Upcoming season. Runtime TBD.", g:"Upcoming Releases" }
+    ]},
+    { id:"transformers", tab:33, name:"Transformers", mono:"TF", tagline:"Robots in Disguise — All Eras", years:"1986 – 2024", note:"Chronological story order (excludes 1986 G1 film): Transformers One → Bumblebee → Rise of the Beasts → Transformers (2007) → Revenge of the Fallen → Dark of the Moon → Age of Extinction → The Last Knight.", theme:{ accent:"#00a8e1", accentInk:"#ffffff", bg:"#050a10", bg2:"#0a1019", bg3:"#0f1824", surface:"#0a1019", line:"#1a2b3c", line2:"#2a4257", ink:"#e8f1f9", muted:"#9cb0c4", dim:"#75899c" }, films:[
+      { t:"The Transformers: The Movie", y:"1986", m:85, b:"Classic 1986 animated feature set in 2005; Unicron threatens Cybertron.", g:"G1 Animated Feature" },
+      { t:"Transformers", y:"2007", m:143, b:"Sam Witwicky, Bumblebee, and Optimus Prime race Megatron for the AllSpark.", g:"Live-Action Saga" },
+      { t:"Transformers: Revenge of the Fallen", y:"2009", m:150, b:"Ancient Decepticon The Fallen seeks the Star Harvester in Egypt.", g:"Live-Action Saga" },
+      { t:"Transformers: Dark of the Moon", y:"2011", m:154, b:"Sentinel Prime betrays the Autobots to transport Cybertron to Earth.", g:"Live-Action Saga" },
+      { t:"Transformers: Age of Extinction", y:"2014", m:165, b:"Cade Yeager aids a hunted Optimus Prime; Dinobots join the fight.", g:"Live-Action Saga" },
+      { t:"Transformers: The Last Knight", y:"2017", m:154, b:"Quintessa tries to drain Earth; Cybertron's history linked to King Arthur.", g:"Live-Action Saga" },
+      { t:"Bumblebee", y:"2018", m:114, b:"Set in 1987; Bumblebee befriends Charlie Watson while evading Decepticons.", g:"Live-Action Prequels" },
+      { t:"Transformers: Rise of the Beasts", y:"2023", m:127, b:"Set in 1994; Autobots team up with the Maximals against Scourge and Unicron.", g:"Live-Action Prequels" },
+      { t:"Transformers One", y:"2024", m:104, b:"Origin story on Cybertron showing Orion Pax and D-16 become Optimus & Megatron.", g:"Animated Origin" }
+    ]},
+    { id:"extraction", tab:34, name:"Extraction (Tyler Rake)", mono:"EX", tagline:"Tactical Mercenary Rescue Action", years:"2020 – 2027", note:"Watch Extraction (2020) followed directly by Extraction 2 (2023). Spin-off series Mercenary and spin-off film Tygo are in the Netflix pipeline.", theme:{ accent:"#ff6b3d", accentInk:"#1a0700", bg:"#080604", bg2:"#100d09", bg3:"#18130d", surface:"#100d09", line:"#241c12", line2:"#382a1a", ink:"#fdf2e8", muted:"#c2a894", dim:"#96806c" }, films:[
+      { t:"Extraction", y:"2020", m:116, b:"Tyler Rake takes on a black-market mercenary job to rescue the son of an international crime lord in Bangladesh." },
+      { t:"Extraction 2", y:"2023", m:123, b:"Tyler Rake returns to rescue a Georgian gangster's family from a prison and a relentless enemy." },
+      { t:"Extraction 3", y:"2027", m:0, b:"Third installment confirmed, filming wrapped. Releases 2027. Runtime TBA." }
+    ]},
+    { id:"money-heist", tab:35, name:"Money Heist (La Casa de Papel)", mono:"MH", tagline:"High-Stakes Heist Crime Drama", years:"2017 – 2026", note:"Release order is recommended: Main Series Parts 1–5, followed by the Berlin prequel seasons and the Korean adaptation.", theme:{ accent:"#d32f2f", accentInk:"#ffffff", bg:"#0a0507", bg2:"#12080a", bg3:"#1a0c10", surface:"#12080a", line:"#281014", line2:"#421a20", ink:"#f5e8e8", muted:"#b09090", dim:"#8a6c6c" }, films:[
+      { t:"Money Heist — Part 1 (Royal Mint Heist)", y:"2017", m:585, b:"The Professor assembles a team to print money inside the Royal Mint of Spain." },
+      { t:"Money Heist — Part 2 (Royal Mint Heist Finale)", y:"2017", m:405, b:"The Royal Mint heist reaches its explosive climax as police close in." },
+      { t:"Money Heist — Part 3 (Bank of Spain Heist)", y:"2019", m:385, b:"The team reunites for a new heist on the Bank of Spain and its gold reserves." },
+      { t:"Money Heist — Part 4 (Bank of Spain Siege)", y:"2020", m:395, b:"The bank comes under military siege as the team faces brutal pressure." },
+      { t:"Money Heist — Part 5: Vol. 1 & Vol. 2 (Series Finale)", y:"2021", m:535, b:"The final chapter of the Bank of Spain heist and the team's last stand." },
+      { t:"Money Heist: The Phenomenon (Documentary)", y:"2020", m:57, b:"Behind-the-scenes documentary on the global phenomenon of the series." },
+      { t:"Berlin — Season 1: Berlin and the Jewels of Paris (Prequel)", y:"2023", m:425, b:"Prequel following Berlin and a new crew on a Parisian jewel heist." },
+      { t:"Berlin — Season 2: Berlin and the Lady with an Ermine (Prequel)", y:"2026", m:435, b:"Berlin returns for another intricate heist in the prequel timeline." },
+      { t:"Money Heist: Korea - Joint Economic Area — Part 1 & Part 2", y:"2022", m:780, b:"Korean adaptation (12 episodes) of the Royal Mint heist set in a unified Korea." }
+    ]},
+    { id:"bad-boys", tab:36, name:"Bad Boys", mono:"BB", tagline:"Action / Buddy Cop", years:"1995 – 2024", note:"Optional spin-off series: L.A.'s Finest (2019–2020, 2 Seasons / 26 Episodes).", theme:{ accent:"#4a9eff", accentInk:"#ffffff", bg:"#050810", bg2:"#080d18", bg3:"#0d1220", surface:"#080d18", line:"#162438", line2:"#233650", ink:"#e8f1ff", muted:"#9db4d4", dim:"#7285a2" }, films:[
+      { t:"Bad Boys", y:"1995", m:119, b:"Miami detectives Mike Lowrey and Marcus Burnett investigate a heroin theft and protect a witness." },
+      { t:"Bad Boys II", y:"2003", m:147, b:"The duo investigates a Cuban drug smuggling operation and faces a massive shootout in Cuba." },
+      { t:"Bad Boys for Life", y:"2020", m:124, b:"Mike and Marcus face a revenge-driven assassin targeting Mike." },
+      { t:"Bad Boys: Ride or Die", y:"2024", m:115, b:"The duo must clear their late captain's name and flee from corrupt cops." }
+    ]},
+    { id:"xxx", tab:37, name:"xXx (Triple X)", mono:"xXx", tagline:"Extreme Spy Action", years:"2002 – 2017", note:"Includes 2005 DVD short 'The Final Chapter: The Death of Xander Cage' (~4m).", theme:{ accent:"#ff8c00", accentInk:"#1a0f00", bg:"#0a0805", bg2:"#120e08", bg3:"#1a140b", surface:"#120e08", line:"#281a0e", line2:"#3f2a16", ink:"#fff4e6", muted:"#c9b095", dim:"#977e64" }, films:[
+      { t:"xXx", y:"2002", m:124, b:"Extreme sports star Xander Cage is recruited by the NSA to infiltrate a Russian crime ring." },
+      { t:"xXx: State of the Union", y:"2005", m:101, b:"A new xXx agent, Darius Stone, must stop a coup against the US government." },
+      { t:"xXx: Return of Xander Cage", y:"2017", m:107, b:"Xander Cage returns to stop a device capable of crashing satellites." }
+    ]},
+    { id:"taken", tab:38, name:"Taken", mono:"TK", tagline:"Action / Vigilante Rescue", years:"2008 – 2014", note:"Optional prequel TV series: Taken (2017–2018, 2 Seasons / 26 Episodes).", theme:{ accent:"#d32f2f", accentInk:"#ffffff", bg:"#0a0506", bg2:"#14080a", bg3:"#1e0c0f", surface:"#14080a", line:"#2a1014", line2:"#421a20", ink:"#f5e8e8", muted:"#b09090", dim:"#8a6c6c" }, films:[
+      { t:"Taken", y:"2008", m:90, b:"Former CIA operative Bryan Mills uses his skills to rescue his kidnapped daughter in Paris." },
+      { t:"Taken 2", y:"2012", m:92, b:"Bryan and his wife are taken hostage in Istanbul by the family of the criminals he killed." },
+      { t:"Taken 3", y:"2014", m:109, b:"Bryan is framed for a murder and must go on the run to prove his innocence." }
+    ]},
+    { id:"equalizer", tab:39, name:"The Equalizer", mono:"EQ", tagline:"Tactical Vigilante Action", years:"2014 – 2023", note:"Loosely adapted from the 1985–1989 CBS series (4 Seasons).", theme:{ accent:"#4a5f7a", accentInk:"#ffffff", bg:"#060809", bg2:"#0a0e12", bg3:"#0f1418", surface:"#0a0e12", line:"#1a2129", line2:"#2a3540", ink:"#e8eef2", muted:"#9caab8", dim:"#748490" }, films:[
+      { t:"The Equalizer", y:"2014", m:132, b:"Former Marine Robert McCall uses his lethal skills to help the helpless and protect a young prostitute." },
+      { t:"The Equalizer 2", y:"2018", m:121, b:"McCall's quest for justice turns personal when a friend is murdered." },
+      { t:"The Equalizer 3", y:"2023", m:109, b:"McCall returns to Europe to settle a score with the Italian mafia." }
+    ]},
+    { id:"rambo", tab:40, name:"Rambo", mono:"RM", tagline:"Military Survival & Action", years:"1982 – 2019", note:"Prequel film 'John Rambo' is scheduled for June 4, 2027.", theme:{ accent:"#4a7c3f", accentInk:"#ffffff", bg:"#050705", bg2:"#080c08", bg3:"#0d130d", surface:"#080c08", line:"#182018", line2:"#283428", ink:"#e8f2e8", muted:"#9cb09c", dim:"#748474" }, films:[
+      { t:"First Blood", y:"1982", m:93, b:"Vietnam veteran John Rambo is pushed into a one-man war against a brutal small-town police force." },
+      { t:"Rambo: First Blood Part II", y:"1985", m:96, b:"Rambo returns to Vietnam to rescue POWs and confront his former commanding officer." },
+      { t:"Rambo III", y:"1988", m:102, b:"Rambo travels to Soviet-occupied Afghanistan to rescue his former mentor Col. Trautman." },
+      { t:"Rambo", y:"2008", m:92, b:"Rambo emerges from retirement to guide missionaries through war-torn Burma." },
+      { t:"Rambo: Last Blood", y:"2019", m:89, b:"Rambo travels to Mexico to rescue his niece from a cartel." }
+    ]},
+    { id:"final-destination", tab:41, name:"Final Destination", mono:"FD", tagline:"Supernatural Survival Horror", years:"2000 – 2025", note:"Final Destination 5 acts as a direct prequel to the 2000 original. FD7 set for May 2028.", theme:{ accent:"#8b1a4a", accentInk:"#ffffff", bg:"#08040a", bg2:"#110811", bg3:"#1a0c1a", surface:"#110811", line:"#281028", line2:"#421a42", ink:"#f5e8f5", muted:"#b090b0", dim:"#8a6c8a" }, films:[
+      { t:"Final Destination", y:"2000", m:98, b:"A student's premonition saves his classmates from a plane crash — but Death catches up with them one by one." },
+      { t:"Final Destination 2", y:"2003", m:90, b:"A highway pile-up premonition saves a group of drivers, but Death still has plans." },
+      { t:"Final Destination 3", y:"2006", m:93, b:"A rollercoaster premonition saves a group of students from a deadly crash." },
+      { t:"The Final Destination", y:"2009", m:82, b:"A race track premonition saves a group from a catastrophic crash." },
+      { t:"Final Destination 5", y:"2011", m:92, b:"A bridge collapse premonition saves a group of coworkers." },
+      { t:"Final Destination Bloodlines", y:"2025", m:110, b:"A new family discovers that death's design spans generations." }
+    ]},
+    { id:"the-raid", tab:42, name:"The Raid", mono:"RD", tagline:"Martial Arts / Tactical Siege", years:"2011 – 2014", note:"The Raid 2 picks up immediately hours after the end of the first film.", theme:{ accent:"#c41e3a", accentInk:"#ffffff", bg:"#080506", bg2:"#10080a", bg3:"#1a0c10", surface:"#10080a", line:"#281014", line2:"#421a20", ink:"#f5e8ea", muted:"#b09094", dim:"#8a6c70" }, films:[
+      { t:"The Raid: Redemption", y:"2011", m:101, b:"A SWAT team fights through a brutal apartment building controlled by a crime lord." },
+      { t:"The Raid 2", y:"2014", m:150, b:"Rama goes deep undercover in the criminal underworld and faces the Jakarta crime syndicates." }
+    ]},
+    { id:"hellboy", tab:43, name:"Hellboy", mono:"HB", tagline:"Dark Fantasy / Supernatural Action", years:"2004 – 2024", note:"Includes 3 separate live-action continuities (2004–2008, 2019, and 2024).", theme:{ accent:"#b8241a", accentInk:"#ffffff", bg:"#080404", bg2:"#120707", bg3:"#1a0b0b", surface:"#120707", line:"#280e0e", line2:"#421818", ink:"#f5e8e8", muted:"#b09090", dim:"#8a6c6c" }, films:[
+      { t:"Hellboy (Guillermo del Toro)", y:"2004", m:122, b:"Hellboy, a demon raised by humans, battles Rasputin and the Ogdru Jahad." },
+      { t:"Hellboy II: The Golden Army", y:"2008", m:120, b:"Hellboy faces Prince Nuada and the Golden Army of the elves." },
+      { t:"Hellboy (Reboot - David Harbour)", y:"2019", m:120, b:"A reboot featuring Hellboy's battle against the Blood Queen Nimue." },
+      { t:"Hellboy: The Crooked Man", y:"2024", m:99, b:"A folk-horror adaptation following Hellboy in 1950s Appalachia." }
+    ]},
+    { id:"ghostbusters", tab:44, name:"Ghostbusters", mono:"GB", tagline:"Supernatural Sci-Fi Comedy", years:"1984 – 2024", note:"2016 film is a standalone reboot; Afterlife & Frozen Empire continue the 1984/1989 timeline.", theme:{ accent:"#8bb8d4", accentInk:"#041018", bg:"#04080a", bg2:"#080f14", bg3:"#0c151c", surface:"#080f14", line:"#142430", line2:"#203a4a", ink:"#e8f4fa", muted:"#94b0c4", dim:"#6c889c" }, films:[
+      { t:"Ghostbusters", y:"1984", m:105, b:"Three parapsychologists start a ghost-catching business in New York City." },
+      { t:"Ghostbusters II", y:"1989", m:108, b:"The Ghostbusters reunite to stop a river of ectoplasm and a vengeful spirit." },
+      { t:"Ghostbusters: Answer the Call (Reboot)", y:"2016", m:117, b:"A reboot featuring an all-female Ghostbusters team." },
+      { t:"Ghostbusters: Afterlife", y:"2021", m:124, b:"Egon Spengler's granddaughter and family take up the Ghostbusters' legacy." },
+      { t:"Ghostbusters: Frozen Empire", y:"2024", m:115, b:"The Ghostbusters face an ancient entity that threatens to freeze New York." }
+    ]},
+    { id:"now-you-see-me", tab:45, name:"Now You See Me", mono:"NY", tagline:"Illusionist Heist Thriller", years:"2013 – 2025", note:"Watch in release order to follow the Horsemen and The Eye storyline.", theme:{ accent:"#9c27b0", accentInk:"#ffffff", bg:"#080509", bg2:"#10080f", bg3:"#1a0c18", surface:"#10080f", line:"#281028", line2:"#421a40", ink:"#f5e8f8", muted:"#b090b8", dim:"#8a6c94" }, films:[
+      { t:"Now You See Me", y:"2013", m:115, b:"A team of magicians pull off elaborate heists during their shows, pursued by the FBI." },
+      { t:"Now You See Me 2", y:"2016", m:129, b:"The Horsemen return to expose a tech magnate's corrupt practices." },
+      { t:"Now You See Me: Now You Don't", y:"2025", m:112, b:"The next chapter in the illusionist heist saga." }
+    ]},
+    { id:"jack-ryan", tab:46, name:"Jack Ryan (Ryanverse)", mono:"JR", tagline:"CIA Espionage & Political Thriller", years:"1990 – 2026", note:"Ghost War (2026) directly continues the John Krasinski Prime Video series.", theme:{ accent:"#1a4d7a", accentInk:"#ffffff", bg:"#04080a", bg2:"#080f14", bg3:"#0c151c", surface:"#080f14", line:"#142430", line2:"#203a4a", ink:"#e8f0fa", muted:"#94a8c4", dim:"#6c809c" }, films:[
+      { t:"The Hunt for Red October", y:"1990", m:135, b:"CIA analyst Jack Ryan uncovers the defection of a Soviet submarine captain.", g:"Harrison Ford Era" },
+      { t:"Patriot Games", y:"1992", m:117, b:"Ryan is drawn into a conflict with the IRA after foiling an assassination attempt.", g:"Harrison Ford Era" },
+      { t:"Clear and Present Danger", y:"1994", m:141, b:"Ryan investigates a covert war against Colombian drug cartels.", g:"Harrison Ford Era" },
+      { t:"The Sum of All Fears (2002 Reboot)", y:"2002", m:124, b:"A young Jack Ryan faces a nuclear threat from neo-Nazis.", g:"Ben Affleck Era" },
+      { t:"Jack Ryan: Shadow Recruit (2014 Reboot)", y:"2014", m:105, b:"Jack Ryan uncovers a Russian plot to crash the US economy.", g:"Chris Pine Era" },
+      { t:"Tom Clancy's Jack Ryan — Seasons 1-4", y:"2018–2023", m:1500, b:"Series following Jack Ryan from CIA analyst to Deputy Director.", g:"John Krasinski Series" },
+      { t:"Tom Clancy's Jack Ryan: Ghost War", y:"2026", m:107, b:"Feature film continuation of the Krasinski Prime Video series.", g:"John Krasinski Series" }
+    ]},
+    { id:"mortal-kombat", tab:47, name:"Mortal Kombat", mono:"MK", tagline:"Martial Arts / Dark Fantasy", years:"1995 – 2026", note:"1995–1997 form the classic timeline; 2021–2026 form the modern reboot timeline.", theme:{ accent:"#e03a00", accentInk:"#ffffff", bg:"#0a0504", bg2:"#120806", bg3:"#1a0c08", surface:"#120806", line:"#281010", line2:"#421a18", ink:"#f5ece8", muted:"#b09894", dim:"#8a706c" }, films:[
+      { t:"Mortal Kombat", y:"1995", m:101, b:"Earthrealm champions fight in the Mortal Kombat tournament against Outworld.", g:"Classic Timeline" },
+      { t:"Mortal Kombat: Annihilation", y:"1997", m:95, b:"The sequel pits Earthrealm against Shao Kahn's forces.", g:"Classic Timeline" },
+      { t:"Mortal Kombat (Reboot)", y:"2021", m:170, b:"A reboot introducing Cole Young and the modern Mortal Kombat tournament.", g:"Modern Reboot" },
+      { t:"Mortal Kombat II", y:"2026", m:116, b:"Sequel to the 2021 reboot.", g:"Modern Reboot" }
+    ]},
+    { id:"swat", tab:48, name:"S.W.A.T.", mono:"SW", tagline:"Tactical Police Action", years:"2003 – 2017", note:"Separate from the 2017–2025 CBS TV series starring Shemar Moore (8 Seasons).", theme:{ accent:"#546e7a", accentInk:"#ffffff", bg:"#050809", bg2:"#080d10", bg3:"#0d1318", surface:"#080d10", line:"#182028", line2:"#283440", ink:"#e8f0f5", muted:"#9caab5", dim:"#74848f" }, films:[
+      { t:"S.W.A.T.", y:"2003", m:117, b:"An LAPD SWAT team must transport a high-profile criminal while he's hunted by a gang." },
+      { t:"S.W.A.T.: Firefight", y:"2011", m:89, b:"A SWAT team takes on a dangerous criminal armed with advanced technology." },
+      { t:"S.W.A.T.: Under Siege", y:"2017", m:89, b:"A SWAT agent must protect a mysterious prisoner from an assault on his precinct." }
+    ]},
+    { id:"universal-soldier", tab:49, name:"Universal Soldier", mono:"US", tagline:"Sci-Fi Super-Soldier Action", years:"1992 – 2012", note:"Regeneration & Day of Reckoning form a soft-reboot timeline ignoring entries 2–4.", theme:{ accent:"#6c7a89", accentInk:"#ffffff", bg:"#050708", bg2:"#080c0e", bg3:"#0d1116", surface:"#080c0e", line:"#182028", line2:"#283440", ink:"#e8eef2", muted:"#9caab5", dim:"#74848f" }, films:[
+      { t:"Universal Soldier", y:"1992", m:102, b:"Two Vietnam War soldiers are reanimated as cybernetic super-soldiers and clash." },
+      { t:"Universal Soldier II: Brothers in Arms", y:"1998", m:92, b:"A direct-to-TV sequel following a new generation of universal soldiers." },
+      { t:"Universal Soldier III: Unfinished Business", y:"1998", m:91, b:"The third entry continues the saga of the universal soldiers." },
+      { t:"Universal Soldier: The Return", y:"1999", m:83, b:"Luc Deveraux returns to stop a rogue supercomputer controlling the soldiers." },
+      { t:"Universal Soldier: Regeneration", y:"2009", m:97, b:"A soft-reboot following Luc Deveraux as he faces a new super-soldier threat." },
+      { t:"Universal Soldier: Day of Reckoning", y:"2012", m:114, b:"A man awakens from a coma and hunts down Luc Deveraux and his former allies." }
+    ]},
+    { id:"percy-jackson", tab:50, name:"Percy Jackson", mono:"PJ", tagline:"Mythological Quest & Survival", years:"2010 – 2026", note:"The 2010–2013 films and the 2023–2026 Disney+ series are two separate adaptations.", theme:{ accent:"#00acc1", accentInk:"#001015", bg:"#04090a", bg2:"#081012", bg3:"#0c161a", surface:"#081012", line:"#142428", line2:"#203a40", ink:"#e8f6f8", muted:"#94b4b8", dim:"#6c8c90" }, films:[
+      { t:"Percy Jackson & the Olympians: The Lightning Thief", y:"2010", m:118, b:"Percy Jackson discovers he's a demigod and must return Zeus's stolen lightning bolt." },
+      { t:"Percy Jackson: Sea of Monsters", y:"2013", m:106, b:"Percy and his friends search for the Golden Fleece to save Camp Half-Blood." },
+      { t:"Percy Jackson and the Olympians — Season 1", y:"2023–2024", m:305, b:"Disney+ adaptation of The Lightning Thief." },
+      { t:"Percy Jackson and the Olympians — Season 2", y:"2025–2026", m:315, b:"Adaptation of The Sea of Monsters." },
+      { t:"Percy Jackson and the Olympians — Season 3", y:"2026", m:330, b:"Adaptation of The Titan's Curse." }
+    ]},
+    { id:"jumanji", tab:51, name:"Jumanji", mono:"JM", tagline:"Jungle Game Survival & Adventure", years:"1995 – 2026", note:"Zathura is set in the same Chris Van Allsburg board-game universe.", theme:{ accent:"#7cb342", accentInk:"#0a1305", bg:"#050805", bg2:"#080d08", bg3:"#0d130d", surface:"#080d08", line:"#182418", line2:"#283428", ink:"#e8f5e8", muted:"#9cb09c", dim:"#748474" }, films:[
+      { t:"Jumanji", y:"1995", m:104, b:"A magical board game unleashes jungle hazards into a small town." },
+      { t:"Zathura: A Space Adventure (Spin-Off)", y:"2005", m:101, b:"Two brothers play a space-themed board game that launches their house into orbit." },
+      { t:"Jumanji: Welcome to the Jungle", y:"2017", m:119, b:"Four teens are sucked into a video game version of Jumanji." },
+      { t:"Jumanji: The Next Level", y:"2019", m:123, b:"The group returns to Jumanji to rescue one of their own." },
+      { t:"Jumanji: Open World", y:"2026", m:126, b:"The next chapter in the Jumanji video game saga." }
+    ]},
+    { id:"john-wick", tab:52, name:"John Wick", mono:"JW", tagline:"Neo-Noir Assassin / Gun-Fu Action", years:"2014 – 2025", note:"Ordered chronologically (Ballerina takes place between Chapter 3 and Chapter 4).", theme:{ accent:"#5c6bc0", accentInk:"#ffffff", bg:"#05060a", bg2:"#080a12", bg3:"#0d101a", surface:"#080a12", line:"#182038", line2:"#283450", ink:"#e8eefa", muted:"#9ca8c4", dim:"#74809c" }, films:[
+      { t:"John Wick", y:"2014", m:101, b:"A retired hitman returns to the underworld to avenge the death of his dog." },
+      { t:"John Wick: Chapter 2", y:"2017", m:122, b:"Wick is pulled back into the assassin world and faces a bounty on his head." },
+      { t:"John Wick: Chapter 3 - Parabellum", y:"2019", m:131, b:"Wick is excommunicated and fights for survival with a $14 million bounty." },
+      { t:"From the World of John Wick: Ballerina", y:"2025", m:125, b:"Spin-off following a young assassin trained by the Ruska Roma." },
+      { t:"John Wick: Chapter 4", y:"2023", m:169, b:"Wick takes the fight to the High Table itself." }
+    ]},
+    { id:"twilight", tab:53, name:"The Twilight Saga", mono:"TW", tagline:"Supernatural Vampire / Werewolf Romance", years:"2008 – 2012", note:"Watch strictly in release/chronological order from Twilight through Breaking Dawn Part 2.", theme:{ accent:"#607d8b", accentInk:"#ffffff", bg:"#050809", bg2:"#080d10", bg3:"#0d1318", surface:"#080d10", line:"#182028", line2:"#283440", ink:"#e8f0f5", muted:"#9caab5", dim:"#74848f" }, films:[
+      { t:"Twilight", y:"2008", m:121, b:"Bella Swan falls in love with vampire Edward Cullen." },
+      { t:"The Twilight Saga: New Moon", y:"2009", m:130, b:"Edward leaves Bella, who grows closer to werewolf Jacob Black." },
+      { t:"The Twilight Saga: Eclipse", y:"2010", m:124, b:"Bella is hunted by a vengeful vampire while a vampire army rises." },
+      { t:"The Twilight Saga: Breaking Dawn - Part 1", y:"2011", m:117, b:"Bella and Edward marry and Bella becomes pregnant." },
+      { t:"The Twilight Saga: Breaking Dawn - Part 2", y:"2012", m:115, b:"Bella becomes a vampire and the Cullens face the Volturi." }
+    ]},
+    { id:"cyberpunk-edgerunners", tab:54, name:"Cyberpunk: Edgerunners", mono:"CE", tagline:"Cyberpunk Sci-Fi Anime", years:"2022 – 2026", note:"Standalone anthology stories set in Night City (Studio Trigger / Netflix).", theme:{ accent:"#fcee0a", accentInk:"#0a0a00", bg:"#050508", bg2:"#0a0a0f", bg3:"#0f0f1a", surface:"#0a0a0f", line:"#1a1a2a", line2:"#2a2a40", ink:"#fafaea", muted:"#c4c4a8", dim:"#9c9c80" }, films:[
+      { t:"Cyberpunk: Edgerunners — Season 1", y:"2022", m:250, b:"A street kid in Night City tries to survive as a mercenary edgerunner." },
+      { t:"Cyberpunk: Edgerunners 2 — Season 2", y:"2026", m:260, b:"A new anthology story set in the Cyberpunk universe." }
+    ]},
+    { id:"devil-may-cry", tab:55, name:"Devil May Cry", mono:"DMC", tagline:"Dark Fantasy Demon-Hunter Anime", years:"2007 – 2026", note:"2007 anime connects to the classic Capcom games; 2025–2026 is Adi Shankar's Netflix series.", theme:{ accent:"#d32f2f", accentInk:"#ffffff", bg:"#0a0505", bg2:"#120808", bg3:"#1a0c0c", surface:"#120808", line:"#281010", line2:"#421a1a", ink:"#f5e8e8", muted:"#b09090", dim:"#8a6c6c" }, films:[
+      { t:"Devil May Cry: The Animated Series (Madhouse)", y:"2007", m:288, b:"Anime series following Dante, a demon hunter in the classic Capcom universe." },
+      { t:"Devil May Cry (Netflix) — Season 1", y:"2025", m:240, b:"Adi Shankar's animated adaptation of the Devil May Cry franchise." },
+      { t:"Devil May Cry (Netflix) — Season 2", y:"2026", m:240, b:"Continuation of the Netflix animated series." }
+    ]},
+    { id:"mcu-84", tab:56, name:"Marvel Cinematic Universe", mono:"MCU", tagline:"Complete MCU Chronological Watch Checklist", years:"2008 – 2027", note:"Total marathon ≈ 13.75 days. Skipping the 13 Netflix Defenders seasons cuts roughly 142 hours off the marathon. Series runtimes include opening recaps and end credits. Entries 83–84 have TBD runtimes and are excluded from the total.", theme:{ accent:"#ed1d24", accentInk:"#ffffff", bg:"#0b0507", bg2:"#140a0d", bg3:"#1d0e13", surface:"#160b10", line:"#2c1620", line2:"#451f2c", ink:"#f4ecee", muted:"#b09aa1", dim:"#8a737a" }, films:[
+      { t:"Eyes of Wakanda", y:"2025", m:122, b:"Animated Series · 4 episodes · ~2h 2m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Captain America: The First Avenger", y:"2011", m:124, b:"Movie · 1 film · 2h 4m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Marvel Studios One-Shot: Agent Carter", y:"2013", m:15, b:"Short · 1 short · 15m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Captain Marvel", y:"2019", m:123, b:"Movie · 1 film · 2h 3m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Iron Man", y:"2008", m:126, b:"Movie · 1 film · 2h 6m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Iron Man 2", y:"2010", m:124, b:"Movie · 1 film · 2h 4m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"The Incredible Hulk", y:"2008", m:112, b:"Movie · 1 film · 1h 52m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Marvel Studios One-Shot: A Funny Thing Happened on the Way to Thor's Hammer", y:"2011", m:4, b:"Short · 1 short · 4m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Thor", y:"2011", m:115, b:"Movie · 1 film · 1h 55m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Marvel Studios One-Shot: The Consultant", y:"2011", m:4, b:"Short · 1 short · 4m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"The Avengers", y:"2012", m:143, b:"Movie · 1 film · 2h 23m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Marvel Studios One-Shot: Item 47", y:"2012", m:12, b:"Short · 1 short · 12m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Thor: The Dark World", y:"2013", m:112, b:"Movie · 1 film · 1h 52m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Iron Man 3", y:"2013", m:130, b:"Movie · 1 film · 2h 10m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Marvel Studios One-Shot: All Hail the King", y:"2014", m:14, b:"Short · 1 short · 14m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Captain America: The Winter Soldier", y:"2014", m:136, b:"Movie · 1 film · 2h 16m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Guardians of the Galaxy", y:"2014", m:121, b:"Movie · 1 film · 2h 1m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Guardians of the Galaxy Vol. 2", y:"2017", m:136, b:"Movie · 1 film · 2h 16m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"I Am Groot: Season 1", y:"2022", m:22, b:"Animated Shorts · 5 shorts · ~22m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"I Am Groot: Season 2", y:"2023", m:23, b:"Animated Shorts · 5 shorts · ~23m", g:"Arc 01 · Infinity Saga — Foundations" },
+      { t:"Daredevil: Season 1", y:"2015", m:695, b:"Series · 13 episodes · ~11h 35m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Jessica Jones: Season 1", y:"2015", m:675, b:"Series · 13 episodes · ~11h 15m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Avengers: Age of Ultron", y:"2015", m:141, b:"Movie · 1 film · 2h 21m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Ant-Man", y:"2015", m:117, b:"Movie · 1 film · 1h 57m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Daredevil: Season 2", y:"2016", m:705, b:"Series · 13 episodes · ~11h 45m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Luke Cage: Season 1", y:"2016", m:715, b:"Series · 13 episodes · ~11h 55m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Iron Fist: Season 1", y:"2017", m:715, b:"Series · 13 episodes · ~11h 55m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"The Defenders", y:"2017", m:415, b:"Series · 8 episodes · ~6h 55m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Captain America: Civil War", y:"2016", m:147, b:"Movie · 1 film · 2h 27m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Black Widow", y:"2021", m:134, b:"Movie · 1 film · 2h 14m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Black Panther", y:"2018", m:134, b:"Movie · 1 film · 2h 14m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Spider-Man: Homecoming", y:"2017", m:133, b:"Movie · 1 film · 2h 13m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"The Punisher: Season 1", y:"2017", m:690, b:"Series · 13 episodes · ~11h 30m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Doctor Strange", y:"2016", m:115, b:"Movie · 1 film · 1h 55m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Jessica Jones: Season 2", y:"2018", m:695, b:"Series · 13 episodes · ~11h 35m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Luke Cage: Season 2", y:"2018", m:750, b:"Series · 13 episodes · ~12h 30m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Iron Fist: Season 2", y:"2018", m:530, b:"Series · 10 episodes · ~8h 50m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Daredevil: Season 3", y:"2018", m:685, b:"Series · 13 episodes · ~11h 25m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Thor: Ragnarok", y:"2017", m:130, b:"Movie · 1 film · 2h 10m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"The Punisher: Season 2", y:"2019", m:685, b:"Series · 13 episodes · ~11h 25m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Jessica Jones: Season 3", y:"2019", m:675, b:"Series · 13 episodes · ~11h 15m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Ant-Man and the Wasp", y:"2018", m:118, b:"Movie · 1 film · 1h 58m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Avengers: Infinity War", y:"2018", m:149, b:"Movie · 1 film · 2h 29m", g:"Arc 02 · Infinity Saga — The Snap" },
+      { t:"Avengers: Endgame", y:"2019", m:181, b:"Movie · 1 film · 3h 1m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Loki: Season 1", y:"2021", m:288, b:"Series · 6 episodes · ~4h 48m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"What If...?: Season 1", y:"2021", m:295, b:"Animated Series · 9 episodes · ~4h 55m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Marvel Zombies", y:"2025", m:134, b:"Animated Series · 4 episodes · ~2h 14m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"WandaVision", y:"2021", m:345, b:"Series · 9 episodes · ~5h 45m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Shang-Chi and the Legend of the Ten Rings", y:"2021", m:132, b:"Movie · 1 film · 2h 12m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"The Falcon and the Winter Soldier", y:"2021", m:305, b:"Series · 6 episodes · ~5h 5m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Spider-Man: Far From Home", y:"2019", m:129, b:"Movie · 1 film · 2h 9m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Eternals", y:"2021", m:156, b:"Movie · 1 film · 2h 36m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Spider-Man: No Way Home", y:"2021", m:148, b:"Movie · 1 film · 2h 28m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Doctor Strange in the Multiverse of Madness", y:"2022", m:126, b:"Movie · 1 film · 2h 6m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Hawkeye", y:"2021", m:285, b:"Series · 6 episodes · ~4h 45m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Moon Knight", y:"2022", m:288, b:"Series · 6 episodes · ~4h 48m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Black Panther: Wakanda Forever", y:"2022", m:161, b:"Movie · 1 film · 2h 41m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Echo", y:"2024", m:210, b:"Series · 5 episodes · ~3h 30m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"She-Hulk: Attorney at Law", y:"2022", m:300, b:"Series · 9 episodes · ~5h 0m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Ms. Marvel", y:"2022", m:275, b:"Series · 6 episodes · ~4h 35m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Thor: Love and Thunder", y:"2022", m:118, b:"Movie · 1 film · 1h 58m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Ironheart", y:"2025", m:285, b:"Series · 6 episodes · ~4h 45m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Werewolf by Night", y:"2022", m:53, b:"Special · 1 special · 53m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"The Guardians of the Galaxy Holiday Special", y:"2022", m:42, b:"Special · 1 special · 42m", g:"Arc 03 · Multiverse Saga — The Blip" },
+      { t:"Ant-Man and the Wasp: Quantumania", y:"2023", m:124, b:"Movie · 1 film · 2h 4m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"Guardians of the Galaxy Vol. 3", y:"2023", m:150, b:"Movie · 1 film · 2h 30m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"Secret Invasion", y:"2023", m:265, b:"Series · 6 episodes · ~4h 25m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"The Marvels", y:"2023", m:105, b:"Movie · 1 film · 1h 45m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"Loki: Season 2", y:"2023", m:305, b:"Series · 6 episodes · ~5h 5m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"What If...?: Season 2", y:"2023", m:285, b:"Animated Series · 9 episodes · ~4h 45m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"Deadpool & Wolverine", y:"2024", m:128, b:"Movie · 1 film · 2h 8m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"Agatha All Along", y:"2024", m:360, b:"Series · 9 episodes · ~6h 0m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"What If...?: Season 3", y:"2024", m:250, b:"Animated Series · 8 episodes · ~4h 10m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"Daredevil: Born Again: Season 1", y:"2025", m:426, b:"Series · 9 episodes · 7h 6m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"Captain America: Brave New World", y:"2025", m:118, b:"Movie · 1 film · 1h 58m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"Thunderbolts*", y:"2025", m:126, b:"Movie · 1 film · 2h 6m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"The Fantastic Four: First Steps", y:"2025", m:115, b:"Movie · 1 film · 1h 55m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"Wonder Man", y:"2026", m:245, b:"Series · 8 episodes · ~4h 5m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"Daredevil: Born Again: Season 2", y:"2026", m:390, b:"Series · 8 episodes · 6h 30m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"The Punisher: One Last Kill", y:"2026", m:51, b:"Special · 1 special · 51m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"VisionQuest", y:"2026", m:428, b:"Series · 8 episodes · 7h 8m", g:"Arc 04 · Multiverse Saga — The Kang Era" },
+      { t:"Spider-Man: Brand New Day", y:"2026", m:145, b:"Movie · 1 film · 2h 25m", g:"Arc 05 · Upcoming Releases" },
+      { t:"Avengers: Doomsday", y:"2026", m:0, b:"Movie · 1 film · TBD (Dec 18, 2026)", g:"Arc 05 · Upcoming Releases" },
+      { t:"Avengers: Secret Wars", y:"2027", m:0, b:"Movie · 1 film · TBD (Dec 17, 2027)", g:"Arc 05 · Upcoming Releases" }
+    ]},
+    { id:"arrow", tab:57, name:"Arrow", mono:"AR", tagline:"CW Arrowverse Flagship Series", years:"2012 – 2020", note:"Total: 8 Seasons (170 Episodes). Major annual Arrowverse crossovers occur around Episode 8/9 of Seasons 3-8.", theme:{ accent:"#2e7d32", accentInk:"#ffffff", bg:"#050a06", bg2:"#0a120b", bg3:"#0f1a10", surface:"#0a120b", line:"#182a1a", line2:"#283f28", ink:"#e8f5e8", muted:"#9cb49c", dim:"#748774" }, films:[
+      { t:"Arrow — Season 1", y:"2012-2013", m:966, b:"Series · 23 episodes · ~16h 06m" },
+      { t:"Arrow — Season 2", y:"2013-2014", m:966, b:"Series · 23 episodes · ~16h 06m" },
+      { t:"Arrow — Season 3", y:"2014-2015", m:970, b:"Series · 23 episodes · ~16h 10m" },
+      { t:"Arrow — Season 4", y:"2015-2016", m:980, b:"Series · 23 episodes · ~16h 20m" },
+      { t:"Arrow — Season 5", y:"2016-2017", m:990, b:"Series · 23 episodes · ~16h 30m" },
+      { t:"Arrow — Season 6", y:"2017-2018", m:1000, b:"Series · 23 episodes · ~16h 40m" },
+      { t:"Arrow — Season 7", y:"2018-2019", m:924, b:"Series · 22 episodes · ~15h 24m" },
+      { t:"Arrow — Season 8 (Final Season & Crisis on Infinite Earths)", y:"2019-2020", m:420, b:"Series · 10 episodes · ~7h 00m" }
+    ]},
+    { id:"lucifer", tab:58, name:"Lucifer", mono:"LC", tagline:"Supernatural Crime Procedural & Fantasy Drama", years:"2016 – 2021", note:"Total: 6 Seasons (93 Episodes). Lucifer also makes a multiversal cameo in Arrowverse's Crisis on Infinite Earths: Part Three (The Flash S6E09).", theme:{ accent:"#b71c1c", accentInk:"#ffffff", bg:"#0a0505", bg2:"#120808", bg3:"#1a0c0c", surface:"#120808", line:"#281010", line2:"#421818", ink:"#f5e8e8", muted:"#b09090", dim:"#8a6c6c" }, films:[
+      { t:"Lucifer — Season 1 (Fox)", y:"2016", m:570, b:"Series · 13 episodes · ~9h 30m" },
+      { t:"Lucifer — Season 2 (Fox)", y:"2016-2017", m:790, b:"Series · 18 episodes · ~13h 10m" },
+      { t:"Lucifer — Season 3 (Fox + 2 Bonus Eps)", y:"2017-2018", m:1140, b:"Series · 26 episodes · ~19h 00m" },
+      { t:"Lucifer — Season 4 (Netflix Revival)", y:"2019", m:500, b:"Series · 10 episodes · ~8h 20m" },
+      { t:"Lucifer — Season 5 (Part A & Part B)", y:"2020-2021", m:880, b:"Series · 16 episodes · ~14h 40m" },
+      { t:"Lucifer — Season 6 (Final Season)", y:"2021", m:525, b:"Series · 10 episodes · ~8h 45m" }
+    ]},
+    { id:"the-flash", tab:59, name:"The Flash", mono:"FL", tagline:"Live-Action & Multiverse Speedster", years:"1990 – 2023", note:"Grant Gustin's CW series spans 9 seasons (184 episodes); the 2023 film is a standalone DCEU multiversal entry.", theme:{ accent:"#fbc02d", accentInk:"#1a1400", bg:"#0a0805", bg2:"#140d08", bg3:"#1d130b", surface:"#140d08", line:"#281a10", line2:"#422a1a", ink:"#fff4e6", muted:"#c9b095", dim:"#977e64" }, films:[
+      { t:"The Flash (Original CBS Series — 1 Season / 22 Eps)", y:"1990-1991", m:990, b:"Series · 22 episodes · ~16h 30m" },
+      { t:"The Flash (Arrowverse) — Season 1", y:"2014-2015", m:966, b:"Series · 23 episodes · ~16h 06m" },
+      { t:"The Flash (Arrowverse) — Season 2", y:"2015-2016", m:960, b:"Series · 23 episodes · ~16h 00m" },
+      { t:"The Flash (Arrowverse) — Season 3", y:"2016-2017", m:966, b:"Series · 23 episodes · ~16h 06m" },
+      { t:"The Flash (Arrowverse) — Season 4", y:"2017-2018", m:966, b:"Series · 23 episodes · ~16h 06m" },
+      { t:"The Flash (Arrowverse) — Season 5", y:"2018-2019", m:924, b:"Series · 22 episodes · ~15h 24m" },
+      { t:"The Flash (Arrowverse) — Season 6", y:"2019-2020", m:798, b:"Series · 19 episodes · ~13h 18m" },
+      { t:"The Flash (Arrowverse) — Season 7", y:"2021", m:756, b:"Series · 18 episodes · ~12h 36m" },
+      { t:"The Flash (Arrowverse) — Season 8", y:"2021-2022", m:840, b:"Series · 20 episodes · ~14h 00m" },
+      { t:"The Flash (Arrowverse) — Season 9 (Final Season)", y:"2023", m:546, b:"Series · 13 episodes · ~9h 06m" },
+      { t:"The Flash (DCEU Feature Film — Ezra Miller)", y:"2023", m:144, b:"Film · 2h 24m" }
+    ]},
+    { id:"titans", tab:60, name:"Titans & Teen Titans", mono:"TT", tagline:"DC Superhero Team — Live-Action & Animated", years:"2003 – 2023", note:"Titans (2018-2023) is the gritty 4-season (49-episode) live-action DC Universe/Max series led by Dick Grayson.", theme:{ accent:"#5c6bc0", accentInk:"#ffffff", bg:"#05060a", bg2:"#080a12", bg3:"#0d101a", surface:"#080a12", line:"#182038", line2:"#283450", ink:"#e8eefa", muted:"#9ca8c4", dim:"#74809c" }, films:[
+      { t:"Titans (Live-Action) — Season 1", y:"2018", m:525, b:"Series · 11 episodes · ~8h 45m", g:"Live-Action Titans (DC Universe)" },
+      { t:"Titans (Live-Action) — Season 2", y:"2019", m:620, b:"Series · 13 episodes · ~10h 20m", g:"Live-Action Titans (DC Universe)" },
+      { t:"Titans (Live-Action) — Season 3", y:"2021", m:630, b:"Series · 13 episodes · ~10h 30m", g:"Live-Action Titans (DC Universe)" },
+      { t:"Titans (Live-Action) — Season 4 (Final Season)", y:"2022-2023", m:580, b:"Series · 12 episodes · ~9h 40m", g:"Live-Action Titans (DC Universe)" },
+      { t:"Teen Titans (Original Animated Series — Seasons 1-5)", y:"2003-2006", m:1495, b:"Series · 65 episodes · ~24h 55m", g:"Animated (Teen Titans)" },
+      { t:"Teen Titans: Trouble in Tokyo (Animated Finale Film)", y:"2006", m:75, b:"Film · 1h 15m", g:"Animated (Teen Titans)" },
+      { t:"Justice League vs. Teen Titans (DCAMU)", y:"2016", m:78, b:"Animated Film · 1h 18m", g:"Animated (Teen Titans)" },
+      { t:"Teen Titans: The Judas Contract (DCAMU)", y:"2017", m:84, b:"Animated Film · 1h 24m", g:"Animated (Teen Titans)" }
+    ]},
+    { id:"batman", tab:61, name:"Batman", mono:"BM", tagline:"Live-Action Film Eras — Dark Knight", years:"1966 – 2028", note:"Ben Affleck's Batman appears in BvS (2016), Suicide Squad (2016), Justice League (2017/2021), and The Flash (2023).", theme:{ accent:"#90a4ae", accentInk:"#0a0d10", bg:"#040506", bg2:"#080a0c", bg3:"#0d1013", surface:"#080a0c", line:"#181d22", line2:"#28313a", ink:"#eef2f5", muted:"#9caab5", dim:"#74848f" }, films:[
+      { t:"Batman (1966 — Adam West)", y:"1966", m:105, b:"Film · 1h 45m", g:"Classic Era (1966–1997)" },
+      { t:"Batman (Burtonverse — Michael Keaton)", y:"1989", m:126, b:"Film · 2h 06m", g:"Classic Era (1966–1997)" },
+      { t:"Batman Returns (Burtonverse — Michael Keaton)", y:"1992", m:126, b:"Film · 2h 06m", g:"Classic Era (1966–1997)" },
+      { t:"Batman Forever (Schumacher — Val Kilmer)", y:"1995", m:121, b:"Film · 2h 01m", g:"Classic Era (1966–1997)" },
+      { t:"Batman & Robin (Schumacher — George Clooney)", y:"1997", m:125, b:"Film · 2h 05m", g:"Classic Era (1966–1997)" },
+      { t:"Batman Begins (The Dark Knight Trilogy — Christian Bale)", y:"2005", m:140, b:"Film · 2h 20m", g:"The Dark Knight Trilogy" },
+      { t:"The Dark Knight (The Dark Knight Trilogy)", y:"2008", m:152, b:"Film · 2h 32m", g:"The Dark Knight Trilogy" },
+      { t:"The Dark Knight Rises (The Dark Knight Trilogy)", y:"2012", m:165, b:"Film · 2h 45m", g:"The Dark Knight Trilogy" },
+      { t:"The Batman (Matt Reeves Crime Saga — Robert Pattinson)", y:"2022", m:176, b:"Film · 2h 56m", g:"Reeves Crime Saga" },
+      { t:"The Penguin (Crime Saga Spin-Off Miniseries)", y:"2024", m:465, b:"Series · 8 episodes · ~7h 45m", g:"Reeves Crime Saga" },
+      { t:"The Batman: Part II (Releases Feb 18, 2028)", y:"2028", m:0, b:"Film (Upcoming) · TBA", g:"Reeves Crime Saga" }
+    ]},
+    { id:"superman", tab:62, name:"Superman", mono:"SM", tagline:"Live-Action Films & Modern Series", years:"1978 – 2026", note:"Superman (2025) and Supergirl (2026) launch James Gunn's new DC Universe (DCU) Chapter One.", theme:{ accent:"#1565c0", accentInk:"#ffffff", bg:"#04060a", bg2:"#080c12", bg3:"#0c121a", surface:"#080c12", line:"#182430", line2:"#283a4a", ink:"#e8f0fa", muted:"#94a8c4", dim:"#6c809c" }, films:[
+      { t:"Superman: The Movie (Christopher Reeve)", y:"1978", m:143, b:"Film · 2h 23m", g:"Reeve Era (1978–1987)" },
+      { t:"Superman II (1980 Theatrical / 2006 Donner Cut)", y:"1980", m:127, b:"Film · 2h 07m", g:"Reeve Era (1978–1987)" },
+      { t:"Superman III", y:"1983", m:125, b:"Film · 2h 05m", g:"Reeve Era (1978–1987)" },
+      { t:"Supergirl (1984 Spin-Off — Helen Slater)", y:"1984", m:124, b:"Film · 2h 04m", g:"Reeve Era (1978–1987)" },
+      { t:"Superman IV: The Quest for Peace", y:"1987", m:90, b:"Film · 1h 30m", g:"Reeve Era (1978–1987)" },
+      { t:"Superman Returns (Brandon Routh — Alt Sequel to II)", y:"2006", m:154, b:"Film · 2h 34m", g:"Superman Returns" },
+      { t:"Man of Steel (DCEU — Henry Cavill)", y:"2013", m:143, b:"Film · 2h 23m", g:"DCEU (Henry Cavill)" },
+      { t:"Batman v Superman: Dawn of Justice (Ultimate Edition)", y:"2016", m:182, b:"Film · 3h 02m", g:"DCEU (Henry Cavill)" },
+      { t:"Zack Snyder's Justice League (DCEU)", y:"2021", m:242, b:"Film · 4h 02m", g:"DCEU (Henry Cavill)" },
+      { t:"Superman & Lois — Seasons 1-4 (Tyler Hoechlin)", y:"2021-2024", m:2226, b:"Series · 53 episodes · ~37h 06m", g:"Superman & Lois" },
+      { t:"Superman (DCU Reboot — James Gunn / David Corenswet)", y:"2025", m:129, b:"Film · 2h 09m", g:"DCU Reboot" },
+      { t:"Supergirl (DCU — Milly Alcock)", y:"2026", m:108, b:"Film · 1h 48m", g:"DCU Reboot" }
+    ]},
+    { id:"sonic", tab:63, name:"Sonic the Hedgehog", mono:"SO", tagline:"High-Speed Sci-Fi Action Adventure", years:"2020 – 2027", note:"Watch in exact chronological order above: Knuckles takes place between Sonic 2 and Sonic 3.", theme:{ accent:"#1976d2", accentInk:"#ffffff", bg:"#04070c", bg2:"#080e16", bg3:"#0c141f", surface:"#080e16", line:"#182438", line2:"#283a55", ink:"#e8f1fa", muted:"#94aac4", dim:"#6c829c" }, films:[
+      { t:"Sonic the Hedgehog", y:"2020", m:99, b:"Film · 1h 39m" },
+      { t:"Sonic the Hedgehog 2", y:"2022", m:122, b:"Film · 2h 02m" },
+      { t:"Sonic Drone Home (Animated Short)", y:"2022", m:5, b:"Short · 0h 05m" },
+      { t:"Knuckles (Paramount+ Spin-Off Miniseries)", y:"2024", m:165, b:"Series · 6 episodes · ~2h 45m" },
+      { t:"Sonic the Hedgehog 3", y:"2024", m:110, b:"Film · 1h 50m" },
+      { t:"Sonic the Hedgehog 4 (Releases March 19, 2027)", y:"2027", m:0, b:"Film (Upcoming) · TBA" }
+    ]},
+    { id:"shazam", tab:64, name:"Shazam!", mono:"SH", tagline:"Magical Superhero Action Comedy", years:"2010 – 2023", note:"Watch Shazam! (2019), Black Adam (2022), and Shazam! Fury of the Gods (2023) in release order.", theme:{ accent:"#f9a825", accentInk:"#1a1200", bg:"#0a0805", bg2:"#140d08", bg3:"#1d130b", surface:"#140d08", line:"#281a10", line2:"#422a1a", ink:"#fff4e6", muted:"#c9b095", dim:"#977e64" }, films:[
+      { t:"Superman/Shazam!: The Return of Black Adam (DC Showcase)", y:"2010", m:25, b:"Animated Short · 0h 25m" },
+      { t:"Shazam!", y:"2019", m:132, b:"Film (DCEU) · 2h 12m" },
+      { t:"Black Adam (Connected Spin-Off)", y:"2022", m:125, b:"Film (DCEU) · 2h 05m" },
+      { t:"Shazam! Fury of the Gods", y:"2023", m:130, b:"Film (DCEU) · 2h 10m" }
+    ]},
+    { id:"green-lantern", tab:65, name:"Green Lantern", mono:"GL", tagline:"Intergalactic Space Corps & Detective Sci-Fi", years:"2009 – 2026", note:"Lanterns (HBO/Max, Aug-Oct 2026) is part of James Gunn's new DCU Chapter One; Season 2 is also greenlit.", theme:{ accent:"#00c853", accentInk:"#001a06", bg:"#040a06", bg2:"#08120c", bg3:"#0c1a12", surface:"#08120c", line:"#182a1e", line2:"#284030", ink:"#e8f5ec", muted:"#94b4a0", dim:"#6c8c78" }, films:[
+      { t:"Green Lantern: First Flight", y:"2009", m:77, b:"Animated Film · 1h 17m" },
+      { t:"Green Lantern (Live-Action — Ryan Reynolds)", y:"2011", m:114, b:"Film · 1h 54m" },
+      { t:"Green Lantern: Emerald Knights", y:"2011", m:84, b:"Animated Film · 1h 24m" },
+      { t:"Green Lantern: The Animated Series — Season 1", y:"2011-2013", m:572, b:"Series · 26 episodes · ~9h 32m" },
+      { t:"Green Lantern: Beware My Power (Tomorrowverse)", y:"2022", m:88, b:"Animated Film · 1h 28m" },
+      { t:"Lanterns (DCU Live-Action Series — Hal Jordan & John Stewart)", y:"2026", m:435, b:"Series · 8 episodes · ~7h 15m" }
+    ]},
+    { id:"justice-league", tab:66, name:"Justice League", mono:"JL", tagline:"Live-Action, DCAU & Animated Eras", years:"2001 – 2024", note:"Includes live-action DCEU cuts, the classic DCAU animated series, the DCAMU arc (2013-2020), and the Tomorrowverse trilogy (2023-2024).", theme:{ accent:"#303f9f", accentInk:"#ffffff", bg:"#04060a", bg2:"#080c14", bg3:"#0c121c", surface:"#080c14", line:"#182438", line2:"#283a52", ink:"#e8eefa", muted:"#94a8c4", dim:"#6c809c" }, films:[
+      { t:"Justice League (DCAU Animated Series — Seasons 1-2)", y:"2001-2004", m:1144, b:"Series · 52 episodes · ~19h 04m" },
+      { t:"Justice League Unlimited (DCAU — Seasons 1-3)", y:"2004-2006", m:858, b:"Series · 39 episodes · ~14h 18m" },
+      { t:"Justice League: The New Frontier (Standalone)", y:"2008", m:75, b:"Animated Film · 1h 15m" },
+      { t:"Justice League: Crisis on Two Earths", y:"2010", m:75, b:"Animated Film · 1h 15m" },
+      { t:"Justice League: Doom (Sequel to Crisis on Two Earths)", y:"2012", m:75, b:"Animated Film · 1h 15m" },
+      { t:"Justice League: The Flashpoint Paradox (DCAMU Start)", y:"2013", m:81, b:"Animated Film · 1h 21m" },
+      { t:"Justice League: War (DCAMU)", y:"2014", m:79, b:"Animated Film · 1h 19m" },
+      { t:"Justice League: Throne of Atlantis (DCAMU)", y:"2015", m:72, b:"Animated Film · 1h 12m" },
+      { t:"Justice League vs. Teen Titans (DCAMU)", y:"2016", m:78, b:"Animated Film · 1h 18m" },
+      { t:"Justice League Dark (DCAMU)", y:"2017", m:75, b:"Animated Film · 1h 15m" },
+      { t:"Justice League (DCEU Theatrical Cut — Joss Whedon)", y:"2017", m:120, b:"Film (Live-Action) · 2h 00m" },
+      { t:"Justice League vs. the Fatal Five (DCAU Continuity)", y:"2019", m:77, b:"Animated Film · 1h 17m" },
+      { t:"Justice League Dark: Apokolips War (DCAMU Finale)", y:"2020", m:90, b:"Animated Film · 1h 30m" },
+      { t:"Zack Snyder's Justice League (DCEU Snyder Cut)", y:"2021", m:242, b:"Film (Live-Action) · 4h 02m" },
+      { t:"Justice League: Warworld (Tomorrowverse)", y:"2023", m:89, b:"Animated Film · 1h 29m" },
+      { t:"Justice League: Crisis on Infinite Earths - Part One", y:"2024", m:93, b:"Animated Film · 1h 33m" },
+      { t:"Justice League: Crisis on Infinite Earths - Part Two", y:"2024", m:94, b:"Animated Film · 1h 34m" },
+      { t:"Justice League: Crisis on Infinite Earths - Part Three", y:"2024", m:94, b:"Animated Film · 1h 34m" }
+    ]}
+  ];
+
+  function setFavicon(mono, accent, accentInk) {
+    var text = mono.toUpperCase();
+    var fontSize = text.length > 2 ? 36 : 48;
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">'
+      + '<rect width="100" height="100" rx="20" fill="' + accent + '"/>'
+      + '<text x="50" y="68" font-family="system-ui,-apple-system,sans-serif" font-size="' + fontSize + '" font-weight="900" fill="' + (accentInk || '#ffffff') + '" text-anchor="middle">' + text + '</text>'
+      + '</svg>';
+    var link = document.querySelector("link[rel*='icon']") || document.createElement('link');
+    link.type = 'image/svg+xml';
+    link.rel = 'shortcut icon';
+    link.href = 'data:image/svg+xml,' + encodeURIComponent(svg);
+    document.head.appendChild(link);
+  }
+
+  var CACHE = {};
+  function pad2(n){ n = String(n); return n.length < 2 ? "0" + n : n; }
+  function esc(s){ return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  function fmtMins(m){ var h = Math.floor(m / 60), r = m % 60; return h + "h " + (r < 10 ? "0" + r : r) + "m"; }
+  function checkSVG(){ return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>'; }
+  
+  function applyTheme(t){
+    var s = document.documentElement.style;
+    s.setProperty("--accent", t.accent); s.setProperty("--accent-ink", t.accentInk);
+    s.setProperty("--bg", t.bg); s.setProperty("--bg-2", t.bg2); s.setProperty("--bg-3", t.bg3);
+    s.setProperty("--surface", t.surface); s.setProperty("--line", t.line); s.setProperty("--line-strong", t.line2);
+    s.setProperty("--ink", t.ink); s.setProperty("--muted", t.muted); s.setProperty("--muted-dim", t.dim);
+  }
+  function baseURL(){ return location.href.split("#")[0]; }
+  function getYearNum(s){ var m = String(s).match(/\d{4}/); return m ? parseInt(m[0], 10) : 9999; }
+  
+  function readSeen(fid){
+    if(CACHE[fid]) return CACHE[fid];
+    var set = new Set();
+    try{ var raw = localStorage.getItem("watch-franchise-" + fid);
+      if(raw){ var arr = JSON.parse(raw); if(Array.isArray(arr)) arr.forEach(function(x){ if(typeof x === "string") set.add(x); }); }
+    }catch(e){}
+    CACHE[fid] = set; return set;
+  }
+  function writeSeen(fid, set){ CACHE[fid] = set; try{ localStorage.setItem("watch-franchise-" + fid, JSON.stringify(Array.from(set))); }catch(e){} }
+  function seenCount(f){ var set = readSeen(f.id), c = 0; f.films.forEach(function(x, i){ if(set.has(f.id + "-" + (i + 1))) c++; }); return c; }
+  function totalMins(f){ return f.films.reduce(function(a, x){ return a + x.m; }, 0); }
+
+  function renderHub(){
+    applyTheme(HUB_THEME);
+    document.title = "Action & Sci-Fi Franchises — Master Watch Checklist";
+    setFavicon('ALL', '#ed1d24', '#ffffff');
+    
+    // Hub view is rendered in this tab when a Back link opens the base file URL.
+    // Avoid undefined cross-tab globals here: they previously threw a ReferenceError
+    // before the hub could render, making every Back link appear broken.
+
+    var base = baseURL();
+    var totalFilms = 0, totalMinsAll = 0, totalSeen = 0;
+    FRANCHISES.forEach(function(f){ totalFilms += f.films.length; totalMinsAll += totalMins(f); totalSeen += seenCount(f); });
+    var cards = FRANCHISES.map(function(f){
+      var films = f.films.length, mins = totalMins(f), sn = seenCount(f);
+      var pct = films ? Math.round(sn / films * 100) : 0;
+      var href = base + "#/" + f.id;
+      return '<a class="card" style="--ca:' + f.theme.accent + '" href="' + esc(href) + '">'
+        + '<span class="card-top"><span class="card-num">' + pad2(f.tab) + '</span><span class="card-films">' + films + ' titles</span></span>'
+        + '<span class="card-name">' + esc(f.name) + '</span>'
+        + '<span class="card-sub">Complete Chronological Watch Checklist</span>'
+        + '<span class="card-meta">' + esc(f.years) + ' &middot; ' + fmtMins(mins) + ' (' + mins + ' min)</span>'
+        + '<span class="mini"><span class="mini-track"><span class="mini-fill" style="width:' + pct + '%"></span></span><span class="mini-text">' + sn + ' / ' + films + ' watched</span></span>'
+        + '</a>';
+    }).join("");
+    var overallPct = totalFilms ? Math.round(totalSeen / totalFilms * 100) : 0;
+    document.getElementById("app").innerHTML =
+      '<header class="hero"><div class="hero-glow" aria-hidden="true"></div><div class="hero-mono" aria-hidden="true">' + FRANCHISES.length + '</div>'
+      + '<div class="wrap"><div class="topline"><span class="filecode">Master Index &middot; ' + FRANCHISES.length + ' franchises</span><span class="filecode">' + totalFilms + ' titles &middot; ' + fmtMins(totalMinsAll) + '</span></div>'
+      + '<p class="kicker">Action &amp; Sci-Fi Franchises &middot; Master Watch Checklist</p>'
+      + '<h1>FRANCHISE <span>INDEX</span></h1>'
+      + '<p class="hero-sub">' + FRANCHISES.length + ' action &amp; sci-fi sagas, each with its own themed, tickable checklist. Click any franchise to open its checklist in this same tab — progress saves separately for every franchise in this browser.</p>'
+      + '<div class="hero-stats">'
+      + '<div class="stat"><span class="stat-num">' + FRANCHISES.length + '</span><span class="stat-label">Franchises</span></div>'
+      + '<div class="stat"><span class="stat-num">' + totalFilms + '</span><span class="stat-label">Titles</span></div>'
+      + '<div class="stat"><span class="stat-num">' + fmtMins(totalMinsAll) + '</span><span class="stat-label">Combined runtime</span></div>'
+      + '<div class="stat"><span class="stat-num accent">' + overallPct + '%</span><span class="stat-label">Overall watched</span></div>'
+      + '</div>'
+      + '<div class="overall-progress" role="group" aria-label="Total progress across all franchises">'
+      + '<div class="overall-progress-head"><span>ALL FRANCHISES — TOTAL WATCH PROGRESS</span><strong>' + overallPct + '%</strong></div>'
+      + '<div class="overall-track" role="progressbar" aria-label="All franchises watched" aria-valuemin="0" aria-valuemax="' + totalFilms + '" aria-valuenow="' + totalSeen + '"><div class="overall-fill" style="width:' + overallPct + '%"></div></div>'
+      + '<div class="overall-progress-foot"><span>' + totalSeen + ' / ' + totalFilms + ' titles watched</span><span>' + (totalFilms - totalSeen) + ' titles remaining</span></div>'
+      + '</div></div></header>'
+      + '<main><div class="wrap"><div class="hub-grid">' + cards + '</div></div></main>'
+      + '<footer class="foot"><div class="wrap">'
+      + '<p><strong>How this works.</strong> Each card opens that franchise checklist in this same tab, styled in its own colour theme. Use “All franchises” to return to the main index. Progress is saved separately for every franchise.</p>'
+      + '<p><strong>Runtimes</strong> are theatrical approximations. Total marathon across all ' + FRANCHISES.length + ' franchises is roughly <strong>' + fmtMins(totalMinsAll) + '</strong> (' + totalMinsAll.toLocaleString() + ' minutes).</p>'
+      + '<p>Progress saves in this browser only. If storage is blocked, it resets on reload.</p>'
+      + '</div></footer>';
+    window.scrollTo(0, 0);
+  }
+
+  function mountFranchise(f){
+    applyTheme(f.theme);
+    document.title = f.name + " — Complete Chronological Watch Checklist";
+    setFavicon(f.mono || '??', f.theme.accent, f.theme.accentInk);
+    
+    var base = baseURL(), films = f.films, total = films.length, mins = totalMins(f), seen = readSeen(f.id);
+    var st = { filter:"all", formatFilter:"all", sort:"watch" };
+    
+    function getFormat(item) {
+      var str = (item.t + " " + (item.b || "")).toLowerCase();
+      if (str.includes('anime') || str.includes('animated') || str.includes('cartoon') || str.includes('clone wars') || str.includes('bad batch') || str.includes('rebels') || str.includes('visions') || str.includes('what if') || str.includes('spider-verse') || str.includes('x-men: the animated series') || str.includes('evolution') || str.includes('pryde')) return 'animated';
+      if (str.includes('short') || str.includes('one-shot') || str.includes('prelude') || str.includes('battle at big rock') || str.includes('drone home')) return 'short';
+      if (str.includes('special') || str.includes('presentation') || str.includes('documentary') || str.includes('prologue')) return 'special';
+      if (str.includes('series') || str.includes('season') || str.includes('episodes') || str.includes('miniseries') || str.includes('s1') || str.includes('s2') || str.includes('the acolyte') || str.includes('kenobi') || str.includes('andor') || str.includes('mandalorian') || str.includes('boba fett') || str.includes('skeleton crew') || str.includes('the penguin')) return 'series';
+      if (str.includes('movie') || str.includes('film') || str.includes('feature') || str.includes('solo') || str.includes('rogue one') || str.includes('starfighter')) return 'movie';
+      return 'movie';
+    }
+
+    function filmId(i){ return f.id + "-" + (i + 1); }
+    
+    document.getElementById("app").innerHTML =
+      '<header class="hero"><div class="hero-glow" aria-hidden="true"></div><div class="hero-mono" aria-hidden="true">' + esc(f.mono) + '</div>'
+      + '<div class="wrap"><div class="topline"><a class="back" href="#/">&larr; All franchises</a><span class="filecode">Franchise File &middot; TAB ' + pad2(f.tab) + '</span></div>'
+      + '<p class="kicker">' + esc(f.tagline) + ' &middot; ' + esc(f.years) + '</p>'
+      + '<h1>' + esc(f.name) + '</h1>'
+      + '<p class="hero-sub">Complete Chronological Watch Checklist — ' + total + ' titles, numbered, timed and tickable. Story briefs included; track your run from first frame to last.</p>'
+      + '<div class="hero-stats">'
+      + '<div class="stat"><span class="stat-num accent" id="heroPct">0%</span><span class="stat-label">Complete</span></div>'
+      + '<div class="stat"><span class="stat-num"><span id="heroSeen">0</span><span class="of"> / ' + total + '</span></span><span class="stat-label">Titles watched</span></div>'
+      + '<div class="stat"><span class="stat-num" id="heroRemain">' + total + '</span><span class="stat-label">Remaining</span></div>'
+      + '<div class="stat"><span class="stat-num" id="heroTime">0h 0m</span><span class="stat-label">Runtime watched</span></div>'
+      + '</div></div></header>'
+      + '<div class="toolbar"><div class="wrap toolbar-inner">'
+      + '<div class="progress"><div class="progress-head"><span id="progressText">0 of ' + total + ' watched</span><span class="ppct" id="progressPct">0%</span></div>'
+      + '<div class="track" id="track" role="progressbar" aria-label="Watch progress" aria-valuemin="0" aria-valuemax="' + total + '" aria-valuenow="0"><div class="fill" id="fill"></div></div></div>'
+      + '<div class="controls">'
+      + '<div class="segmented" role="group" aria-label="Filter by watch status"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="unseen" aria-pressed="false">Unwatched</button><button type="button" data-filter="seen" aria-pressed="false">Watched</button></div>'
+      + '<div class="segmented" role="group" aria-label="Filter by format">'
+      +   '<button type="button" data-format="all" aria-pressed="true">All</button>'
+      +   '<button type="button" data-format="movie" aria-pressed="false">Movies</button>'
+      +   '<button type="button" data-format="series" aria-pressed="false">Series</button>'
+      +   '<button type="button" data-format="short" aria-pressed="false">Shorts</button>'
+      +   '<button type="button" data-format="special" aria-pressed="false">Specials</button>'
+      +   '<button type="button" data-format="animated" aria-pressed="false">Animated</button>'
+      + '</div>'
+      + '<div class="segmented" role="group" aria-label="Sort titles"><button type="button" data-sort="watch" aria-pressed="true">Watch Order</button><button type="button" data-sort="release" aria-pressed="false">Release</button><button type="button" data-sort="runtime" aria-pressed="false">Longest</button></div>'
+      + '<button type="button" class="reset" id="resetBtn">Reset</button>'
+      + '</div></div></div>'
+      + '<main><div class="wrap"><div id="list"></div></div></main>'
+      + '<footer class="foot"><div class="wrap"><p><strong>Watch note.</strong> ' + esc(f.note) + '</p>'
+      + '<p>Franchise total: ' + total + ' titles &middot; ' + fmtMins(mins) + ' (' + mins + ' min). Runtimes are theatrical approximations; progress saves in this browser only.</p>'
+      + '<p><a class="foot-link" href="#/">&larr; Back to all ' + FRANCHISES.length + ' franchises</a></p></div></footer>'
+      + '<dialog class="dialog" id="resetDialog" aria-labelledby="resetTitle"><h2 id="resetTitle">Reset this franchise?</h2>'
+      + '<p>This clears every tick for <strong>' + esc(f.name) + '</strong>. It can\u2019t be undone.</p>'
+      + '<div class="dialog-actions"><button type="button" class="btn btn-ghost" id="cancelReset">Keep progress</button><button type="button" class="btn btn-danger" id="confirmReset">Reset all</button></div></dialog>';
+
+    function visible(){
+      var arr = films.map(function(x, i){ return { film:x, idx:i }; });
+      arr = arr.filter(function(o){
+        var id = filmId(o.idx);
+        if(st.filter === "seen" && !seen.has(id)) return false;
+        if(st.filter === "unseen" && seen.has(id)) return false;
+        if(st.formatFilter !== "all" && getFormat(o.film) !== st.formatFilter) return false;
+        return true;
+      });
+      arr.sort(function(a, b){
+        if(st.sort === "runtime") return b.film.m - a.film.m;
+        if(st.sort === "release") return getYearNum(a.film.y) - getYearNum(b.film.y) || a.idx - b.idx;
+        return a.idx - b.idx;
+      });
+      return arr;
+    }
+    
+    function rowHTML(o){
+      var it = o.film, i = o.idx, isSeen = seen.has(filmId(i));
+      return '<label class="row' + (isSeen ? ' is-seen' : '') + '">'
+        + '<input type="checkbox" class="cb" data-id="' + filmId(i) + '"' + (isSeen ? ' checked' : '') + '>'
+        + '<span class="box cell-box" aria-hidden="true">' + checkSVG() + '</span>'
+        + '<span class="cell-num">' + pad2(i + 1) + '</span>'
+        + '<span class="item-body">'
+        +   '<span class="item-title">' + esc(it.t) + '</span>'
+        +   '<span class="item-brief">' + esc(it.b) + '</span>'
+        +   '<span class="item-meta">' + esc(it.y) + ' &middot; ' + fmtMins(it.m) + '</span>'
+        + '</span>'
+        + '<span class="cell-year">' + esc(it.y) + '</span>'
+        + '<span class="cell-runtime">' + fmtMins(it.m) + '</span>'
+        + '</label>';
+    }
+    
+    function emptyHTML(){
+      var title, text;
+      if(st.formatFilter !== "all"){
+        title = "No titles in this format";
+        text = "Try a different format category or switch back to All.";
+      } else if(st.filter === "seen"){ 
+        title = "Nothing checked yet"; 
+        text = "No titles are marked watched. Tick one off to start this franchise."; 
+      } else if(st.filter === "unseen"){ 
+        title = "All caught up"; 
+        text = "Every title in this franchise is checked off. Time for a rewatch?"; 
+      } else { 
+        title = "No titles"; 
+        text = "Nothing to show right now."; 
+      }
+      return '<div class="empty"><div class="empty-mark" aria-hidden="true">&#10005;</div><p class="empty-title">' + title + '</p><p class="empty-text">' + text + '</p></div>';
+    }
+    
+    function updateProgress(){
+      var watched = 0, watchedMins = 0;
+      films.forEach(function(x, i){ if(seen.has(filmId(i))){ watched++; watchedMins += x.m; } });
+      var pct = total ? Math.round(watched / total * 100) : 0, remain = total - watched;
+      document.getElementById("fill").style.width = pct + "%";
+      document.getElementById("progressText").textContent = watched + " of " + total + " watched · " + fmtMins(watchedMins);
+      document.getElementById("progressPct").textContent = pct + "%";
+      document.getElementById("heroPct").textContent = pct + "%";
+      document.getElementById("heroSeen").textContent = String(watched);
+      document.getElementById("heroRemain").textContent = String(remain);
+      document.getElementById("heroTime").textContent = fmtMins(watchedMins);
+      var track = document.getElementById("track");
+      track.setAttribute("aria-valuenow", String(watched));
+      track.setAttribute("aria-valuemax", String(total));
+    }
+    
+    function draw(){
+      var vis = visible();
+      var list = document.getElementById("list");
+      if(!vis.length){ list.innerHTML = emptyHTML(); updateProgress(); return; }
+      var watchedVisible = vis.filter(function(o){ return seen.has(filmId(o.idx)); }).length;
+      var headTitle = st.sort === "runtime" ? "Longest First" : (st.sort === "watch" ? "Watch Order" : "Release Order");
+      var rowsHtml = "";
+      if(st.sort === "watch"){
+        var lastGroup = null;
+        vis.forEach(function(o){
+          var g = o.film.g || "";
+          if(g && g !== lastGroup){ rowsHtml += '<div class="group-head">' + esc(g) + '</div>'; }
+          lastGroup = g;
+          rowsHtml += rowHTML(o);
+        });
+      }else{
+        rowsHtml = vis.map(rowHTML).join("");
+      }
+      list.innerHTML =
+        '<section class="era">'
+        + '<div class="era-head"><span class="era-code">TAB ' + pad2(f.tab) + '</span><h2>' + headTitle + '</h2>'
+        + '<span class="era-span">' + esc(f.years) + '</span>'
+        + '<span class="era-count">' + watchedVisible + '/' + vis.length + '</span></div>'
+        + '<div class="row-head" aria-hidden="true"><span></span><span>#</span><span>Title &amp; Story Brief</span><span>Year</span><span>Runtime</span></div>'
+        + '<div class="era-items">' + rowsHtml + '</div>'
+        + '</section>';
+      updateProgress();
+    }
+    
+    function syncPressed(){
+      document.querySelectorAll("[data-filter]").forEach(function(btn){ btn.setAttribute("aria-pressed", btn.getAttribute("data-filter") === st.filter ? "true" : "false"); });
+      document.querySelectorAll("[data-format]").forEach(function(btn){ btn.setAttribute("aria-pressed", btn.getAttribute("data-format") === st.formatFilter ? "true" : "false"); });
+      document.querySelectorAll("[data-sort]").forEach(function(btn){ btn.setAttribute("aria-pressed", btn.getAttribute("data-sort") === st.sort ? "true" : "false"); });
+    }
+    
+    document.getElementById("list").addEventListener("change", function(e){
+      var cb = e.target;
+      if(!cb.classList || !cb.classList.contains("cb")) return;
+      var id = cb.getAttribute("data-id");
+      if(!id) return;
+      if(cb.checked) seen.add(id); else seen.delete(id);
+      writeSeen(f.id, seen);
+      draw();
+      var stillVisible = visible().some(function(o){ return filmId(o.idx) === id; });
+      var target = stillVisible ? document.querySelector('.cb[data-id="' + id + '"]') : document.querySelector("#list .cb");
+      if(target) target.focus();
+    });
+    
+    document.querySelectorAll("[data-filter]").forEach(function(btn){
+      btn.addEventListener("click", function(){ st.filter = btn.getAttribute("data-filter"); syncPressed(); draw(); });
+    });
+    
+    document.querySelectorAll("[data-format]").forEach(function(btn){
+      btn.addEventListener("click", function(){ st.formatFilter = btn.getAttribute("data-format"); syncPressed(); draw(); });
+    });
+    
+    document.querySelectorAll("[data-sort]").forEach(function(btn){
+      btn.addEventListener("click", function(){ st.sort = btn.getAttribute("data-sort"); syncPressed(); draw(); });
+    });
+    
+    var dialog = document.getElementById("resetDialog");
+    document.getElementById("resetBtn").addEventListener("click", function(){ dialog.showModal(); });
+    document.getElementById("cancelReset").addEventListener("click", function(){ dialog.close(); });
+    document.getElementById("confirmReset").addEventListener("click", function(){ seen.clear(); writeSeen(f.id, seen); draw(); dialog.close(); });
+    dialog.addEventListener("click", function(e){ if(e.target === dialog) dialog.close(); });
+    
+    draw();
+    window.scrollTo(0, 0);
+  }
+
+  function route(){
+    var id = "";
+    try{ id = decodeURIComponent(location.hash.replace(/^#\/?/, "")); }catch(e){ id = ""; }
+    var found = null;
+    for(var i = 0; i < FRANCHISES.length; i++){
+      if(FRANCHISES[i].id === id){ found = FRANCHISES[i]; break; }
+    }
+    if(found) mountFranchise(found);
+    else renderHub();
+  }
+  window.addEventListener("hashchange", route);
+  route();
+
+  // Portable background playlist player (shared music library with MCU checklist).
+  (function initBGM(){
+    // Portable music: imported audio is saved in IndexedDB. A relative Music/ folder
+    // is used by exported ZIP packs; the old D: path remains only as a last-resort fallback.
+    var BGM_LEGACY_BASE = "Music/";
+    var BGM_STORAGE_KEY = "watch-franchise-bgm-v1";
+    var BGM_DB_NAME = "mcu-portable-music-v1";
+    var BGM_DB_STORE = "tracks";
+    var importedFiles = new Map();
+    var musicDb = null;
+    var persistentStorage = false;
+    var currentObjectUrl = null;
+    var legacyPathTried = false;
+    var BGM_TRACKS = [{"file":"1.LUZ - HDN ¦ Normal, Slowed & Sped Up (All Versions) (720p_60fps_H264-128kbit_AAC).aac","title":"1.LUZ - HDN | Normal, Slowed & Sped Up (All Versions)"},{"file":"2.LUZ ROJA x VOCE NA MIRA 💗💙 ¦ Ultra Funk Mashup (720p_60fps_H264-128kbit_AAC).aac","title":"2.LUZ ROJA x VOCE NA MIRA 💗💙 | Ultra Funk Mashup"},{"file":"2.OSCURO FUNK (720p_25fps_H264-128kbit_AAC).aac","title":"2.OSCURO FUNK"},{"file":"3.bxkq - NO PUEDO PARAR (Official Audio) (720p_60fps_H264-128kbit_AAC).aac","title":"3.bxkq - NO PUEDO PARAR (Official Audio)"},{"file":"3.CHAMA RITMO (720p_25fps_H264-128kbit_AAC).aac","title":"3.CHAMA RITMO"},{"file":"4.DANCA RITMO (720p_25fps_H264-128kbit_AAC).aac","title":"4.DANCA RITMO"},{"file":"4.RICO FUNK (720p_25fps_H264-128kbit_AAC).aac","title":"4.RICO FUNK"},{"file":"5.Draven Godrics - Shinigami (Slowed) (720p_60fps_H264-128kbit_AAC).aac","title":"5.Draven Godrics - Shinigami (Slowed)"},{"file":"5.SOLO FUNK (720p_25fps_H264-128kbit_AAC).aac","title":"5.SOLO FUNK"},{"file":"6.Zericxxn, vultury - MALEMO (Slowed) (720p_30fps_H264-128kbit_AAC).aac","title":"6.Zericxxn, vultury - MALEMO (Slowed)"},{"file":"7.FUNK MANDALA (SLOWED) (720p_25fps_H264-128kbit_AAC).aac","title":"7.FUNK MANDALA (SLOWED)"},{"file":"7.UdieNnx - STRUCT (Slowed + Extended) (720p_30fps_H264-128kbit_AAC).aac","title":"7.UdieNnx - STRUCT (Slowed + Extended)"},{"file":"8.GATA ONLY (SLOWED) (720p_60fps_H264-128kbit_AAC).aac","title":"8.GATA ONLY (SLOWED)"},{"file":"8.VOLTA PRA (720p_25fps_H264-128kbit_AAC).aac","title":"8.VOLTA PRA"},{"file":"9.Floyymenor - Peligrosa (Slowed Reverb) (720p_60fps_H264-128kbit_AAC).aac","title":"9.Floyymenor - Peligrosa (Slowed Reverb)"},{"file":"9.VAI SEM PARAR (SLOWED) (720p_60fps_H264-128kbit_AAC).aac","title":"9.VAI SEM PARAR (SLOWED)"},{"file":"10.MONTAGEM ALQUIMIA (720p_25fps_H264-128kbit_AAC).aac","title":"10.MONTAGEM ALQUIMIA"},{"file":"10.QUEDATE (Slowed) (720p_25fps_H264-128kbit_AAC).aac","title":"10.QUEDATE (Slowed)"},{"file":"11.NO RADAR (Slowed) (720p_25fps_H264-128kbit_AAC).aac","title":"11.NO RADAR (Slowed)"},{"file":"11.PALADIN (720p_25fps_H264-128kbit_AAC).aac","title":"11.PALADIN"},{"file":"12.SIN RETROCEDER (720p_25fps_H264-128kbit_AAC).aac","title":"12.SIN RETROCEDER"},{"file":"13.bxkq - BAILA MEJOR (Official Audio) (720p_60fps_H264-128kbit_AAC).aac","title":"13.bxkq - BAILA MEJOR (Official Audio)"},{"file":"14.CKay - Love Nwantiti (Lyrics) (720p_30fps_H264-128kbit_AAC).aac","title":"14.CKay - Love Nwantiti (Lyrics)"},{"file":"15.STRUCT (Slowed) (720p_25fps_H264-128kbit_AAC).aac","title":"15.STRUCT (Slowed)"},{"file":"16.Eternxlkz - SENTE MAIS (Super Slowed & Reverb) (720p_60fps_H264-128kbit_AAC).aac","title":"16.Eternxlkz - SENTE MAIS (Super Slowed & Reverb)"},{"file":"17.MONTAGEM ZORA (Extremely Slowed) (720p_25fps_H264-128kbit_AAC).aac","title":"17.MONTAGEM ZORA (Extremely Slowed)"},{"file":"18.THE WORLD'S BEAUTIFUL END (720p_60fps_H264-128kbit_AAC).aac","title":"18.THE WORLD'S BEAUTIFUL END"},{"file":"19.bxkq, axeos - SABE QUEBRAR (Official Audio) (720p_60fps_H264-128kbit_AAC).aac","title":"19.bxkq, axeos - SABE QUEBRAR (Official Audio)"},{"file":"20.AMOR NA MISA (Slowed) (720p_25fps_H264-128kbit_AAC).aac","title":"20.AMOR NA MISA (Slowed)"},{"file":"21.SƠN THUỶ TRÙNG MÂY x THUỶ CHUNG x YẾN VÔ HIẾT (VIETZ x WI. REMIX) - JENA, ANH RỒNG,THƯƠNG VÕ,MÂY BAE (720p_30fps_H264-128kbit_AAC).aac","title":"21.SƠN THUỶ TRÙNG MÂY x THUỶ CHUNG x YẾN VÔ HIẾT (VIETZ x WI. REMIX) - JENA, ANH RỒNG,THƯƠNG VÕ,MÂY BAE"},{"file":"22.AURORA (Slowed) (720p_25fps_H264-128kbit_AAC).aac","title":"22.AURORA (Slowed)"},{"file":"23.LUZ (720p_25fps_H264-128kbit_AAC).aac","title":"23.LUZ"},{"file":"24.MONTAGEM AMBRA (720p_25fps_H264-128kbit_AAC).aac","title":"24.MONTAGEM AMBRA"},{"file":"LUZ - HDN - Normal, Slowed & Sped Up (All Versions).aac","title":"LUZ - HDN - Normal, Slowed & Sped Up (All Versions)"},{"file":"LUZ (Slowed + EXTENDED).aac","title":"LUZ (Slowed + EXTENDED)"},{"file":"LUZ ROJA x VOCE NA MIRA 💗💙 _ Ultra Funk Mashup.mp3","title":"LUZ ROJA x VOCE NA MIRA 💗💙 _ Ultra Funk Mashup"},{"file":"NO ES AMOR - Vlxdimir.aac","title":"NO ES AMOR - Vlxdimir"},{"file":"Undress Rehearsal (Hardtekk - Slowed).aac","title":"Undress Rehearsal (Hardtekk - Slowed)"},{"file":"𝙃𝙞𝙮𝙪𝙠𝙞 𝙭 𝘿𝙚𝙣𝙞𝙖 ― 𝙇𝙐𝙕 𝙍𝙊𝙅𝘼 · 𝙗𝙭𝙗𝙦 [𝘼𝙈𝙑 _ 𝟴𝙆].mp3","title":"𝙃𝙞𝙮𝙪𝙠𝙞 𝙭 𝘿𝙚𝙣𝙞𝙖 ― 𝙇𝙐𝙕 𝙍𝙊𝙅𝘼 · 𝙗𝙭𝙗𝙦 [𝘼𝙈𝙑 _ 𝟴𝙆]"},{"file":"𝙃𝙞𝙮𝙪𝙠𝙞 𝙭 𝘿𝙚𝙣𝙞𝙖 ― 𝙇𝙐𝙕 𝙍𝙊𝙅𝘼 · 𝙗𝙭𝙗𝙦 [𝘼𝙈𝙑 ¦ 𝟴𝙆] (720p_60fps_H264-128kbit_AAC).aac","title":"𝙃𝙞𝙮𝙪𝙠𝙞 𝙭 𝘿𝙚𝙣𝙞𝙖 ― 𝙇𝙐𝙕 𝙍𝙊𝙅𝘼 · 𝙗𝙭𝙗𝙦 [𝘼𝙈𝙑 | 𝟴𝙆]"}];
+
+    var audio = document.getElementById("bgmAudio");
+    var dock = document.getElementById("bgmDock");
+    var playBtn = document.getElementById("bgmPlayBtn");
+    var stopBtn = document.getElementById("bgmStopBtn");
+    var prevBtn = document.getElementById("bgmPrevBtn");
+    var nextBtn = document.getElementById("bgmNextBtn");
+    var titleBtn = document.getElementById("bgmTitleBtn");
+    var statusEl = document.getElementById("bgmStatus");
+    var curTimeEl = document.getElementById("bgmCurTime");
+    var durTimeEl = document.getElementById("bgmDurTime");
+    var seekEl = document.getElementById("bgmSeek");
+    var repeatBtn = document.getElementById("bgmRepeatBtn");
+    var shuffleBtn = document.getElementById("bgmShuffleBtn");
+    var muteBtn = document.getElementById("bgmMuteBtn");
+    var volDownBtn = document.getElementById("bgmVolDown");
+    var volUpBtn = document.getElementById("bgmVolUp");
+    var volSlider = document.getElementById("bgmVolSlider");
+    var volPctEl = document.getElementById("bgmVolPct");
+    var listBtn = document.getElementById("bgmListBtn");
+    var minBtn = document.getElementById("bgmMinBtn");
+    var closeDrawerBtn = document.getElementById("bgmCloseDrawer");
+    var listEl = document.getElementById("bgmList");
+    var searchEl = document.getElementById("bgmSearch");
+    var drawerTitleEl = document.getElementById("bgmDrawerTitle");
+    var importBtn = document.getElementById("bgmImportBtn");
+    var exportBtn = document.getElementById("bgmExportBtn");
+    var fileInput = document.getElementById("bgmFileInput");
+    var offlineStatusEl = document.getElementById("bgmOfflineStatus");
+
+    if (!audio || !BGM_TRACKS.length) return;
+
+    var state = { idx: 0, vol: 0.70, muted: false, repeat: "all", shuffle: false, collapsed: false };
+    try {
+      var saved = JSON.parse(localStorage.getItem(BGM_STORAGE_KEY) || "null");
+      if (saved && typeof saved === "object") {
+        if (typeof saved.idx === "number" && saved.idx >= 0 && saved.idx < BGM_TRACKS.length) state.idx = saved.idx;
+        if (typeof saved.vol === "number" && saved.vol >= 0 && saved.vol <= 1) state.vol = saved.vol;
+        if (saved.repeat === "all" || saved.repeat === "one") state.repeat = saved.repeat;
+        if (typeof saved.shuffle === "boolean") state.shuffle = saved.shuffle;
+        if (typeof saved.collapsed === "boolean") state.collapsed = saved.collapsed;
+      }
+    } catch (e) {}
+
+    var userPaused = false;
+    var waitingGesture = false;
+    var seeking = false;
+    var errorStreak = 0;
+    var missingAudio = false;
+
+    function saveState() {
+      try { localStorage.setItem(BGM_STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    function fmtClock(sec) {
+      if (!isFinite(sec) || sec < 0) return "0:00";
+      var s = Math.floor(sec);
+      var m = Math.floor(s / 60);
+      var r = s % 60;
+      return m + ":" + (r < 10 ? "0" + r : r);
+    }
+
+    function normalizeFileName(name) {
+      return String(name || "").normalize("NFC").toLocaleLowerCase();
+    }
+
+    function relativeTrackSrc(i) {
+      return new URL("Music/" + encodeURIComponent(BGM_TRACKS[i].file), location.href).href;
+    }
+
+    function trackSrc(i) {
+      var record = importedFiles.get(normalizeFileName(BGM_TRACKS[i].file));
+      legacyPathTried = false;
+      if (record && record.blob) {
+        if (currentObjectUrl) URL.revokeObjectURL(currentObjectUrl);
+        currentObjectUrl = URL.createObjectURL(record.blob);
+        audio.dataset.sourceKind = "imported";
+        return currentObjectUrl;
+      }
+      audio.dataset.sourceKind = "relative";
+      return relativeTrackSrc(i);
+    }
+
+    function openMusicDB() {
+      return new Promise(function(resolve, reject) {
+        if (!window.indexedDB) { reject(new Error("This browser does not support offline music storage.")); return; }
+        var request = indexedDB.open(BGM_DB_NAME, 1);
+        request.onupgradeneeded = function() {
+          var db = request.result;
+          if (!db.objectStoreNames.contains(BGM_DB_STORE)) db.createObjectStore(BGM_DB_STORE, { keyPath: "key" });
+        };
+        request.onsuccess = function() { resolve(request.result); };
+        request.onerror = function() { reject(request.error || new Error("Could not open offline music storage.")); };
+        request.onblocked = function() { reject(new Error("Offline music storage is busy in another tab.")); };
+      });
+    }
+
+    function readSavedMusic(db) {
+      return new Promise(function(resolve, reject) {
+        var tx = db.transaction(BGM_DB_STORE, "readonly");
+        var req = tx.objectStore(BGM_DB_STORE).getAll();
+        req.onsuccess = function() { resolve(req.result || []); };
+        req.onerror = function() { reject(req.error || new Error("Could not read saved music.")); };
+      });
+    }
+
+    function persistMusicFiles(files) {
+      files.forEach(function(file) {
+        var record = { key: normalizeFileName(file.name), name: file.name, blob: file, size: file.size, type: file.type || "application/octet-stream" };
+        importedFiles.set(record.key, record);
+      });
+      // Keep an in-memory copy as a fallback, so the user can still export a ZIP
+      // even in browsers that block IndexedDB for local HTML files.
+      if (!musicDb) return Promise.resolve();
+      return new Promise(function(resolve, reject) {
+        var tx = musicDb.transaction(BGM_DB_STORE, "readwrite");
+        var store = tx.objectStore(BGM_DB_STORE);
+        files.forEach(function(file) {
+          var record = { key: normalizeFileName(file.name), name: file.name, blob: file, size: file.size, type: file.type || "application/octet-stream" };
+          store.put(record);
+        });
+        tx.oncomplete = function() { persistentStorage = true; resolve(); };
+        tx.onerror = function() { persistentStorage = false; reject(tx.error || new Error("The browser could not save all selected audio files.")); };
+        tx.onabort = function() { persistentStorage = false; reject(tx.error || new Error("Music import was interrupted.")); };
+      });
+    }
+
+    function matchedTrackCount() {
+      return BGM_TRACKS.filter(function(track) { return importedFiles.has(normalizeFileName(track.file)); }).length;
+    }
+
+    function updateOfflineStatus(message) {
+      if (!offlineStatusEl) return;
+      var matched = matchedTrackCount();
+      var savedFiles = importedFiles.size;
+      var defaultText = persistentStorage
+        ? ("Saved offline: " + matched + " / " + BGM_TRACKS.length + " playlist tracks" + (savedFiles > matched ? " · " + savedFiles + " audio files stored" : ""))
+        : (matched > 0 ? ("Session copy only: " + matched + " / " + BGM_TRACKS.length + " · Export Pack before closing") : "Import songs, then Export Pack to keep them portable");
+      offlineStatusEl.textContent = message || defaultText;
+      offlineStatusEl.classList.toggle("ok", matched > 0 && persistentStorage);
+    }
+
+    function updateVolumeUI() {
+      var pct = Math.round(state.vol * 100);
+      audio.volume = state.vol;
+      audio.muted = state.muted;
+      volSlider.value = String(pct);
+      volPctEl.textContent = state.muted ? "Mute" : (pct + "%");
+      muteBtn.innerHTML = (state.muted || pct === 0) ? "&#128263;" : "&#128266;";
+      muteBtn.setAttribute("aria-pressed", state.muted ? "true" : "false");
+    }
+
+    function updateModeUI() {
+      if (state.repeat === "one") {
+        repeatBtn.innerHTML = "&#128258; 1";
+        repeatBtn.title = "Repeat current track (click for Repeat All)";
+      } else {
+        repeatBtn.innerHTML = "&#128257; All";
+        repeatBtn.title = "Repeat entire playlist (click for Repeat 1)";
+      }
+      repeatBtn.setAttribute("aria-pressed", "true");
+      shuffleBtn.setAttribute("aria-pressed", state.shuffle ? "true" : "false");
+      drawerTitleEl.textContent = "Playlist \u00b7 " + BGM_TRACKS.length + " Tracks (" + (state.repeat === "one" ? "Repeat 1" : "Repeat All") + (state.shuffle ? " \u00b7 Shuffle" : "") + ")";
+      dock.classList.toggle("is-collapsed", state.collapsed);
+      document.body.classList.toggle("bgm-is-collapsed", state.collapsed);
+      minBtn.innerHTML = state.collapsed ? "&#9652;" : "&#9662;";
+      minBtn.title = state.collapsed ? "Expand music player" : "Collapse music player";
+    }
+
+    function updatePlayUI() {
+      var playing = !audio.paused && !audio.ended;
+      playBtn.innerHTML = playing ? "&#10074;&#10074;" : "&#9654;";
+      playBtn.setAttribute("aria-label", playing ? "Pause" : "Play");
+      if (missingAudio) {
+        statusEl.textContent = "Missing audio · use Import Music";
+        statusEl.classList.add("is-warn");
+      } else if (waitingGesture && !playing) {
+        statusEl.textContent = "Click anywhere to auto-play (" + pad2(state.idx + 1) + "/" + BGM_TRACKS.length + ")";
+        statusEl.classList.add("is-warn");
+      } else if (userPaused && audio.paused) {
+        statusEl.textContent = "Off \u00b7 " + pad2(state.idx + 1) + " / " + BGM_TRACKS.length;
+        statusEl.classList.remove("is-warn");
+      } else {
+        statusEl.textContent = pad2(state.idx + 1) + " / " + BGM_TRACKS.length;
+        statusEl.classList.remove("is-warn");
+      }
+    }
+
+    function renderPlaylist() {
+      var q = (searchEl.value || "").trim().toLowerCase();
+      var html = "";
+      for (var i = 0; i < BGM_TRACKS.length; i++) {
+        var tr = BGM_TRACKS[i];
+        if (q && tr.title.toLowerCase().indexOf(q) === -1 && tr.file.toLowerCase().indexOf(q) === -1) continue;
+        var active = i === state.idx;
+        html += '<button type="button" class="bgm-track-item' + (active ? ' is-active' : '') + '" data-bgm-idx="' + i + '" role="option" aria-selected="' + (active ? 'true' : 'false') + '">'
+          + '<span class="bgm-track-num">' + pad2(i + 1) + '</span>'
+          + '<span class="bgm-track-name">' + esc(tr.title) + '</span>'
+          + (active ? '<span class="bgm-track-badge">Playing</span>' : '')
+          + '</button>';
+      }
+      listEl.innerHTML = html || '<div style="padding:12px;color:var(--muted-dim);font-size:.82rem;">No matching tracks found.</div>';
+    }
+
+    function loadTrack(i, autoPlay) {
+      missingAudio = false;
+      state.idx = ((i % BGM_TRACKS.length) + BGM_TRACKS.length) % BGM_TRACKS.length;
+      saveState();
+      var tr = BGM_TRACKS[state.idx];
+      titleBtn.textContent = tr.title;
+      titleBtn.title = tr.title + " (click to open playlist)";
+      curTimeEl.textContent = "0:00";
+      durTimeEl.textContent = "0:00";
+      seekEl.value = "0";
+      audio.src = trackSrc(state.idx);
+      audio.load();
+      renderPlaylist();
+      updatePlayUI();
+      if (autoPlay) tryPlay();
+    }
+
+    function armGestureStart() {
+      if (waitingGesture || userPaused) return;
+      waitingGesture = true;
+      updatePlayUI();
+      function detach() {
+        document.removeEventListener("pointerdown", onFirstGesture, true);
+        document.removeEventListener("keydown", onFirstGesture, true);
+        document.removeEventListener("click", onFirstGesture, true);
+      }
+      function onFirstGesture(e) {
+        detach();
+        waitingGesture = false;
+        if (e && e.target && e.target.closest && e.target.closest("#bgmPlayBtn, #bgmStopBtn, #bgmPrevBtn, #bgmNextBtn, #bgmMuteBtn, [data-bgm-idx]")) {
+          updatePlayUI();
+          return;
+        }
+        if (!userPaused && audio.paused) tryPlay();
+        else updatePlayUI();
+      }
+      document.addEventListener("pointerdown", onFirstGesture, true);
+      document.addEventListener("keydown", onFirstGesture, true);
+      document.addEventListener("click", onFirstGesture, true);
+    }
+
+    function tryPlay() {
+      var p = audio.play();
+      if (p && typeof p.then === "function") {
+        p.then(function() {
+          waitingGesture = false;
+          errorStreak = 0;
+          updatePlayUI();
+        }).catch(function(err) {
+          if (err && err.name === "NotAllowedError") {
+            armGestureStart();
+          } else {
+            updatePlayUI();
+          }
+        });
+      }
+    }
+
+    function nextIndex(step) {
+      if (state.shuffle && BGM_TRACKS.length > 1) {
+        var r = state.idx;
+        while (r === state.idx) r = Math.floor(Math.random() * BGM_TRACKS.length);
+        return r;
+      }
+      return (state.idx + step + BGM_TRACKS.length) % BGM_TRACKS.length;
+    }
+
+    function setVolume(newVol) {
+      state.vol = Math.max(0, Math.min(1, Math.round(newVol * 100) / 100));
+      if (state.vol > 0 && state.muted) state.muted = false;
+      saveState();
+      updateVolumeUI();
+    }
+
+    playBtn.addEventListener("click", function() {
+      if (audio.paused) {
+        userPaused = false;
+        waitingGesture = false;
+        tryPlay();
+      } else {
+        userPaused = true;
+        waitingGesture = false;
+        audio.pause();
+        updatePlayUI();
+      }
+    });
+
+    stopBtn.addEventListener("click", function() {
+      userPaused = true;
+      waitingGesture = false;
+      audio.pause();
+      try { audio.currentTime = 0; } catch (e) {}
+      curTimeEl.textContent = "0:00";
+      seekEl.value = "0";
+      updatePlayUI();
+    });
+
+    prevBtn.addEventListener("click", function() {
+      userPaused = false;
+      errorStreak = 0;
+      if (audio.currentTime > 3) {
+        audio.currentTime = 0;
+        tryPlay();
+      } else {
+        loadTrack(nextIndex(-1), true);
+      }
+    });
+
+    nextBtn.addEventListener("click", function() {
+      userPaused = false;
+      errorStreak = 0;
+      loadTrack(nextIndex(1), true);
+    });
+
+    repeatBtn.addEventListener("click", function() {
+      state.repeat = state.repeat === "all" ? "one" : "all";
+      saveState();
+      updateModeUI();
+    });
+
+    shuffleBtn.addEventListener("click", function() {
+      state.shuffle = !state.shuffle;
+      saveState();
+      updateModeUI();
+    });
+
+    volDownBtn.addEventListener("click", function() { setVolume(state.vol - 0.05); });
+    volUpBtn.addEventListener("click", function() { setVolume(state.vol + 0.05); });
+    volSlider.addEventListener("input", function() { setVolume(Number(volSlider.value) / 100); });
+    muteBtn.addEventListener("click", function() {
+      state.muted = !state.muted;
+      saveState();
+      updateVolumeUI();
+    });
+
+    function toggleDrawer(force) {
+      var open = typeof force === "boolean" ? force : !dock.classList.contains("is-open");
+      dock.classList.toggle("is-open", open);
+      listBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open) {
+        var activeEl = listEl.querySelector(".bgm-track-item.is-active");
+        if (activeEl) activeEl.scrollIntoView({ block: "nearest" });
+      }
+    }
+
+    listBtn.addEventListener("click", function() { toggleDrawer(); });
+    titleBtn.addEventListener("click", function() { toggleDrawer(); });
+    closeDrawerBtn.addEventListener("click", function() { toggleDrawer(false); });
+    minBtn.addEventListener("click", function() {
+      state.collapsed = !state.collapsed;
+      if (state.collapsed) toggleDrawer(false);
+      saveState();
+      updateModeUI();
+    });
+
+    searchEl.addEventListener("input", renderPlaylist);
+    listEl.addEventListener("click", function(e) {
+      var btn = e.target.closest("[data-bgm-idx]");
+      if (!btn) return;
+      var i = parseInt(btn.getAttribute("data-bgm-idx"), 10);
+      if (!isNaN(i)) {
+        userPaused = false;
+        errorStreak = 0;
+        loadTrack(i, true);
+      }
+    });
+
+    seekEl.addEventListener("input", function() {
+      seeking = true;
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        curTimeEl.textContent = fmtClock((Number(seekEl.value) / 1000) * audio.duration);
+      }
+    });
+    seekEl.addEventListener("change", function() {
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        audio.currentTime = (Number(seekEl.value) / 1000) * audio.duration;
+      }
+      seeking = false;
+    });
+
+    audio.addEventListener("timeupdate", function() {
+      if (seeking) return;
+      curTimeEl.textContent = fmtClock(audio.currentTime);
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        durTimeEl.textContent = fmtClock(audio.duration);
+        seekEl.value = String(Math.round((audio.currentTime / audio.duration) * 1000));
+      }
+    });
+    audio.addEventListener("canplay", function() {
+      if (!userPaused && !waitingGesture && audio.paused) tryPlay();
+    });
+    audio.addEventListener("loadedmetadata", function() {
+      durTimeEl.textContent = fmtClock(audio.duration);
+    });
+    audio.addEventListener("play", updatePlayUI);
+    audio.addEventListener("pause", updatePlayUI);
+    audio.addEventListener("ended", function() {
+      errorStreak = 0;
+      if (state.repeat === "one") {
+        audio.currentTime = 0;
+        tryPlay();
+      } else {
+        loadTrack(nextIndex(1), true);
+      }
+    });
+    audio.addEventListener("error", function() {
+      // On an exported pack, audio is loaded from ./Music/. If that is absent,
+      // make one final attempt at the old D: folder before asking for an import.
+      if (audio.dataset.sourceKind === "relative" && !legacyPathTried) {
+        legacyPathTried = true;
+        audio.dataset.sourceKind = "legacy";
+        audio.src = BGM_LEGACY_BASE + encodeURIComponent(BGM_TRACKS[state.idx].file);
+        audio.load();
+        return;
+      }
+      missingAudio = true;
+      userPaused = true;
+      updatePlayUI();
+    });
+
+    function handleMusicImport() {
+      var files = Array.prototype.slice.call(fileInput.files || []);
+      if (!files.length) return;
+      var audioFiles = files.filter(function(file) {
+        return /\.(aac|mp3|m4a|wav|ogg|flac|mp4|webm)$/i.test(file.name) || (file.type || "").indexOf("audio/") === 0;
+      });
+      if (!audioFiles.length) {
+        updateOfflineStatus("No audio files selected. Choose the playlist songs from your Music folder.");
+        fileInput.value = "";
+        return;
+      }
+      updateOfflineStatus("Importing " + audioFiles.length + " audio files… keep this tab open");
+      persistMusicFiles(audioFiles).then(function() {
+        var matched = matchedTrackCount();
+        updateOfflineStatus("Imported " + audioFiles.length + " files · playlist matched " + matched + " / " + BGM_TRACKS.length);
+        renderPlaylist();
+        // Reload the current selection so it immediately uses the saved offline copy.
+        loadTrack(state.idx, !userPaused);
+      }).catch(function(err) {
+        updateOfflineStatus("Import failed: " + (err && err.message ? err.message : "storage error") + " · keep original files");
+      }).finally(function() { fileInput.value = ""; });
+    }
+
+    function bytesToHex(value) { return value.toString(16).padStart(8, "0"); }
+
+    function makeZip(entries) {
+      var crcTable = makeZip.crcTable || (makeZip.crcTable = (function() {
+        var table = new Uint32Array(256);
+        for (var n = 0; n < 256; n++) {
+          var c = n;
+          for (var k = 0; k < 8; k++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+          table[n] = c >>> 0;
+        }
+        return table;
+      })());
+      function crc32(data) {
+        var crc = 0xFFFFFFFF;
+        for (var i = 0; i < data.length; i++) crc = crcTable[(crc ^ data[i]) & 0xFF] ^ (crc >>> 8);
+        return (crc ^ 0xFFFFFFFF) >>> 0;
+      }
+      function u16(view, off, v) { view.setUint16(off, v, true); }
+      function u32(view, off, v) { view.setUint32(off, v >>> 0, true); }
+      var localParts = [], centralParts = [], offset = 0;
+      var now = new Date();
+      var dosTime = (now.getHours() << 11) | (now.getMinutes() << 5) | Math.floor(now.getSeconds() / 2);
+      var dosDate = ((Math.max(1980, now.getFullYear()) - 1980) << 9) | ((now.getMonth() + 1) << 5) | now.getDate();
+      entries.forEach(function(entry) {
+        var name = new TextEncoder().encode(entry.name);
+        var data = entry.data instanceof Uint8Array ? entry.data : new Uint8Array(entry.data);
+        var crc = crc32(data);
+        var local = new Uint8Array(30 + name.length);
+        var lv = new DataView(local.buffer);
+        u32(lv, 0, 0x04034b50); u16(lv, 4, 20); u16(lv, 6, 0x0800); u16(lv, 8, 0);
+        u16(lv, 10, dosTime); u16(lv, 12, dosDate); u32(lv, 14, crc);
+        u32(lv, 18, data.length); u32(lv, 22, data.length); u16(lv, 26, name.length); u16(lv, 28, 0);
+        local.set(name, 30);
+        localParts.push(local, data);
+
+        var central = new Uint8Array(46 + name.length);
+        var cv = new DataView(central.buffer);
+        u32(cv, 0, 0x02014b50); u16(cv, 4, 20); u16(cv, 6, 20); u16(cv, 8, 0x0800); u16(cv, 10, 0);
+        u16(cv, 12, dosTime); u16(cv, 14, dosDate); u32(cv, 16, crc);
+        u32(cv, 20, data.length); u32(cv, 24, data.length); u16(cv, 28, name.length);
+        u16(cv, 30, 0); u16(cv, 32, 0); u16(cv, 34, 0); u16(cv, 36, 0); u32(cv, 38, 0); u32(cv, 42, offset);
+        central.set(name, 46);
+        centralParts.push(central);
+        offset += local.length + data.length;
+      });
+      var centralSize = centralParts.reduce(function(sum, part) { return sum + part.length; }, 0);
+      var end = new Uint8Array(22);
+      var ev = new DataView(end.buffer);
+      u32(ev, 0, 0x06054b50); u16(ev, 4, 0); u16(ev, 6, 0); u16(ev, 8, entries.length); u16(ev, 10, entries.length);
+      u32(ev, 12, centralSize); u32(ev, 16, offset); u16(ev, 20, 0);
+      return new Blob(localParts.concat(centralParts, [end]), { type: "application/zip" });
+    }
+
+    function exportPortablePack() {
+      updateOfflineStatus("Preparing portable ZIP…");
+      try {
+        var selected = BGM_TRACKS.map(function(track) { return importedFiles.get(normalizeFileName(track.file)); }).filter(Boolean);
+        if (!selected.length) {
+          updateOfflineStatus("No music imported yet. Click Import Music first.");
+          return;
+        }
+        var htmlClone = document.documentElement.cloneNode(true);
+        var clonedAudio = htmlClone.querySelector("#bgmAudio");
+        if (clonedAudio) clonedAudio.removeAttribute("src");
+        var htmlText = "<!doctype html>\n" + htmlClone.outerHTML;
+        var readme = "ACTION & SCI-FI FRANCHISES PORTABLE MUSIC PACK\n\n" +
+          "1. Keep this HTML file beside the Music folder.\n" +
+          "2. Open the HTML file in Chrome or Edge.\n" +
+          "3. The playlist loads songs from the included Music folder.\n\n" +
+          "This pack contains " + selected.length + " of " + BGM_TRACKS.length + " playlist tracks.\n" +
+          "Import any missing songs with the Import Music button.\n";
+        var tasks = [Promise.resolve({name: "Action & Sci-Fi Franchises Master Watch Checklist - Portable Playlist.html", data: new TextEncoder().encode(htmlText)}), Promise.resolve({name: "README.txt", data: new TextEncoder().encode(readme)})];
+        selected.forEach(function(record) {
+          tasks.push(record.blob.arrayBuffer().then(function(buffer) {
+            return {name: "Music/" + record.name, data: new Uint8Array(buffer)};
+          }));
+        });
+        Promise.all(tasks).then(function(entries) {
+          var zip = makeZip(entries);
+          var url = URL.createObjectURL(zip);
+          var a = document.createElement("a");
+          a.href = url; a.download = "Action_SciFi_Portable_Music_Pack.zip";
+          document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(function() { URL.revokeObjectURL(url); }, 60000);
+          updateOfflineStatus("Portable ZIP exported · " + selected.length + " / " + BGM_TRACKS.length + " tracks included");
+        }).catch(function(err) {
+          updateOfflineStatus("Export failed: " + (err && err.message ? err.message : "could not build ZIP"));
+        });
+      } catch (err) {
+        updateOfflineStatus("Export failed: " + (err && err.message ? err.message : "could not build ZIP"));
+      }
+    }
+
+    importBtn.addEventListener("click", function() { fileInput.click(); });
+    fileInput.addEventListener("change", handleMusicImport);
+    exportBtn.addEventListener("click", exportPortablePack);
+
+    updateVolumeUI();
+    updateModeUI();
+    renderPlaylist();
+    openMusicDB().then(function(db) {
+      musicDb = db;
+      return readSavedMusic(db);
+    }).then(function(records) {
+      persistentStorage = true;
+      records.forEach(function(record) { importedFiles.set(record.key, record); });
+      updateOfflineStatus();
+      loadTrack(state.idx, true);
+    }).catch(function(err) {
+      persistentStorage = false;
+      updateOfflineStatus("Browser storage unavailable · import tracks and Export Pack before closing");
+      loadTrack(state.idx, true);
+    });
+  })();
+})();
+</script>
+</body>
+</html>
