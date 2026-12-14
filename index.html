@@ -1642,9 +1642,8 @@ body.bgm-is-collapsed{ padding-bottom:58px; }
       missingAudio = false;
       state.idx = ((i % BGM_TRACKS.length) + BGM_TRACKS.length) % BGM_TRACKS.length;
       saveState();
-      var tr = BGM_TRACKS[state.idx];
-      titleBtn.textContent = tr.title;
-      titleBtn.title = tr.title + " (click to open playlist)";
+      titleBtn.textContent = "Background Music";
+      titleBtn.title = "Click to open playlist";
       curTimeEl.textContent = "0:00";
       durTimeEl.textContent = "0:00";
       seekEl.value = "0";
