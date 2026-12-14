@@ -1939,9 +1939,17 @@ body.bgm-is-collapsed{ padding-bottom:58px; }
     }
 
     function exportPortablePack() {
-      updateOfflineStatus("Preparing portable ZIP…");
+      updateOfflineStatus("Preparing private-name portable ZIP…");
       try {
-        var selected = BGM_TRACKS.map(function(track) { return importedFiles.get(normalizeFileName(track.file)); }).filter(Boolean);
+        // Export copies use neutral filenames and titles. Original site files and
+        // the on-site playlist remain unchanged.
+        var selected = BGM_TRACKS.map(function(track, index) {
+          var record = importedFiles.get(normalizeFileName(track.file));
+          if (!record) return null;
+          var ext = (record.name.match(/\\.[^.]+$/) || [".audio"])[0].toLowerCase();
+          var label = "Track " + String(index + 1).padStart(3, "0");
+          return {record: record, file: label.replace(" ", "_") + ext, title: label};
+        }).filter(Boolean);
         if (!selected.length) {
           updateOfflineStatus("No music imported yet. Click Import Music first.");
           return;
@@ -1949,17 +1957,36 @@ body.bgm-is-collapsed{ padding-bottom:58px; }
         var htmlClone = document.documentElement.cloneNode(true);
         var clonedAudio = htmlClone.querySelector("#bgmAudio");
         if (clonedAudio) clonedAudio.removeAttribute("src");
-        var htmlText = "<!doctype html>\n" + htmlClone.outerHTML;
-        var readme = "ACTION & SCI-FI FRANCHISES PORTABLE MUSIC PACK\n\n" +
-          "1. Keep this HTML file beside the Music folder.\n" +
-          "2. Open the HTML file in Chrome or Edge.\n" +
-          "3. The playlist loads songs from the included Music folder.\n\n" +
-          "This pack contains " + selected.length + " of " + BGM_TRACKS.length + " playlist tracks.\n" +
-          "Import any missing songs with the Import Music button.\n";
-        var tasks = [Promise.resolve({name: "Action & Sci-Fi Franchises Master Watch Checklist - Portable Playlist.html", data: new TextEncoder().encode(htmlText)}), Promise.resolve({name: "README.txt", data: new TextEncoder().encode(readme)})];
-        selected.forEach(function(record) {
-          tasks.push(record.blob.arrayBuffer().then(function(buffer) {
-            return {name: "Music/" + record.name, data: new Uint8Array(buffer)};
+        var exportedTracks = selected.map(function(item) {
+          return {file: item.file, title: item.title};
+        });
+        htmlClone.querySelectorAll("script").forEach(function(script) {
+          if (script.textContent.indexOf("var BGM_TRACKS = ") !== -1) {
+            script.textContent = script.textContent.replace(
+              /var BGM_TRACKS = \\[\\s\\S]*?\\];/,
+              "var BGM_TRACKS = " + JSON.stringify(exportedTracks) + ";"
+            );
+          }
+        });
+        var htmlText = "<!doctype html>\\n" + htmlClone.outerHTML;
+        var readme = "ACTION & SCI-FI FRANCHISES PORTABLE MUSIC PACK\\n\\n" +
+          "1. Keep this HTML file beside the Music folder.\\n" +
+          "2. Open the HTML file in Chrome or Edge.\\n" +
+          "3. The playlist loads songs from the included Music folder.\\n\\n" +
+          "This pack contains " + selected.length + " audio tracks.\\n" +
+          "Exported filenames and playlist titles are anonymized as Track 001, Track 002, etc.\\n" +
+          "The original source files on the website are not renamed.\\n";
+        var playlistText = "#EXTM3U\\n" + selected.map(function(item) {
+          return item.file;
+        }).join("\\n") + "\\n";
+        var tasks = [
+          Promise.resolve({name: "Action & Sci-Fi Franchises Master Watch Checklist - Portable Playlist.html", data: new TextEncoder().encode(htmlText)}),
+          Promise.resolve({name: "README.txt", data: new TextEncoder().encode(readme)}),
+          Promise.resolve({name: "Music/playlist.m3u", data: new TextEncoder().encode(playlistText)})
+        ];
+        selected.forEach(function(item) {
+          tasks.push(item.record.blob.arrayBuffer().then(function(buffer) {
+            return {name: "Music/" + item.file, data: new Uint8Array(buffer)};
           }));
         });
         Promise.all(tasks).then(function(entries) {
@@ -1969,7 +1996,7 @@ body.bgm-is-collapsed{ padding-bottom:58px; }
           a.href = url; a.download = "Action_SciFi_Portable_Music_Pack.zip";
           document.body.appendChild(a); a.click(); a.remove();
           setTimeout(function() { URL.revokeObjectURL(url); }, 60000);
-          updateOfflineStatus("Portable ZIP exported · " + selected.length + " / " + BGM_TRACKS.length + " tracks included");
+          updateOfflineStatus("Private-name ZIP exported · " + selected.length + " tracks included");
         }).catch(function(err) {
           updateOfflineStatus("Export failed: " + (err && err.message ? err.message : "could not build ZIP"));
         });
