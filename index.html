@@ -2005,7 +2005,9 @@ body.bgm-is-collapsed{ padding-bottom:58px; }
           "3. The playlist loads songs from the included Music folder.\n\n" +
           "This pack contains " + selected.length + " audio tracks.\n" +
           "Exported filenames and playlist titles are anonymized as Track 001, Track 002, etc.\n" +
-          "The original source files on the website are not renamed.\n";
+          "Common embedded ID3v2, ID3v1, and APEv2 tags are stripped from exported audio.\n" +
+          "Other container-specific metadata may remain; audio is not re-encoded.\n" +
+          "The original source files on the website are not changed.\n";
         var playlistText = "#EXTM3U\n" + selected.map(function(item) {
           return item.file;
         }).join("\n") + "\n";
