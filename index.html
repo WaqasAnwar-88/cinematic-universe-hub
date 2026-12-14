@@ -1946,7 +1946,7 @@ body.bgm-is-collapsed{ padding-bottom:58px; }
         var selected = BGM_TRACKS.map(function(track, index) {
           var record = importedFiles.get(normalizeFileName(track.file));
           if (!record) return null;
-          var ext = (record.name.match(/\\.[^.]+$/) || [".audio"])[0].toLowerCase();
+          var ext = (record.name.match(/\.[^.]+$/) || [".audio"])[0].toLowerCase();
           var label = "Track " + String(index + 1).padStart(3, "0");
           return {record: record, file: label.replace(" ", "_") + ext, title: label};
         }).filter(Boolean);
@@ -1963,22 +1963,22 @@ body.bgm-is-collapsed{ padding-bottom:58px; }
         htmlClone.querySelectorAll("script").forEach(function(script) {
           if (script.textContent.indexOf("var BGM_TRACKS = ") !== -1) {
             script.textContent = script.textContent.replace(
-              /var BGM_TRACKS = \\[\\s\\S]*?\\];/,
+              /var BGM_TRACKS = \[[\s\S]*?\];/,
               "var BGM_TRACKS = " + JSON.stringify(exportedTracks) + ";"
             );
           }
         });
-        var htmlText = "<!doctype html>\\n" + htmlClone.outerHTML;
-        var readme = "ACTION & SCI-FI FRANCHISES PORTABLE MUSIC PACK\\n\\n" +
-          "1. Keep this HTML file beside the Music folder.\\n" +
-          "2. Open the HTML file in Chrome or Edge.\\n" +
-          "3. The playlist loads songs from the included Music folder.\\n\\n" +
-          "This pack contains " + selected.length + " audio tracks.\\n" +
-          "Exported filenames and playlist titles are anonymized as Track 001, Track 002, etc.\\n" +
-          "The original source files on the website are not renamed.\\n";
-        var playlistText = "#EXTM3U\\n" + selected.map(function(item) {
+        var htmlText = "<!doctype html>\n" + htmlClone.outerHTML;
+        var readme = "ACTION & SCI-FI FRANCHISES PORTABLE MUSIC PACK\n\n" +
+          "1. Keep this HTML file beside the Music folder.\n" +
+          "2. Open the HTML file in Chrome or Edge.\n" +
+          "3. The playlist loads songs from the included Music folder.\n\n" +
+          "This pack contains " + selected.length + " audio tracks.\n" +
+          "Exported filenames and playlist titles are anonymized as Track 001, Track 002, etc.\n" +
+          "The original source files on the website are not renamed.\n";
+        var playlistText = "#EXTM3U\n" + selected.map(function(item) {
           return item.file;
-        }).join("\\n") + "\\n";
+        }).join("\n") + "\n";
         var tasks = [
           Promise.resolve({name: "Action & Sci-Fi Franchises Master Watch Checklist - Portable Playlist.html", data: new TextEncoder().encode(htmlText)}),
           Promise.resolve({name: "README.txt", data: new TextEncoder().encode(readme)}),
