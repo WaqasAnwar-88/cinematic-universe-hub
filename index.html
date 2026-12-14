@@ -1600,7 +1600,7 @@ body.bgm-is-collapsed{ padding-bottom:58px; }
       }
       repeatBtn.setAttribute("aria-pressed", "true");
       shuffleBtn.setAttribute("aria-pressed", state.shuffle ? "true" : "false");
-      drawerTitleEl.textContent = "Playlist \u00b7 " + BGM_TRACKS.length + " Tracks (" + (state.repeat === "one" ? "Repeat 1" : "Repeat All") + (state.shuffle ? " \u00b7 Shuffle" : "") + ")";
+      drawerTitleEl.textContent = "Playlist";
       dock.classList.toggle("is-collapsed", state.collapsed);
       document.body.classList.toggle("bgm-is-collapsed", state.collapsed);
       minBtn.innerHTML = state.collapsed ? "&#9652;" : "&#9662;";
@@ -1618,7 +1618,7 @@ body.bgm-is-collapsed{ padding-bottom:58px; }
         statusEl.textContent = "Click anywhere to start music";
         statusEl.classList.add("is-warn");
       } else if (userPaused && audio.paused) {
-        statusEl.textContent = "Off \u00b7 " + pad2(state.idx + 1) + " / " + BGM_TRACKS.length;
+        statusEl.textContent = "Music off";
         statusEl.classList.remove("is-warn");
       } else {
         statusEl.textContent = "Music ready";
